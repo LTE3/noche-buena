@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Noche Buena: 20 versions</title>
+<link rel="icon" href="assets/decor/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#3A0104; --card:#5A0209; --gold:#E8AD48; --cream:#F5E0C3; --green:#1F4130; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--cream); font:500 16px/1.45 Manrope, system-ui, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 16px 64px; }
+  h1 { font: 600 clamp(2rem, 8vw, 3.2rem)/1.05 "Cormorant Garamond", serif; margin: 0 0 6px; }
+  p.lead { margin: 0 0 22px; color: #D6BFA0; max-width: 46ch; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  a.v { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid rgba(232,173,72,.35);
+        border-radius: 10px; overflow: hidden; transition: transform .16s cubic-bezier(.23,1,.32,1), border-color .2s ease-out; }
+  a.v:active { transform: scale(.98); }
+  @media (hover:hover) { a.v:hover { transform: translateY(-2px); border-color: var(--gold); } }
+  a.v:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  a.v img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; background: var(--green); }
+  a.v div { padding: 12px 14px 14px; display: flex; align-items: baseline; gap: 10px; }
+  a.v b { color: var(--gold); font-weight: 700; letter-spacing: .08em; font-size: .8rem; }
+  a.v span { font: 600 1.35rem/1.1 "Cormorant Garamond", serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Noche Buena</h1>
+  <p class="lead">20 versions. 16 to 20 use no gold. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
+  <ol id="list"></ol>
+</main>
+<script>
+  const V = ["Mockup Faithful","Evergreen Velvet","Papel Picado","Luces de Navidad","Speakeasy Deco","Flor de Nochebuena",
+    "Cartel de Fiesta","Navidad Tropical","Estrella de Belen","Neon Salsa","Regalo","Talavera","Esferas","Loteria","Lujo Editorial",
+    "Rojo y Verde (no gold)","Nieve (no gold)","Cabana de Pino (no gold)","Plata (silver, no gold)","Medianoche (no gold)"];
+  document.getElementById("list").innerHTML = V.map((name, i) => {
+    const id = "v" + String(i + 1).padStart(2, "0");
+    return `<li><a class="v" href="versions/${id}/"><img src="thumbs/${id}.jpg" alt="" loading="lazy" width="640" height="400">
+      <div><b>${i + 1}</b><span>${name}</span></div></a></li>`;
+  }).join("");
+</script>
+</body>
+</html>

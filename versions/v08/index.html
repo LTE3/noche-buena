@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#031a14">
+<link rel="icon" href="../../assets/decor/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,800;1,9..144,500&family=Hanken+Grotesk:wght@400;500;700&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add("js")</script>
+</head>
+<body class="splash-page" data-assets="../../assets">
+<div class="scene" data-splash aria-hidden="true"></div>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="stage">
+  <div class="sunstar" aria-hidden="true"><svg viewBox="-50 -50 100 100"><use href="#star"/></svg></div>
+  <h1 class="mark rise" style="--i:0"><span class="m1">Noche</span> <span class="m2">Buena</span></h1>
+  <p class="tag rise" style="--i:1">A Latin Holiday Experience</p>
+
+  <section class="count rise" style="--i:2" aria-label="Countdown to opening night">
+    <p class="count-label">Opening Night</p>
+    <div class="cells" role="timer">
+      <div class="cell"><b data-cd="d">00</b><span>Days</span></div>
+      <div class="cell"><b data-cd="h">00</b><span>Hours</span></div>
+      <div class="cell"><b data-cd="m">00</b><span>Minutes</span></div>
+      <div class="cell"><b data-cd="s">00</b><span>Seconds</span></div>
+    </div>
+    <p class="count-date" data-open-date></p>
+  </section>
+
+  <a class="enter rise" style="--i:3" href="home/">
+    <span class="enter-ring" aria-hidden="true"></span>
+    <span class="enter-t">New York City</span>
+    <span class="enter-s">Enter la casa</span>
+  </a>
+  <p class="hint rise" style="--i:4"><span class="hov">Click here to come in</span><span class="tch">Tap here to come in</span></p>
+
+  <ul class="flags mini rise" style="--i:5" data-flags aria-label="Flags"></ul>
+  <p class="note rise" style="--i:6">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+</main>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
