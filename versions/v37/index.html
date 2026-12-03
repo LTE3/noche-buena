@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1B5C">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%231F44B8'/%3E%3Cpath d='M16 4L17.91 11.38 24.49 7.51 20.62 14.09 28 16 20.62 17.91 24.49 24.49 17.91 20.62 16 28 14.09 20.62 7.51 24.49 11.38 17.91 4 16 11.38 14.09 7.51 7.51 14.09 11.38Z' fill='%23F4F7FF'/%3E%3Ccircle cx='16' cy='16' r='3' fill='%23FFC72C'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nb)document.documentElement.classList.remove('js')},3500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="splash">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="splash">
+  <div class="door">
+    <div class="door-in">
+      <svg class="lantern" viewBox="0 0 120 150" aria-hidden="true">
+        <defs>
+          <radialGradient id="lg" cx="50%" cy="50%" r="50%">
+            <stop offset="0" stop-color="#FFD960" stop-opacity=".75"/>
+            <stop offset="1" stop-color="#FFD960" stop-opacity="0"/>
+          </radialGradient>
+        </defs>
+        <g class="sway">
+          <line x1="60" y1="0" x2="60" y2="30" stroke="#F4F7FF" stroke-width="2"/>
+          <circle cx="60" cy="78" r="56" fill="url(#lg)"/>
+          <path d="M60 30 L67.65 59.52 L93.94 44.06 L78.48 70.35 L108 78 L78.48 85.65 L93.94 111.94 L67.65 96.48 L60 126 L52.35 96.48 L26.06 111.94 L41.52 85.65 L12 78 L41.52 70.35 L26.06 44.06 L52.35 59.52Z" fill="#FFC72C" stroke="#0B1B5C" stroke-width="2.4" stroke-linejoin="round"/>
+          <g stroke="#0B1B5C" stroke-opacity=".35" stroke-width="1.5" stroke-linecap="round">
+            <path d="M60 78 L60 32 M60 78 L92 46 M60 78 L106 78 M60 78 L92 110 M60 78 L60 124 M60 78 L28 110 M60 78 L14 78 M60 78 L28 46"/>
+          </g>
+          <circle cx="60" cy="78" r="12" fill="#FFF3C4" stroke="#0B1B5C" stroke-width="1.6"/>
+          <circle cx="60" cy="78" r="4.6" fill="#D3302B"/>
+          <path d="M60 126 V134" stroke="#F4F7FF" stroke-width="2"/>
+          <path d="M54 134 H66 L63 149 H57Z" fill="#D3302B" stroke="#0B1B5C" stroke-width="1.4" stroke-linejoin="round"/>
+        </g>
+      </svg>
+
+      <h1 class="wm">
+        <span class="sr">Noche Buena</span>
+        <span class="wm-row" aria-hidden="true">
+          <span class="lt c-w" style="--i:0;--b:80ms">N</span><span class="lt c-y" style="--i:1;--b:80ms">O</span><span class="lt c-b" style="--i:2;--b:80ms">C</span><span class="lt c-w" style="--i:3;--b:80ms">H</span><span class="lt c-r" style="--i:4;--b:80ms">E</span>
+        </span>
+        <span class="wm-row" aria-hidden="true">
+          <span class="lt c-y" style="--i:1;--b:80ms">B</span><span class="lt c-w" style="--i:2;--b:80ms">U</span><span class="lt c-b" style="--i:3;--b:80ms">E</span><span class="lt c-y" style="--i:4;--b:80ms">N</span><span class="lt c-w" style="--i:5;--b:80ms">A</span>
+        </span>
+      </h1>
+
+      <p class="tag rise" style="--d:.5s">A Latin Holiday Experience</p>
+
+      <section class="count rise" style="--d:.62s" aria-label="Countdown to opening night">
+        <p class="count-label" id="cdLabel">Opening Night</p>
+        <p class="count-date" id="openDate"></p>
+        <div class="cd" id="cd" role="timer">
+          <div class="cdt"><span class="cdn" data-u="d">00</span><span class="cdl">Days</span></div>
+          <div class="cdt"><span class="cdn" data-u="h">00</span><span class="cdl">Hours</span></div>
+          <div class="cdt"><span class="cdn" data-u="m">00</span><span class="cdl">Min</span></div>
+          <div class="cdt"><span class="cdn" data-u="s">00</span><span class="cdl">Sec</span></div>
+        </div>
+        <p class="cd-state" id="cdState" hidden></p>
+      </section>
+
+      <div class="enter-wrap rise" style="--d:.8s">
+        <a class="btn btn-sun enter" href="home/">Enter la casa<small>New York City</small></a>
+      </div>
+
+      <p class="note rise" style="--d:.95s">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+    </div>
+  </div>
+</main>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

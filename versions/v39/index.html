@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14110F">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%2314110F'/%3E%3Ccircle cx='25' cy='26' r='15' fill='%23FF2E93'/%3E%3Ccircle cx='40' cy='26' r='15' fill='%23FFD23A' fill-opacity='.85'/%3E%3Ccircle cx='32' cy='40' r='15' fill='%232F7BFF' fill-opacity='.85'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!document.documentElement.classList.contains('ready'))document.documentElement.classList.add('failsafe')},2200);</script>
+</head>
+<body data-page="splash">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<svg class="svgsprite" aria-hidden="true" focusable="false" width="0" height="0">
+  <defs><clipPath id="bclip"><circle cx="50" cy="62" r="34"/></clipPath></defs>
+  <symbol id="rm" viewBox="0 0 40 40"><circle cx="20" cy="20" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M20 0V40M0 20H40" stroke="currentColor" stroke-width="2" fill="none"/><circle cx="20" cy="20" r="2.5" fill="currentColor"/></symbol>
+  <symbol id="star-a" viewBox="0 0 100 100"><path d="M50 2L58.4 29.7L83.9 16.1L70.3 41.6L98 50L70.3 58.4L83.9 83.9L58.4 70.3L50 98L41.6 70.3L16.1 83.9L29.7 58.4L2 50L29.7 41.6L16.1 16.1L41.6 29.7Z"/></symbol>
+  <symbol id="star-b" viewBox="0 0 100 100"><path d="M50 14L58 42L86 50L58 58L50 86L42 58L14 50L42 42Z"/></symbol>
+  <symbol id="star-c" viewBox="0 0 100 100"><circle cx="50" cy="50" r="12" fill="none" stroke="currentColor" stroke-width="4"/></symbol>
+</svg>
+
+<main class="splash scr" id="top">
+  <div class="ht p" data-ht="radial" data-cx=".1" data-cy=".95" data-reach=".95" aria-hidden="true"></div>
+  <div class="ht y" data-ht="radial" data-cx=".95" data-cy=".05" data-reach=".9" aria-hidden="true"></div>
+  <svg class="rm tl" aria-hidden="true" viewBox="0 0 40 40"><use href="#rm" width="40" height="40"/></svg>
+  <svg class="rm tr" aria-hidden="true" viewBox="0 0 40 40"><use href="#rm" width="40" height="40"/></svg>
+  <svg class="rm bl" aria-hidden="true" viewBox="0 0 40 40"><use href="#rm" width="40" height="40"/></svg>
+  <svg class="rm br" aria-hidden="true" viewBox="0 0 40 40"><use href="#rm" width="40" height="40"/></svg>
+
+  <div class="s-in">
+    <div class="s-top">
+      <p class="mono rv" style="--d:0s">Tirada limitada &bull; Holiday 2026</p>
+      <div class="art" data-art="star-a star-b star-c" style="--d:.1s"></div>
+    </div>
+    <h1 class="wm solid3" data-ink style="--d:.05s"><span class="ln l1">Noche</span> <span class="ln l2">Buena</span></h1>
+    <p class="s-tag rv" style="--d:.5s">A Latin Holiday Experience</p>
+    <p class="mono s-blurb rv" style="--d:.56s">Feliz Navidad, New York.</p>
+
+    <section aria-label="Opening night">
+      <div class="cdhead">
+        <span class="mono">Opening night</span>
+        <span class="mono" id="openDate">Date coming soon</span>
+      </div>
+      <div class="cd" id="cdWrap" role="timer" aria-label="Countdown to opening night">
+        <div class="plate reg p1" style="--d:.6s"><i class="ink k2" aria-hidden="true"></i><b data-cd="d">00</b><span>Days</span></div>
+        <div class="plate reg p2" style="--d:.66s"><i class="ink k2" aria-hidden="true"></i><b data-cd="h">00</b><span>Hours</span></div>
+        <div class="plate reg p3" style="--d:.72s"><i class="ink k2" aria-hidden="true"></i><b data-cd="m">00</b><span>Min</span></div>
+        <div class="plate reg p4" style="--d:.78s"><i class="ink k2" aria-hidden="true"></i><b data-cd="s">00</b><span>Sec</span></div>
+      </div>
+      <p class="status" id="statusMsg" hidden></p>
+    </section>
+
+    <div class="enter-wrap reg" style="--d:.7s">
+      <i class="ink k2 gl" aria-hidden="true"></i>
+      <a class="enter" href="home/" data-act="enter">
+        <span>
+          <span class="e1 mono">New York City</span>
+          <span class="e2">Enter la casa</span>
+        </span>
+        <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M4 20H32M22 9L33 20L22 31" fill="none" stroke="#14110F" stroke-width="4" stroke-linecap="square"/></svg>
+      </a>
+    </div>
+    <p class="mono s-note rv" style="--d:.78s">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  </div>
+</main>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

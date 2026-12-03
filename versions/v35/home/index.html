@@ -1,0 +1,318 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta name="theme-color" content="#061330">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A1F44'/%3E%3Cpath d='M12 46C22 12 38 58 50 20' stroke='%23CFEFFA' stroke-width='5' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='20' r='6' fill='%23E23B45'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700;800&family=Gloock&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../styles.css">
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function(){ if(!window.__nbReady) document.documentElement.classList.add('show-all'); }, 2500);
+</script>
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="skate" viewBox="0 0 40 32">
+    <path d="M6 3h12v11c0 3 2 4 6 5 7 1.5 11 3 11 6v1H6z" fill="#F4FBFE"/>
+    <path d="M8 7h9M8 10h9M9 13h8" stroke="#E23B45" stroke-width="1.5" stroke-linecap="round" fill="none"/>
+    <rect x="6" y="24.6" width="29" height="2.6" rx="1" fill="#1B2D4F"/>
+    <rect x="9" y="27" width="2.2" height="2" fill="#BFD3DE"/><rect x="28" y="27" width="2.2" height="2" fill="#BFD3DE"/>
+    <rect x="3" y="28.6" width="36" height="2.2" rx="1.1" fill="#BFD3DE"/>
+  </symbol>
+</svg>
+
+<header class="bar">
+  <div class="bar-in">
+    <a class="brand" href="#hero" aria-label="Noche Buena, top of page">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#103063"/><path d="M12 46C22 12 38 58 50 20" stroke="#CFEFFA" stroke-width="5" fill="none" stroke-linecap="round"/><circle cx="50" cy="20" r="6" fill="#E23B45"/></svg>
+      Noche Buena
+    </a>
+    <nav class="nav-links" aria-label="Main">
+      <a href="#about">ABOUT</a>
+      <a href="#hours">HOURS</a>
+      <a href="#location">LOCATION</a>
+    </nav>
+    <a class="btn btn-sm" href="#reserve">Reserve</a>
+    <button type="button" class="burger" data-burger aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="menu" id="menu" data-menu aria-label="Menu" hidden>
+    <a href="#about">About <span>01</span></a>
+    <a href="#reserve">Reserve <span>02</span></a>
+    <a href="#hours">Hours <span>03</span></a>
+    <a href="#location">Location <span>04</span></a>
+  </nav>
+</header>
+
+<main>
+<section id="hero" aria-label="Noche Buena">
+  <div class="plaza">
+    <svg class="sky" data-skyline aria-hidden="true"></svg>
+    <ul class="flags" data-flags data-flag-base="../../../assets/flags/" aria-label="Flags of nine Latin countries"></ul>
+    <p class="plaza-cap">Nine flags, one noche<span class="names">Dominican Republic • Puerto Rico • Cuba • Jamaica • Colombia • Mexico • Venezuela • Honduras • El Salvador</span></p>
+  </div>
+
+  <div class="rink" data-rink-host>
+    <svg class="rink-art art-p" viewBox="0 0 360 560" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke-linecap="round">
+        <g stroke="#fff" stroke-opacity=".1" stroke-width="1.4">
+          <path d="M-10 90C80 40 140 150 250 80S350 40 380 90"/><path d="M-10 480C90 430 150 540 260 470S350 430 380 480"/>
+          <path d="M30 -10C60 120 20 220 80 330S40 470 90 570"/><path d="M330 -10C290 100 340 230 280 320S320 460 270 570"/>
+          <path d="M-10 300C60 250 130 350 200 290S320 250 380 310"/>
+        </g>
+        <line x1="0" y1="280" x2="360" y2="280" stroke="#E23B45" stroke-opacity=".45" stroke-width="5"/>
+        <circle cx="180" cy="280" r="46" stroke="#5CB8E6" stroke-opacity=".45" stroke-width="3"/>
+        <line x1="0" y1="165" x2="360" y2="165" stroke="#5CB8E6" stroke-opacity=".32" stroke-width="5"/>
+        <line x1="0" y1="395" x2="360" y2="395" stroke="#5CB8E6" stroke-opacity=".32" stroke-width="5"/>
+        <g stroke="#E23B45" stroke-opacity=".38" stroke-width="2.5">
+          <circle cx="80" cy="85" r="34"/><circle cx="280" cy="85" r="34"/><circle cx="80" cy="475" r="34"/><circle cx="280" cy="475" r="34"/>
+        </g>
+      </g>
+    </svg>
+    <svg class="rink-art art-l" viewBox="0 0 900 420" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g fill="none" stroke-linecap="round">
+        <g stroke="#fff" stroke-opacity=".1" stroke-width="1.4">
+          <path d="M-10 90C150 20 250 160 420 90S780 20 910 100"/><path d="M-10 340C160 280 260 400 430 330S760 290 910 350"/>
+          <path d="M80 -10C140 120 60 260 150 430"/><path d="M820 -10C760 130 850 260 760 430"/>
+        </g>
+        <line x1="450" y1="0" x2="450" y2="420" stroke="#E23B45" stroke-opacity=".45" stroke-width="6"/>
+        <circle cx="450" cy="210" r="62" stroke="#5CB8E6" stroke-opacity=".45" stroke-width="3"/>
+        <line x1="300" y1="0" x2="300" y2="420" stroke="#5CB8E6" stroke-opacity=".32" stroke-width="6"/>
+        <line x1="600" y1="0" x2="600" y2="420" stroke="#5CB8E6" stroke-opacity=".32" stroke-width="6"/>
+        <g stroke="#E23B45" stroke-opacity=".38" stroke-width="2.5">
+          <circle cx="170" cy="100" r="40"/><circle cx="170" cy="320" r="40"/><circle cx="730" cy="100" r="40"/><circle cx="730" cy="320" r="40"/>
+        </g>
+      </g>
+    </svg>
+    <svg class="rink-sim" data-rink aria-hidden="true"></svg>
+
+    <div class="rink-in">
+      <h1 class="wm-h st" style="--d:.05s">
+        <span class="sr">Noche Buena</span>
+        <svg class="wm" data-wm viewBox="0 0 400 200" aria-hidden="true" focusable="false">
+          <defs>
+            <linearGradient id="wmg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#BDE8F7"/></linearGradient>
+            <mask id="wmm" maskUnits="userSpaceOnUse" x="-20" y="0" width="440" height="200">
+              <path data-wm-mask pathLength="1" d="M-30 64C30 -10 100 110 200 50S350 -5 430 56" fill="none" stroke="#fff" stroke-width="84" stroke-linecap="round"/>
+              <path data-wm-mask pathLength="1" d="M430 156C360 100 290 210 200 150S50 100 -30 160" fill="none" stroke="#fff" stroke-width="84" stroke-linecap="round"/>
+              <rect class="wm-done" data-wm-done x="-20" y="0" width="440" height="200" fill="#fff"/>
+            </mask>
+          </defs>
+          <g class="wm-etch" fill="none" stroke-linecap="round">
+            <path class="t-ice" data-wm-trail pathLength="1" d="M-30 64C30 -10 100 110 200 50S350 -5 430 56" stroke="#CFEFFA" stroke-width="1.6"/>
+            <path class="t-ice" data-wm-trail pathLength="1" d="M430 156C360 100 290 210 200 150S50 100 -30 160" stroke="#CFEFFA" stroke-width="1.6"/>
+            <path data-wm-trail pathLength="1" d="M-20 104C60 92 110 116 190 102S330 92 420 106" stroke="#E23B45" stroke-width="4.5"/>
+          </g>
+          <g mask="url(#wmm)">
+            <text x="30" y="92" font-family="Gloock,Georgia,serif" font-size="112" textLength="340" lengthAdjust="spacingAndGlyphs" fill="url(#wmg)" stroke="#7CCBEA" stroke-width=".8">Noche</text>
+            <text x="30" y="190" font-family="Gloock,Georgia,serif" font-size="112" textLength="340" lengthAdjust="spacingAndGlyphs" fill="url(#wmg)" stroke="#7CCBEA" stroke-width=".8">Buena</text>
+          </g>
+          <g data-wm-lead></g>
+        </svg>
+      </h1>
+      <p class="tagline st" style="--d:.14s">A Latin Holiday Experience</p>
+      <p class="lede st" style="--d:.2s"><strong>Feliz Navidad, la casa is open.</strong> A Latin Christmas bar for the whole familia. Holiday cocktails, salsa on the floor, and a hidden speakeasy downstairs. Bring your people and stay for the parranda.</p>
+      <p class="sub st" style="--d:.26s">Cocktails • Music • Culture • Christmas Vibes</p>
+      <div class="cta-row st" style="--d:.32s">
+        <a class="btn" href="#reserve">Reserve a Table</a>
+        <a class="btn btn-ghost" href="#about">View Menu</a>
+      </div>
+      <div class="badges st" style="--d:.38s">
+        <span class="chip">Thursday to Sunday</span><span class="chip">Holiday 2026</span><span class="chip">New York City</span>
+      </div>
+      <div class="cd st" style="--d:.44s" data-cd>
+        <p class="cd-label" data-cd-label>Opening Night</p>
+        <p class="cd-date" data-cd-date></p>
+        <div class="cd-grid" data-cd-grid>
+          <div class="cd-cell"><b data-cd-n="d">00</b><span>Days</span></div>
+          <div class="cd-cell"><b data-cd-n="h">00</b><span>Hours</span></div>
+          <div class="cd-cell"><b data-cd-n="m">00</b><span>Mins</span></div>
+          <div class="cd-cell"><b data-cd-n="s">00</b><span>Secs</span></div>
+        </div>
+        <p class="cd-state" data-cd-state hidden></p>
+      </div>
+      <button type="button" class="hint st" style="--d:.5s" data-hint><i></i><span data-hint-text>Tap the ice to lay a trail</span></button>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <div class="wrap">
+    <svg class="swoosh rv" viewBox="0 0 390 30" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 20C60 2 110 30 190 14S320 4 400 18" fill="none" stroke="#CFEFFA" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/><circle cx="388" cy="18" r="0" fill="#E23B45"/></svg>
+    <div class="about-grid">
+      <div class="rv">
+        <p class="eyebrow">First time on the ice</p>
+        <h2 class="h2">About</h2>
+        <p class="body">Noche Buena is a Latin Christmas bar built around the night that matters most: the one with family, food, music, and nobody going home early.</p>
+        <p class="body">Upstairs is the main room, loud, warm, and dressed for the holidays. Downstairs, a hidden holiday speakeasy keeps things low and candlelit. On salsa nights, the floor belongs to the dancers.</p>
+        <p class="body"><strong>Come for the cocktails. Stay for the culture.</strong></p>
+      </div>
+      <div class="rv" style="--d:.1s">
+        <div class="famcard">
+          <svg data-family viewBox="0 0 340 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            <g fill="none" stroke-linecap="round" stroke="#fff" stroke-opacity=".1" stroke-width="1.4">
+              <path d="M-10 30C90 0 170 60 350 20"/><path d="M-10 180C80 150 200 200 350 160"/>
+            </g>
+            <path data-fam-path d="M-50 160C50 160 80 40 170 76S270 150 390 40" fill="none" stroke="#fff" stroke-opacity=".22" stroke-width="2.4" stroke-linecap="round"/>
+            <g data-fam-layer></g>
+          </svg>
+        </div>
+        <p class="famcap">La familia, first time on skates. Hold on tight.</p>
+      </div>
+    </div>
+    <div class="expect rv">
+      <h3>What to Expect</h3>
+      <ul>
+        <li>Holiday cocktails and zero-proof options</li>
+        <li>Latin hits, live energy, and salsa nights</li>
+        <li>Two rooms, including a hidden speakeasy downstairs</li>
+        <li>Flags, farolitos, and Christmas decor from across Latin America</li>
+        <li>A pan-Latin crowd that came to celebrate</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="reserve" class="sec">
+  <div class="wrap">
+    <svg class="swoosh rv" viewBox="0 0 390 30" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 14C70 30 130 0 210 16S330 28 400 10" fill="none" stroke="#CFEFFA" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="sec-head rv">
+      <p class="eyebrow">Skate rental counter</p>
+      <h2 class="h2">Reserve</h2>
+      <p class="dek">Pick your ticket, lace up, and glide in. Three ways to come to the party.</p>
+    </div>
+    <div class="tickets">
+      <article class="ticket rv" style="--tc:var(--teal-d)" data-card>
+        <div class="t-main">
+          <div class="t-top"><span>No. 01 • Skate rental</span><svg aria-hidden="true"><use href="#skate"/></svg></div>
+          <h3 class="t-title">Table Reservation</h3>
+          <p class="t-sub">Thursday to Sunday</p>
+          <ul class="t-list"><li>Pick your room, upstairs or downstairs</li><li>Holiday atmosphere all night</li></ul>
+        </div>
+        <div class="t-stub">
+          <p class="t-note">For 1-6 guests</p>
+          <button type="button" class="btn btn-light" data-reserve>Book Now</button>
+          <p class="soon" data-soon role="status" hidden>Reservations open soon. Check back, or come on in.</p>
+        </div>
+      </article>
+      <article class="ticket rv" style="--tc:var(--blue-d);--d:.1s" data-card>
+        <div class="t-main">
+          <div class="t-top"><span>No. 02 • Skate rental</span><svg aria-hidden="true"><use href="#skate"/></svg></div>
+          <h3 class="t-title">Holiday Package</h3>
+          <p class="t-sub">Price coming soon, per person</p>
+          <ul class="t-list"><li>Holiday cocktail (details soon)</li><li>Keepsake (details soon)</li><li>Perks to be announced</li></ul>
+        </div>
+        <div class="t-stub">
+          <p class="t-note">Details coming soon</p>
+          <button type="button" class="btn btn-light" data-reserve>Notify Me</button>
+          <p class="soon" data-soon role="status" hidden>The package list opens soon. We will have details here first.</p>
+        </div>
+      </article>
+      <article class="ticket rv" id="ticket-large" style="--tc:var(--red-d);--d:.2s" data-card>
+        <div class="t-main">
+          <div class="t-top"><span>No. 03 • Skate rental</span><svg aria-hidden="true"><use href="#skate"/></svg></div>
+          <h3 class="t-title">Large Parties &amp; Private Events</h3>
+          <p class="t-sub">Groups of 10+</p>
+          <ul class="t-list"><li>Group seating for your whole crew</li><li>Dedicated server</li></ul>
+        </div>
+        <div class="t-stub">
+          <p class="t-note">For parties of 10 or more</p>
+          <button type="button" class="btn btn-light" data-inquire>Email to Inquire</button>
+          <p class="soon" data-soon role="status" hidden>Inquiries open soon. Check back here for the email.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="hours" class="sec">
+  <div class="wrap">
+    <svg class="swoosh rv" viewBox="0 0 390 30" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 18C60 4 120 28 200 12S330 6 400 20" fill="none" stroke="#CFEFFA" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="sec-head rv">
+      <p class="eyebrow">Session times</p>
+      <h2 class="h2">Hours</h2>
+    </div>
+    <div class="hours-grid">
+      <div class="board-box rv">
+        <div class="board-h"><span>Open ice</span><i></i></div>
+        <ul class="board" data-hours aria-label="Opening hours"></ul>
+        <p class="closed" data-closed></p>
+      </div>
+      <div class="side">
+        <div class="card card-teal rv" style="--d:.08s">
+          <h3>Salsa Nights</h3>
+          <p>Live rhythm, open floor, and a crowd that actually dances. Beginners welcome, shoes you can move in recommended. Nights to be announced.</p>
+        </div>
+        <div class="card rv" style="--d:.16s" data-card>
+          <h3>Private Parties</h3>
+          <p>Host your familia in our hidden room. Limited nights; book early.</p>
+          <button type="button" class="btn" data-inquire>Inquire</button>
+          <p class="soon" data-soon role="status" hidden>Inquiries open soon. Check back here for the email.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="location" class="sec">
+  <div class="wrap">
+    <svg class="swoosh rv" viewBox="0 0 390 30" preserveAspectRatio="none" aria-hidden="true"><path d="M-10 12C70 28 140 0 210 16S330 26 400 12" fill="none" stroke="#CFEFFA" stroke-opacity=".45" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="loc-grid">
+      <div class="mapcard rv">
+        <svg viewBox="0 0 340 200" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="340" height="200" fill="#0E2B5B"/>
+          <path d="M250 -10C230 60 280 110 250 210L350 210L350 -10Z" fill="#0F6F85"/>
+          <g fill="#133A74">
+            <rect x="8" y="8" width="70" height="46" rx="4"/><rect x="88" y="8" width="60" height="46" rx="4"/><rect x="158" y="8" width="64" height="46" rx="4"/>
+            <rect x="8" y="64" width="70" height="40" rx="4"/><rect x="88" y="64" width="60" height="40" rx="4"/>
+            <rect x="8" y="114" width="70" height="40" rx="4"/><rect x="88" y="114" width="60" height="40" rx="4"/><rect x="158" y="114" width="64" height="40" rx="4"/>
+            <rect x="8" y="164" width="70" height="32" rx="4"/><rect x="88" y="164" width="60" height="32" rx="4"/><rect x="158" y="164" width="64" height="32" rx="4"/>
+          </g>
+          <rect x="158" y="64" width="64" height="40" rx="14" fill="#15668B" stroke="#F2FAFD" stroke-width="3"/>
+          <line x1="190" y1="66" x2="190" y2="102" stroke="#E23B45" stroke-width="2.5"/>
+          <path d="M164 92C176 78 186 100 198 84S214 76 218 82" fill="none" stroke="#fff" stroke-opacity=".8" stroke-width="1.6" stroke-linecap="round"/>
+          <path d="M190 62C190 62 178 48 178 40a12 12 0 1 1 24 0c0 8-12 22-12 22z" fill="#E23B45" stroke="#fff" stroke-width="2"/>
+          <circle cx="190" cy="40" r="4.5" fill="#fff"/>
+        </svg>
+      </div>
+      <div class="loc-t rv" style="--d:.1s">
+        <p class="eyebrow">Find the rink</p>
+        <h2 class="h2">Location</h2>
+        <p class="big">Hosted at <span data-venue>Stadium</span></p>
+        <p class="addr" data-address>Address coming soon</p>
+        <p class="addr"><span data-area>New York City</span></p>
+        <div class="map-btns" data-maps hidden>
+          <a class="btn btn-ghost" data-map-apple href="#location" target="_blank" rel="noopener">Apple Maps</a>
+          <a class="btn btn-ghost" data-map-google href="#location" target="_blank" rel="noopener">Google Maps</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="foot-sky"><svg class="sky" data-skyline data-tree aria-hidden="true"></svg></div>
+  <div class="foot-in">
+    <p class="fb">Noche Buena</p>
+    <p>© 2026 Noche Buena • New York City</p>
+    <a data-insta href="#hero" target="_blank" rel="noopener" hidden>Instagram</a>
+  </div>
+</footer>
+
+<script src="../../../shared/config.js"></script>
+<script src="../../../shared/snow.js"></script>
+<script src="../main.js"></script>
+</body>
+</html>

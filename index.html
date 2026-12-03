@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Noche Buena: 20 versions</title>
+<title>Noche Buena: 40 concepts</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#0B2419; --card:#7A0C14; --gold:#FFFFFF; --cream:#F7EEDD; --green:#14532D; }
+  :root { --bg:#17110F; --card:#2A1F1B; --gold:#FFFFFF; --cream:#F7EEDD; --green:#2A1F1B; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--cream); font:500 16px/1.45 Manrope, system-ui, sans-serif; }
   main { max-width: 1080px; margin: 0 auto; padding: 28px 16px 64px; }
@@ -32,17 +32,23 @@
 <body>
 <main>
   <h1>Noche Buena</h1>
-  <p class="lead">20 new concepts. Each one is a different idea, not a different colour. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
+  <p class="lead">40 concepts, all titled Noche Buena. 1 to 20 are red and green. 21 to 40 each have their own colours. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
   <ol id="list"></ol>
 </main>
 <script>
   const V = ["La Mesa","Medianoche","La Parranda","Pasaporte","Vinilo","La Ventana","Postal Aerea","El Arbol","Pirotecnia","La Bodega",
-    "Domino","La Pinata","La Pizarra","El Mapa","Tipografia","Calendario","La Emisora","Velitas","Diorama","El Tejido"];
+    "Domino","La Pinata","La Pizarra","El Mapa","Tipografia","Calendario","La Emisora","Velitas","Diorama","El Tejido",
+    "Paper flowers","Star chart","Champagne toast","Ponche","Coquito","Colourful street","Disco","Coloured bulbs","Streamers","Lanterns at dusk",
+    "Sunset","Wax-seal invitation","Hot chocolate","Peppermint","Ice rink","Wrapping paper","Painted tile","Three Kings","Screenprint poster","Nine flags"];
   const D = ["The dinner table from above","A clock running to midnight","Sheet music and a procession","Passport, stamps, boarding passes",
     "A salsa LP and its liner notes","Looking in through a frosted window","An airmail Christmas card","One tall tree, top to bottom",
     "Rooftop fireworks, tap to launch","A corner bodega at Christmas","Dominoes on green felt","A star pinata you can hit",
     "The bar chalkboard","Nine countries, routes to New York","Type only, no pictures","An advent calendar of doors",
-    "A vintage radio, nine stations","Candles and paper lanterns","A paper-cut pop-up scene","A woven blanket"];
+    "A vintage radio, nine stations","Candles and paper lanterns","A paper-cut pop-up scene","A woven blanket",
+    "Pink, magenta, red","Cobalt night, silver","Black and gold","Orange, cinnamon, plum","Cream and rum brown","Turquoise, coral, mango, pink",
+    "Violet, magenta, electric blue","Every bulb colour on black","Confetti colours on red","Amber, terracotta, purple dusk",
+    "Pink, orange, purple","Red velvet, gold, ivory","Chocolate, pink, cream","Red, white, candy pink","Ice blue, teal, red scarves",
+    "A different paper per section","Cobalt, white, yellow","Purple, crimson, gold","Pink, yellow, blue inks","Each flag's own colours"];
   document.getElementById("list").innerHTML = V.map((name, i) => {
     const id = "v" + String(i + 1).padStart(2, "0");
     return `<li><a class="v" href="versions/${id}/"><img src="thumbs/${id}.jpg" alt="" loading="lazy" width="640" height="400">
