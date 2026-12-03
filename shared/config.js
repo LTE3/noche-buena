@@ -26,7 +26,17 @@ window.NB = {
 
   email: "",                           // PLACEHOLDER. Empty = email buttons scroll to the reserve section.
   instagram: "",                       // PLACEHOLDER handle, without the @
-  reserveUrl: "",                      // set once the reservation page is live. Empty = scroll to #reserve.
+  reserveUrl: "/noche-buena/reserve/", // the booking page. Change the path when the site moves to its own domain.
+
+  // Booking. PLACEHOLDER package copied from the North Pole pop-up; owner to confirm.
+  resyVenueId: "",                     // Resy venue number. Empty = the table button says the Resy link is coming.
+  resyUrl: "",                         // or a full Resy page link
+  packageName: "Noche Buena Holiday Package",
+  packagePrice: 19.99,                 // per person, USD
+  packageIncludes: ["Custom branded mug", "Christmas hat", "1 signature cocktail", "20% off 1 dessert"],
+  maxPeople: 10,
+  stripePublishableKey: "",            // empty = DEMO MODE: nobody is charged, bookings stay on this device
+  apiBase: "",                         // booking backend address, set together with the Stripe key
 
   flags: [
     { code: "do", name: "Dominican Republic", ext: "webp" },

@@ -1,0 +1,85 @@
+/* Booking + admin pages. One neutral Noche Buena look; restyled to the winning concept later. */
+:root { --bg:#1A070D; --panel:#2A0D16; --line:rgba(255,243,223,.16); --cream:#FFF3DF; --muted:#D9B9A6;
+        --red:#D7263D; --red-d:#A3122A; --gold:#F0C36A; --green:#1E7A46; --ease:cubic-bezier(.23,1,.32,1); }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+html { overflow-x: clip; }
+body { margin: 0; background: radial-gradient(120% 70% at 50% 0%, #4A0F1E 0%, var(--bg) 60%) fixed var(--bg);
+       color: var(--cream); font: 500 16px/1.5 Manrope, system-ui, sans-serif; min-height: 100dvh; }
+.wrap { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 20px 18px 72px; }
+.wrap.wide { max-width: 1040px; }
+.back { display: inline-block; color: var(--muted); text-decoration: none; padding: 10px 0; min-height: 44px; }
+.back:hover { color: var(--cream); }
+.eyebrow, .steps { margin: 10px 0 2px; font-size: .74rem; letter-spacing: .2em; text-transform: uppercase; color: var(--gold); }
+h1 { margin: 0 0 14px; font: 600 clamp(2.6rem, 13vw, 4.4rem)/1 Fraunces, serif; letter-spacing: -.01em; }
+h1 em { color: var(--red); font-style: italic; }
+h2 { margin: 0 0 16px; font: 600 1.7rem/1.15 Fraunces, serif; }
+h3 { margin: 0 0 6px; font: 600 1.3rem/1.2 Fraunces, serif; }
+p { margin: 0 0 12px; }
+.fine { color: var(--muted); font-size: .88rem; }
+.demo { display: inline-block; padding: 8px 12px; border: 1px dashed var(--gold); border-radius: 8px; color: var(--gold); font-size: .88rem; }
+.step { margin-top: 22px; animation: in .42s var(--ease) both; }
+@keyframes in { from { opacity: 0; transform: translateY(10px); } }
+
+.choices { display: grid; gap: 14px; }
+@media (min-width: 640px) { .choices { grid-template-columns: 1.25fr 1fr; align-items: start; } }
+.card { background: var(--panel); border: 1px solid var(--line); border-top: 3px solid var(--red); border-radius: 12px; padding: 20px 18px; }
+.card.plain { border-top-color: var(--green); }
+.price { font: 600 2.2rem/1 Fraunces, serif; margin: 8px 0 12px; }
+.price small { font: 500 .9rem Manrope, sans-serif; color: var(--muted); }
+.ticks { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 7px; }
+.ticks li { padding-left: 26px; position: relative; }
+.ticks li::before { content: ""; position: absolute; left: 4px; top: .38em; width: 11px; height: 6px;
+                    border-left: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(-45deg); }
+
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 22px; border-radius: 10px;
+       border: 1px solid transparent; font: 700 1rem Manrope, sans-serif; text-decoration: none; cursor: pointer;
+       transition: transform .16s var(--ease), background-color .2s ease-out, border-color .2s ease-out; }
+.btn:active { transform: scale(.97); }
+.btn:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.btn.primary { background: var(--red); color: #fff; }
+.btn.ghost { background: transparent; color: var(--cream); border-color: var(--line); }
+.btn[disabled] { opacity: .55; cursor: default; }
+@media (hover:hover) { .btn.primary:hover { background: #E63950; transform: translateY(-1px); } .btn.ghost:hover { border-color: var(--cream); } }
+
+form { display: grid; gap: 14px; }
+label { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; }
+.opt { font-weight: 500; color: var(--muted); }
+input, select { width: 100%; min-height: 50px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line);
+                background: #16060B; color: var(--cream); font: 500 16px Manrope, sans-serif; }
+select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
+         background-position: calc(100% - 20px) 22px, calc(100% - 14px) 22px; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 36px; }
+.row { display: grid; grid-template-columns: 1fr 1.6fr; gap: 12px; }
+.err { color: #FFB4BC; background: rgba(215,38,61,.16); border: 1px solid rgba(215,38,61,.5); border-radius: 8px; padding: 10px 12px; }
+.actions { display: flex; gap: 10px; margin-top: 6px; }
+.actions .primary { flex: 1; }
+
+.summary { margin: 0 0 16px; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 6px 16px; }
+.summary div { display: flex; justify-content: space-between; gap: 16px; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.summary div:last-child { border-bottom: 0; }
+.summary dt { color: var(--muted); }
+.summary dd { margin: 0; text-align: right; font-weight: 700; overflow-wrap: anywhere; }
+.summary .total dd { font: 600 1.4rem Fraunces, serif; color: var(--gold); }
+.cardbox { border: 1px dashed var(--line); border-radius: 12px; padding: 16px; margin-bottom: 14px; color: var(--muted); background: #16060B; }
+.seal { margin: 6px 0 12px; animation: pop .5s var(--ease) both; }
+@keyframes pop { from { opacity: 0; transform: scale(.8); } }
+
+/* admin */
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 16px; }
+.stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
+.stat b { display: block; font: 600 1.7rem/1.1 Fraunces, serif; }
+.stat span { color: var(--muted); font-size: .8rem; }
+.tabs { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
+.tabs .btn { min-height: 44px; }
+.tabs .btn[aria-pressed="true"] { background: var(--cream); color: #2A0D16; }
+.tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin-bottom: 14px; }
+.tools label { flex: 1 1 180px; }
+.list { display: grid; gap: 10px; list-style: none; margin: 0; padding: 0; }
+.res { background: var(--panel); border: 1px solid var(--line); border-left: 3px solid var(--green); border-radius: 10px; padding: 12px 14px; }
+.res.inc { border-left-color: var(--gold); }
+.res .top { display: flex; justify-content: space-between; gap: 12px; font-weight: 700; }
+.res .meta { color: var(--muted); font-size: .9rem; overflow-wrap: anywhere; }
+.res a { color: var(--cream); }
+.empty { color: var(--muted); padding: 24px 0; }
+
+@media (prefers-reduced-motion: reduce) { .step, .seal { animation: none; } .btn { transition: none; } }
