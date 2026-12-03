@@ -1,134 +1,178 @@
+/* Noche Buena v07 - Postal Aerea. Shared by the entrance and home pages. */
 (function () {
-  "use strict";
+  'use strict';
+  window.__nbOk = true;
+
   var NB = window.NB || {};
-  var $ = function (s, r) { return (r || document).querySelector(s); };
-  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
-  var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var assets = document.body.getAttribute("data-assets") || "../../assets";
+  var doc = document;
+  function $(s, c) { return (c || doc).querySelector(s); }
+  function $$(s, c) { return Array.prototype.slice.call((c || doc).querySelectorAll(s)); }
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function setText(el, t) { if (el && el.textContent !== t) el.textContent = t; }
 
-  /* text from config */
-  $$("[data-nb]").forEach(function (el) {
-    var v = NB[el.getAttribute("data-nb")];
-    if (v) el.textContent = v;
-  });
+  /* ---------- countdown / postmark ---------- */
+  var openAt = new Date(NB.openingDate).getTime();
+  var closeAt = new Date(NB.closingDate).getTime();
+  var cd = {
+    d: $$('[data-cd="d"]'), h: $$('[data-cd="h"]'), m: $$('[data-cd="m"]'), s: $$('[data-cd="s"]')
+  };
+  var wraps = $$('[data-cd-wrap]');
+  var msgs = $$('[data-cd-msg]');
+  var kickers = $$('[data-pm-kicker]');
+  var mains = $$('[data-pm-main]');
+  var dates = $$('[data-open-date]');
 
-  /* marquee ribbons: build text, fill the width, duplicate for a seamless loop */
-  var words = ["Feliz Navidad", "Salsa", "Cocteles", "Parranda", "Noche Buena"];
-  $$("[data-marq]").forEach(function (track) {
-    var list = words.slice();
-    if (track.getAttribute("data-alt")) list = ["Cocteles", "Salsa", "Feliz Navidad", "Baile", "Familia"];
-    function add(t) { var s = document.createElement("span"); s.textContent = t; track.appendChild(s); }
-    var n = 0;
-    do { list.forEach(add); n++; } while (track.scrollWidth < window.innerWidth * 1.15 && n < 8);
-    $$("span", track).forEach(function (s) { track.appendChild(s.cloneNode(true)); });
-  });
-
-  /* flags */
-  var flagUl = $("[data-flags]");
-  if (flagUl && NB.flags) {
-    var rots = [-4, 3, -2, 4, -3, 2, -4, 3, -2];
-    NB.flags.forEach(function (f, i) {
-      var li = document.createElement("li");
-      li.style.setProperty("--i", i);
-      var wrap = document.createElement("span");
-      wrap.className = "fl";
-      wrap.style.setProperty("--r", rots[i % rots.length] + "deg");
-      var img = document.createElement("img");
-      img.src = assets + "/flags/" + f.code + "." + f.ext;
-      img.alt = f.name; img.width = 120; img.height = 80; img.decoding = "async";
-      wrap.appendChild(img); li.appendChild(wrap); flagUl.appendChild(li);
-    });
-    var cap = $("[data-flag-cap]");
-    if (cap) cap.textContent = NB.flags.map(function (f) { return f.name; }).join(" • ");
+  function fmtOpenDate() {
+    if (isNaN(openAt)) return 'Soon';
+    try {
+      var tz = 'America/New_York';
+      var day = new Intl.DateTimeFormat('en-US', { timeZone: tz, month: 'short', day: 'numeric' }).format(openAt);
+      var hr = new Intl.DateTimeFormat('en-US', { timeZone: tz, hour: 'numeric', hour12: true }).format(openAt);
+      return day + ' · ' + hr.replace(/[  ]/g, ' ');
+    } catch (e) { return 'Soon'; }
   }
+  function fmtShort() {
+    if (isNaN(openAt)) return 'Soon';
+    try {
+      return new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric' }).format(openAt);
+    } catch (e) { return 'Soon'; }
+  }
+  var dateLong = fmtOpenDate();
+  var dateShort = fmtShort();
 
-  /* countdown */
-  var open = new Date(NB.openingDate).getTime(), close = new Date(NB.closingDate).getTime();
-  var fmtD = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "long", month: "long", day: "numeric" });
-  var fmtT = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", hour: "numeric", minute: "2-digit" });
-  var dateLine = isNaN(open) ? "" : fmtD.format(open) + " • " + fmtT.format(open);
-  var cds = $$("[data-cd]");
-  function pad(n) { return n < 10 ? "0" + n : "" + n; }
+  function setAll(list, t) { list.forEach(function (el) { setText(el, t); }); }
+
   function tick() {
     var now = Date.now();
-    cds.forEach(function (cd) {
-      var label = $("[data-cd-label]", cd), date = $("[data-cd-date]", cd);
-      if (isNaN(open) || now >= open) {
-        cd.classList.add("live");
-        label.textContent = (!isNaN(close) && now >= close) ? "See you next Navidad" : "Now Open";
-        return;
+    var state = (isNaN(openAt) || now < openAt) ? 'before' : (isNaN(closeAt) || now < closeAt ? 'open' : 'after');
+    wraps.forEach(function (el) { el.hidden = state !== 'before'; });
+    msgs.forEach(function (el) {
+      el.hidden = state === 'before';
+      setText(el, state === 'open' ? 'Now Open' : 'See you next Navidad');
+    });
+    setAll(dates, dateLong);
+    if (state === 'before') {
+      var diff = Math.max(0, openAt - now);
+      var d = Math.floor(diff / 864e5);
+      var h = Math.floor((diff % 864e5) / 36e5);
+      var m = Math.floor((diff % 36e5) / 6e4);
+      var s = Math.floor((diff % 6e4) / 1e3);
+      setAll(cd.d, pad(d)); setAll(cd.h, pad(h)); setAll(cd.m, pad(m)); setAll(cd.s, pad(s));
+      setAll(kickers, 'Opening night');
+      setAll(mains, dateShort);
+    } else if (state === 'open') {
+      setAll(kickers, 'Now');
+      setAll(mains, 'Open');
+    } else {
+      setAll(kickers, 'See you next');
+      setAll(mains, 'Navidad');
+    }
+  }
+
+  var timer = null;
+  function startTimer() { if (!timer) { tick(); timer = setInterval(tick, 1000); } }
+  function stopTimer() { if (timer) { clearInterval(timer); timer = null; } }
+  if (wraps.length || kickers.length || mains.length) {
+    startTimer();
+    doc.addEventListener('visibilitychange', function () { if (doc.hidden) stopTimer(); else startTimer(); });
+  }
+
+  /* ---------- nav / hamburger ---------- */
+  var nav = $('[data-nav]');
+  var burger = $('[data-burger]');
+  var panel = $('[data-panel]');
+  function setMenu(open) {
+    if (!nav || !burger) return;
+    nav.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+  }
+  if (nav && burger && panel) {
+    burger.addEventListener('click', function () { setMenu(!nav.classList.contains('open')); });
+    $$('a', panel).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    doc.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+    doc.addEventListener('click', function (e) { if (!nav.contains(e.target)) setMenu(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth >= 860) setMenu(false); });
+  }
+
+  /* ---------- scroll reveals + postmarking ---------- */
+  var revealEls = $$('.rv, .hang');
+  if (revealEls.length) {
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -5% 0px' });
+      revealEls.forEach(function (el) { io.observe(el); });
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('in'); });
+    }
+  }
+
+  /* ---------- reserve links and buttons ---------- */
+  var reserveUrl = (NB.reserveUrl || '').trim();
+  $$('[data-reserve-link]').forEach(function (a) {
+    if (reserveUrl) { a.setAttribute('href', reserveUrl); a.setAttribute('rel', 'noopener'); }
+  });
+  $$('[data-book]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      if (reserveUrl) { window.location.assign(reserveUrl); return; }
+      var tag = btn.closest('.tag');
+      var msg = tag ? $('[data-soon]', tag) : null;
+      if (msg) {
+        msg.hidden = true;
+        void msg.offsetWidth;
+        msg.hidden = false;
       }
-      cd.classList.remove("live");
-      label.textContent = "Opening Night";
-      date.textContent = dateLine;
-      var s = Math.floor((open - now) / 1000);
-      var v = { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 };
-      Object.keys(v).forEach(function (k) { var b = $('[data-u="' + k + '"]', cd); if (b) b.textContent = pad(v[k]); });
-    });
-  }
-  var timer;
-  function start() { tick(); clearInterval(timer); timer = setInterval(tick, 1000); }
-  document.addEventListener("visibilitychange", function () { document.hidden ? clearInterval(timer) : start(); });
-  start();
-
-  if (document.body.getAttribute("data-page") !== "home") return;
-
-  /* hours + location */
-  var hl = $("[data-hours]");
-  if (hl && NB.hours) NB.hours.forEach(function (h) {
-    var li = document.createElement("li");
-    li.innerHTML = '<span class="d"></span><span class="dots"></span><span class="t"></span>';
-    $(".d", li).textContent = h.day; $(".t", li).textContent = h.time; hl.appendChild(li);
-  });
-  var cl = $("[data-closed]"); if (cl && NB.closedLine) cl.textContent = NB.closedLine;
-  var maps = $("[data-maps]");
-  if (maps && NB.mapsQuery) {
-    var q = encodeURIComponent(NB.mapsQuery);
-    $('[data-map="apple"]').href = "https://maps.apple.com/?q=" + q;
-    $('[data-map="google"]').href = "https://www.google.com/maps/search/?api=1&query=" + q;
-    maps.hidden = false;
-  }
-  var ig = $("[data-ig]");
-  if (ig && NB.instagram) { ig.href = "https://www.instagram.com/" + NB.instagram; ig.textContent = "@" + NB.instagram; ig.hidden = false; }
-
-  /* reserve + inquire buttons */
-  function toLink(btn, href) {
-    var a = document.createElement("a");
-    a.className = btn.className; a.href = href; a.innerHTML = btn.innerHTML;
-    btn.replaceWith(a);
-  }
-  $$("[data-reserve-link]").forEach(function (a) { if (NB.reserveUrl) a.href = NB.reserveUrl; });
-  $$("[data-inquire-link]").forEach(function (a) { if (NB.email) a.href = "mailto:" + NB.email; });
-  $$("[data-act]").forEach(function (b) {
-    var act = b.getAttribute("data-act");
-    if (act === "reserve" && NB.reserveUrl) return toLink(b, NB.reserveUrl);
-    if (act === "inquire" && NB.email) return toLink(b, "mailto:" + NB.email);
-    b.addEventListener("click", function () {
-      var soon = b.parentNode.querySelector(".soon");
-      if (soon) soon.classList.add("show");
     });
   });
-
-  /* menu */
-  var burger = $(".burger"), menu = $("#menu");
-  function setMenu(o) {
-    menu.classList.toggle("open", o);
-    burger.setAttribute("aria-expanded", o);
-    burger.setAttribute("aria-label", o ? "Close menu" : "Open menu");
-  }
-  burger.addEventListener("click", function () { setMenu(!menu.classList.contains("open")); });
-  $$("a", menu).forEach(function (a) { a.addEventListener("click", function () { setMenu(false); }); });
-  document.addEventListener("keydown", function (e) { if (e.key === "Escape") setMenu(false); });
-  document.addEventListener("click", function (e) {
-    if (menu.classList.contains("open") && !menu.contains(e.target) && !burger.contains(e.target)) setMenu(false);
+  var email = (NB.email || '').trim();
+  $$('[data-inquire]').forEach(function (a) {
+    if (email) a.setAttribute('href', 'mailto:' + email + '?subject=' + encodeURIComponent('Noche Buena: large party or private event'));
   });
-  matchMedia("(min-width:820px)").addEventListener("change", function () { setMenu(false); });
 
-  /* scroll reveals */
-  var targets = $$(".rv, .thump-r");
-  if (!("IntersectionObserver" in window) || reduce) { targets.forEach(function (t) { t.classList.add("in"); }); return; }
-  var io = new IntersectionObserver(function (es) {
-    es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } });
-  }, { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-  targets.forEach(function (t) { io.observe(t); });
+  /* ---------- hours ---------- */
+  var rows = $('[data-hours]');
+  if (rows && Array.isArray(NB.hours)) {
+    var today = '';
+    try { today = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'long' }).format(new Date()); } catch (e) {}
+    NB.hours.forEach(function (row) {
+      var li = doc.createElement('li');
+      var d = doc.createElement('span'); d.className = 'd'; d.textContent = row.day;
+      var dots = doc.createElement('span'); dots.className = 'dots'; dots.setAttribute('aria-hidden', 'true');
+      var t = doc.createElement('span'); t.className = 't'; t.textContent = row.time;
+      li.appendChild(d);
+      if (row.day === today) { var em = doc.createElement('em'); em.textContent = 'Today'; li.appendChild(em); }
+      li.appendChild(dots); li.appendChild(t);
+      rows.appendChild(li);
+    });
+  }
+  setText($('[data-closed]'), NB.closedLine || '');
+
+  /* ---------- location (address block) ---------- */
+  var venueEl = $('[data-addr-venue]');
+  if (venueEl) {
+    if (NB.venue) setText(venueEl, 'Hosted at ' + NB.venue); else venueEl.hidden = true;
+  }
+  var lineEl = $('[data-addr-line]');
+  if (lineEl) { if (NB.address) setText(lineEl, NB.address); else lineEl.hidden = true; }
+  setText($('[data-addr-city]'), NB.area || 'New York City');
+  setText($('[data-addr-area]'), NB.area || 'New York City');
+
+  var q = (NB.mapsQuery || '').trim();
+  var mapBox = $('[data-map]');
+  if (mapBox && q) {
+    var ap = $('[data-apple]', mapBox), gg = $('[data-google]', mapBox);
+    if (ap) ap.setAttribute('href', 'https://maps.apple.com/?q=' + encodeURIComponent(q));
+    if (gg) gg.setAttribute('href', 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(q));
+    mapBox.hidden = false;
+  }
+  var ig = $('[data-ig]');
+  var handle = (NB.instagram || '').trim().replace(/^@/, '');
+  if (ig && handle) {
+    ig.setAttribute('href', 'https://www.instagram.com/' + encodeURIComponent(handle));
+    ig.textContent = '@' + handle;
+    ig.hidden = false;
+  }
 })();

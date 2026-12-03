@@ -2,59 +2,63 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Noche Buena | A Latin Holiday Experience in NYC</title>
 <meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
-<meta name="theme-color" content="#5A0209">
+<meta name="theme-color" content="#06241a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
 <meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
-<link rel="icon" type="image/svg+xml" href="../../assets/decor/favicon.svg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b3325'/%3E%3Cpath d='M4 9h24M4 14h24M4 19h24M4 24h24' stroke='%23f6ead4' stroke-opacity='.45'/%3E%3Cellipse cx='13' cy='21' rx='5.5' ry='4' fill='%23ff5a66' transform='rotate(-22 13 21)'/%3E%3Cpath d='M17.6 20V6' stroke='%23ff5a66' stroke-width='2'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:wght@400;500;600;700&family=Yellowtail&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbReady)document.documentElement.classList.remove('js')},4000);</script>
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600&family=Fraunces:ital,opsz,wght@0,9..144,600..900;1,9..144,500..800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbReady){document.documentElement.classList.add('nomain')}},2500);</script>
 <link rel="stylesheet" href="styles.css">
 </head>
-<body class="splash">
+<body class="splash" data-assets="../../assets/">
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
 
 <main class="stage">
-  <div class="pp" data-pp="0" aria-hidden="true"></div>
+  <p class="eyebrow rise" style="--d:0">Una parranda en New York City</p>
 
-  <div class="splash-body">
-    <p class="eyebrow caps rise" style="--i:0">Feliz Navidad, New York</p>
-    <h1 class="wordmark">
-      <span class="sr">Noche Buena</span>
-      <span class="w1" aria-hidden="true"><span class="ch" style="--ci:0">N</span><span class="ch" style="--ci:1">o</span><span class="ch" style="--ci:2">c</span><span class="ch" style="--ci:3">h</span><span class="ch" style="--ci:4">e</span></span>
-      <span class="w2" aria-hidden="true"><span class="ch" style="--ci:5">B</span><span class="ch" style="--ci:6">u</span><span class="ch" style="--ci:7">e</span><span class="ch" style="--ci:8">n</span><span class="ch" style="--ci:9">a</span></span>
-    </h1>
-    <p class="tagline rise" style="--i:6">A Latin Holiday Experience</p>
-
-    <p class="cd-label caps rise" id="cd-label" style="--i:7">Opening Night</p>
-    <div class="cd rise" id="cd" style="--i:8" role="timer" aria-label="Countdown to opening night">
-      <div class="tile"><b data-cd="d">00</b><i>Days</i></div>
-      <div class="tile"><b data-cd="h">00</b><i>Hours</i></div>
-      <div class="tile"><b data-cd="m">00</b><i>Minutes</i></div>
-      <div class="tile"><b data-cd="s">00</b><i>Seconds</i></div>
-    </div>
-    <p class="opens rise" id="opens" style="--i:9" hidden></p>
-    <p class="open-state rise" id="open-state" style="--i:8" hidden></p>
-
-    <p class="blurb rise" style="--i:10">Two rooms, one big parranda. Holiday cocktails, Latin music, and a hidden speakeasy downstairs for anyone who knows where to look.</p>
-
-    <a class="enter rise" href="home/" style="--i:11">
-      <span class="t">New York City</span>
-      <span class="s">Enter la casa</span>
-    </a>
-    <p class="hint rise" style="--i:12">Click here to come in</p>
-    <p class="note rise" style="--i:13">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+  <div class="wm rise" style="--d:1">
+    <h1><span class="w1">Noche</span><span class="w2">Buena<i class="dot" aria-hidden="true"></i></span></h1>
   </div>
 
-  <div class="pp low" data-pp="2" aria-hidden="true"></div>
+  <p class="script rise" style="--d:2">A Latin Holiday Experience</p>
+
+  <div class="countdown rise" style="--d:3" data-countdown>
+    <p class="cd-label" data-cd-label>Opening Night</p>
+    <div class="measures" data-measures role="timer" aria-label="Time until opening night">
+      <div class="measure"><span class="n" data-cd-d>00</span><span class="u">Days</span></div>
+      <div class="measure"><span class="n" data-cd-h>00</span><span class="u">Hours</span></div>
+      <div class="measure"><span class="n" data-cd-m>00</span><span class="u">Min</span></div>
+      <div class="measure"><span class="n" data-cd-s>00</span><span class="u">Sec</span></div>
+    </div>
+    <p class="status" data-status hidden></p>
+  </div>
+
+  <p class="opening rise" style="--d:4" data-opening></p>
+
+  <div class="enter-wrap rise" style="--d:5">
+    <a class="enter" href="home/">Join the parranda<small>Enter la casa</small></a>
+  </div>
+
+  <div class="row-march rise" style="--d:6">
+    <button class="march" type="button" data-instrument="guiro" aria-label="Shake the guiro" style="--i:0"><span class="bob"></span></button>
+    <button class="march" type="button" data-instrument="maracas" aria-label="Shake the maracas" style="--i:1"><span class="bob"></span></button>
+    <button class="march" type="button" data-instrument="tambora" aria-label="Shake the tambora" style="--i:2"><span class="bob"></span></button>
+    <button class="march" type="button" data-instrument="trumpet" aria-label="Shake the trumpet" style="--i:3"><span class="bob"></span></button>
+    <button class="march" type="button" data-instrument="cuatro" aria-label="Shake the cuatro" style="--i:4"><span class="bob"></span></button>
+  </div>
+
+  <div class="groove compact rise" style="--d:7" data-groove aria-hidden="true"></div>
+
+  <p class="fine rise" style="--d:8">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
 </main>
 
-<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
 <script src="../../shared/config.js"></script>
 <script src="../../shared/snow.js"></script>
 <script src="main.js"></script>

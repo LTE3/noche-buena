@@ -2,48 +2,54 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Noche Buena | A Latin Holiday Experience in NYC</title>
 <meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
 <meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
-<meta name="theme-color" content="#3A0104">
-<link rel="icon" type="image/svg+xml" href="../../assets/decor/favicon.svg">
+<meta name="theme-color" content="#0b2f23">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230b2f23'/%3E%3Cpath d='M16 3l3.2 9.8L29 16l-9.8 3.2L16 29l-3.2-9.8L3 16l9.8-3.2z' fill='%23ec4046' stroke='%23f4e8ce' stroke-width='1.2' stroke-linejoin='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Alegreya+Sans:ital,wght@0,400;0,500;0,700;1,500&family=Yellowtail&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&family=IM+Fell+English+SC&family=Playfair+Display:ital,wght@0,700;0,900;1,700;1,900&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';setTimeout(function(){if(!window.__nbReady)document.documentElement.className+=' nb-fail'},2500);</script>
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.add('js')</script>
 </head>
-<body class="splash-body">
+<body data-root="../../">
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
-<main class="splash">
-  <div class="s-in">
-    <div class="s-star st" style="--s:0"><svg viewBox="0 0 100 100" aria-hidden="true"><g stroke="#2B0A0C" stroke-width="2.6" stroke-linejoin="round"><path fill="#E8AD48" d="M50 6 L57.65 31.52 L81.1 18.9 L68.48 42.35 L94 50 L68.48 57.65 L81.1 81.1 L57.65 68.48 L50 94 L42.35 68.48 L18.9 81.1 L31.52 57.65 L6 50 L31.52 42.35 L18.9 18.9 L42.35 31.52Z"/><circle fill="#B3202A" cx="50" cy="50" r="9"/></g></svg></div>
-    <h1 class="foil"><span class="st" style="--s:1">Noche</span><span class="st" style="--s:2">Buena</span></h1>
-    <p class="s-tag st" style="--s:3">A Latin Holiday Experience</p>
 
-    <div class="cd-wrap st" style="--s:4" data-cdwrap>
-      <p class="s-lbl">Opening Night</p>
-      <div class="cd" role="timer" aria-label="Countdown to opening night">
-        <div class="lt" style="--i:0"><div class="lt-in"><div class="card"><span class="num">1</span><b data-d>--</b><small>Days</small></div><div class="back"></div></div></div>
-        <div class="lt" style="--i:1"><div class="lt-in"><div class="card"><span class="num">2</span><b data-h>--</b><small>Hours</small></div><div class="back"></div></div></div>
-        <div class="lt" style="--i:2"><div class="lt-in"><div class="card"><span class="num">3</span><b data-m>--</b><small>Min</small></div><div class="back"></div></div></div>
-        <div class="lt" style="--i:3"><div class="lt-in"><div class="card"><span class="num">4</span><b data-s>--</b><small>Sec</small></div><div class="back"></div></div></div>
-      </div>
-      <p class="cd-note" data-opendate></p>
-    </div>
-    <p class="now foil st" style="--s:4" data-now hidden></p>
+<div class="splash">
+  <header class="splash-head">
+    <h1 class="wm st" style="--d:0">Noche <em>Buena</em></h1>
+    <p class="kicker st" style="--d:1">A Latin Holiday Experience</p>
+  </header>
 
-    <a class="enter st" style="--s:5" href="home/">
-      <span class="enter-t">New York City</span>
-      <span class="enter-s">Enter la casa</span>
-      <span class="enter-h">Click here to come in</span>
-    </a>
-    <p class="s-note st" style="--s:6">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+  <div class="splash-map mini st" style="--d:2">
+    <div class="map" data-map="splash"><div class="map-wrap" data-map-wrap></div></div>
   </div>
-</main>
+
+  <div class="cd-box st" style="--d:3">
+    <p class="cd-label" data-cd-label>Opening Night</p>
+    <p class="cd-date" data-open-date></p>
+    <div class="cd" data-cd-grid role="timer" aria-label="Countdown to opening night">
+      <div class="cd-c"><b data-d>--</b><span>Days</span></div>
+      <div class="cd-c"><b data-h>--</b><span>Hours</span></div>
+      <div class="cd-c"><b data-m>--</b><span>Min</span></div>
+      <div class="cd-c"><b data-s>--</b><span>Sec</span></div>
+    </div>
+    <p class="cd-msg" data-cd-msg hidden></p>
+  </div>
+
+  <a class="enter st" style="--d:4" href="home/">
+    <svg width="26" height="26" viewBox="-16 -16 32 32" aria-hidden="true"><path d="M0 -15 L3.2 -3.2 L15 0 L3.2 3.2 L0 15 L-3.2 3.2 L-15 0 L-3.2 -3.2 Z" fill="#f4e8ce"/></svg>
+    <span class="enter-t"><b>New York City</b><i>Enter la casa</i></span>
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#f4e8ce" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+  </a>
+
+  <p class="note st" style="--d:5">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+</div>
+
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
 <script src="../../shared/config.js"></script>
 <script src="../../shared/snow.js"></script>

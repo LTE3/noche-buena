@@ -5,135 +5,380 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Noche Buena | A Latin Holiday Experience in NYC</title>
 <meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
-<meta property="og:type" content="website">
 <meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
 <meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
-<meta name="theme-color" content="#3A0104">
-<link rel="icon" href="../../../assets/decor/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600;6..96,700;6..96,800&family=Jost:wght@400;500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#7a0f18">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%230f3d2e'/%3E%3Ccircle cx='16' cy='16' r='11' fill='%23f5e8d0'/%3E%3Ccircle cx='16' cy='16' r='6' fill='none' stroke='%23b3202a' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Figtree:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&display=swap" rel="stylesheet">
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function () { if (!window.__nbReady) document.documentElement.classList.add('reveal-all'); }, 2500);
+</script>
 <link rel="stylesheet" href="../styles.css">
 </head>
-<body data-root="../../../">
+<body>
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
-<header class="nav">
-  <div class="nav-in">
-    <a class="brand" href="#hero"><img src="../../../assets/decor/star.svg" alt="" width="20" height="20">Noche Buena</a>
-    <nav class="nav-links" aria-label="Main"><a href="#about">About</a><a href="#hours">Hours</a><a href="#location">Location</a></nav>
-    <a class="btn btn-gold" href="#reserve">Reserve</a>
-    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
-  </div>
-  <nav class="panel" id="menu" aria-label="Menu"><a href="#about">About</a><a href="#hours">Hours</a><a href="#location">Location</a><a href="#reserve">Reserve</a></nav>
+
+<svg class="sprite" aria-hidden="true" focusable="false">
+  <defs>
+    <!-- gradients -->
+    <linearGradient id="gPetal" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8a111c"/><stop offset=".6" stop-color="#c52a33"/><stop offset="1" stop-color="#e4474c"/></linearGradient>
+    <linearGradient id="gPetal2" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#a3161f"/><stop offset="1" stop-color="#ee5a58"/></linearGradient>
+    <linearGradient id="gLeaf" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#0c3a22"/><stop offset="1" stop-color="#2a8a58"/></linearGradient>
+    <radialGradient id="gPlate" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#fffdf6"/><stop offset=".6" stop-color="#efe3c8"/><stop offset="1" stop-color="#d6c39e"/></radialGradient>
+    <radialGradient id="gWell" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#f8efdb"/><stop offset="1" stop-color="#e2d0ae"/></radialGradient>
+    <radialGradient id="gBowl" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#fffaf0"/><stop offset=".65" stop-color="#eadbbd"/><stop offset="1" stop-color="#cfb98f"/></radialGradient>
+    <linearGradient id="gSteel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6f8f8"/><stop offset=".5" stop-color="#a9b2b7"/><stop offset="1" stop-color="#eef1f2"/></linearGradient>
+    <linearGradient id="gNap" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="rgba(255,255,255,.2)"/><stop offset=".5" stop-color="rgba(255,255,255,0)"/><stop offset="1" stop-color="rgba(0,0,0,.3)"/></linearGradient>
+    <radialGradient id="gDough" cx=".35" cy=".25" r=".9"><stop offset="0" stop-color="#ecc58f"/><stop offset=".7" stop-color="#cf9558"/><stop offset="1" stop-color="#a86c38"/></radialGradient>
+    <radialGradient id="gGlow"><stop offset="0" stop-color="rgba(255,205,120,.75)"/><stop offset="1" stop-color="rgba(255,170,70,0)"/></radialGradient>
+    <linearGradient id="gRibbon" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d73a41"/><stop offset="1" stop-color="#8d1520"/></linearGradient>
+
+    <!-- poinsettia -->
+    <path id="leafp" d="M0 0C11 -18 11 -52 0 -72C-11 -52 -11 -18 0 0Z"/>
+    <g id="petalg"><path d="M0 0C14 -18 13 -50 0 -64C-13 -50 -14 -18 0 0Z" stroke="rgba(70,0,8,.4)" stroke-width=".8"/><path d="M0 -8V-48" fill="none" stroke="rgba(255,225,225,.38)" stroke-width="1.2" stroke-linecap="round"/></g>
+    <g id="poin">
+      <g fill="url(#gLeaf)" stroke="rgba(0,30,15,.45)" stroke-width=".8">
+        <use href="#leafp" transform="rotate(20)"/><use href="#leafp" transform="rotate(80)"/><use href="#leafp" transform="rotate(140)"/>
+        <use href="#leafp" transform="rotate(200)"/><use href="#leafp" transform="rotate(260)"/><use href="#leafp" transform="rotate(320)"/>
+      </g>
+      <g fill="url(#gPetal)">
+        <use href="#petalg" transform="rotate(0)"/><use href="#petalg" transform="rotate(45)"/><use href="#petalg" transform="rotate(90)"/><use href="#petalg" transform="rotate(135)"/>
+        <use href="#petalg" transform="rotate(180)"/><use href="#petalg" transform="rotate(225)"/><use href="#petalg" transform="rotate(270)"/><use href="#petalg" transform="rotate(315)"/>
+      </g>
+      <g fill="url(#gPetal2)">
+        <use href="#petalg" transform="rotate(22.5) scale(.7)"/><use href="#petalg" transform="rotate(67.5) scale(.7)"/><use href="#petalg" transform="rotate(112.5) scale(.7)"/><use href="#petalg" transform="rotate(157.5) scale(.7)"/>
+        <use href="#petalg" transform="rotate(202.5) scale(.7)"/><use href="#petalg" transform="rotate(247.5) scale(.7)"/><use href="#petalg" transform="rotate(292.5) scale(.7)"/><use href="#petalg" transform="rotate(337.5) scale(.7)"/>
+      </g>
+      <circle r="9" fill="#6d1a1a"/>
+      <g fill="#c9c46a"><circle cx="0" cy="-4" r="2"/><circle cx="3.6" cy="-1.8" r="2"/><circle cx="3.2" cy="2.6" r="2"/><circle cx="-1" cy="4" r="2"/><circle cx="-3.6" cy="1" r="2"/><circle cx="-3" cy="-3" r="2"/></g>
+    </g>
+
+    <!-- pastelito (half-moon turnover seen from above) -->
+    <g id="pastel">
+      <ellipse cx="42" cy="36" rx="38" ry="5.5" fill="rgba(60,30,10,.28)"/>
+      <path d="M4 35A38 33 0 0 1 80 35Z" fill="url(#gDough)" stroke="rgba(110,60,25,.55)" stroke-width="1"/>
+      <path d="M9 32H75" fill="none" stroke="rgba(110,60,25,.6)" stroke-width="3.4" stroke-dasharray="2.4 2.6"/>
+      <path d="M14 26A30 24 0 0 1 36 10" fill="none" stroke="rgba(255,248,225,.55)" stroke-width="3" stroke-linecap="round"/>
+      <path d="M52 17l4 3M58 22l4 3" stroke="rgba(110,60,25,.5)" stroke-width="1.4" stroke-linecap="round"/>
+      <ellipse cx="42" cy="6" rx="3" ry="1.8" fill="rgba(90,45,15,.7)"/>
+    </g>
+
+    <!-- cutlery -->
+    <symbol id="fork" viewBox="0 0 24 170">
+      <g fill="url(#gSteel)" stroke="rgba(70,80,85,.6)" stroke-width=".6">
+        <rect x="2" y="0" width="3.4" height="34" rx="1.7"/><rect x="10.3" y="0" width="3.4" height="34" rx="1.7"/><rect x="18.6" y="0" width="3.4" height="34" rx="1.7"/>
+        <path d="M2 28H22C22 41 17.5 46 14.8 49V152Q17 166 12 166Q7 166 9.2 152V49C6.5 46 2 41 2 28Z"/>
+      </g>
+    </symbol>
+    <symbol id="knife" viewBox="0 0 24 170">
+      <path d="M11 2C19 5 21 24 21 56V152Q21 168 16 168H11Z" fill="url(#gSteel)" stroke="rgba(70,80,85,.6)" stroke-width=".6"/>
+      <path d="M11 88H21" stroke="rgba(70,80,85,.45)" stroke-width="1"/>
+    </symbol>
+
+    <!-- place setting pieces -->
+    <g id="plateg">
+      <ellipse cx="5" cy="9" rx="142" ry="140" fill="rgba(0,0,0,.34)"/>
+      <circle r="140" fill="url(#gPlate)"/>
+      <circle r="139" fill="none" stroke="rgba(120,90,50,.4)" stroke-width="1.5"/>
+      <circle r="124" fill="none" style="stroke:var(--band)" stroke-width="5"/>
+      <circle r="112" fill="none" style="stroke:var(--band)" stroke-width="7" stroke-dasharray="0.1 14.33" stroke-linecap="round"/>
+      <circle r="94" fill="url(#gWell)"/>
+      <circle r="94" fill="none" stroke="rgba(120,90,50,.3)" stroke-width="1.5"/>
+      <path d="M-104 -70A126 126 0 0 1 56 -112" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g id="napg">
+      <rect x="-112" y="-112" width="224" height="224" rx="6" transform="rotate(45)" style="fill:var(--nap)"/>
+      <rect x="-112" y="-112" width="224" height="224" rx="6" transform="rotate(45)" fill="url(#gNap)"/>
+      <rect x="-100" y="-100" width="200" height="200" rx="3" transform="rotate(45)" fill="none" stroke="rgba(255,255,255,.55)" stroke-width="1.5" stroke-dasharray="5 4"/>
+      <path d="M-79 79L79 -79" stroke="rgba(0,0,0,.18)" stroke-width="2"/>
+    </g>
+    <g id="bow">
+      <path d="M0 0C-30 -34 -52 -10 -36 6C-26 14 -10 8 0 0Z" fill="url(#gRibbon)"/>
+      <path d="M0 0C30 -34 52 -10 36 6C26 14 10 8 0 0Z" fill="url(#gRibbon)"/>
+      <path d="M-6 4L-22 34L-10 28L-4 38Z" fill="#8d1520"/>
+      <path d="M6 4L22 34L10 28L4 38Z" fill="#a31c27"/>
+      <circle r="8" fill="#c42a34"/><circle cx="-2" cy="-2" r="3" fill="rgba(255,255,255,.35)"/>
+    </g>
+    <g id="holly">
+      <path d="M0 0C14 -14 30 -8 34 4C24 2 20 12 10 8C6 14 -4 8 0 0Z" fill="url(#gLeaf)" stroke="rgba(0,30,15,.5)" stroke-width=".8"/>
+      <path d="M0 0C-14 -14 -30 -8 -34 4C-24 2 -20 12 -10 8C-6 14 4 8 0 0Z" fill="url(#gLeaf)" stroke="rgba(0,30,15,.5)" stroke-width=".8"/>
+      <circle cx="-4" cy="-3" r="5" fill="#c42a34"/><circle cx="5" cy="-4" r="5" fill="#b3202a"/><circle cx="0" cy="5" r="5" fill="#d23a40"/>
+      <circle cx="-5.5" cy="-5" r="1.4" fill="rgba(255,255,255,.6)"/><circle cx="3.5" cy="-6" r="1.4" fill="rgba(255,255,255,.6)"/>
+    </g>
+  </defs>
+</svg>
+
+<div class="edge" aria-hidden="true"></div>
+
+<header class="nav" id="top">
+  <a class="brand" href="#hero">Noche Buena</a>
+  <nav class="nav-links" aria-label="Primary">
+    <a href="#about">About</a>
+    <a href="#hours">Hours</a>
+    <a href="#location">Location</a>
+  </nav>
+  <a class="btn btn--sm" href="#reserve" data-reserve-link>Reserve</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu" data-burger>
+    <span></span><span></span><span></span>
+  </button>
 </header>
-<main class="page">
-  <section class="hero" id="hero">
-    <div data-palm class="palm" aria-hidden="true"></div>
-    <div class="hero-in">
-      <div class="star-wrap stage" style="--i:0"><img src="../../../assets/decor/star.svg" alt="" width="64" height="64"></div>
-      <h1 class="wm stage" style="--i:1" aria-label="Noche Buena"><span class="a" aria-hidden="true">Noche</span><span class="b" aria-hidden="true">Buena</span></h1>
-      <div class="rule go stage" style="--i:2" aria-hidden="true"><i></i></div>
-      <p class="tag stage" style="--i:3">A Latin Holiday Experience</p>
-      <p class="sub stage" style="--i:4">Cocktails &bull; Music &bull; Culture &bull; Christmas Vibes</p>
-      <p class="hero-status stage" style="--i:5"><span data-status>Opening Night</span><span class="state-before"> &middot; <span data-open-date></span></span></p>
-      <p class="lede stage" style="--i:6">Feliz Navidad, la casa is open. A Latin Christmas bar for the whole familia. Holiday cocktails, salsa on the floor, and a hidden speakeasy downstairs. Bring your people and stay for the parranda.</p>
-      <div class="ctas stage" style="--i:7"><a class="btn btn-gold" href="#reserve">Reserve a Table</a><a class="btn btn-line" href="#about">View Menu</a></div>
-      <ul class="badges stage" style="--i:8"><li>Thursday - Sunday</li><li>Holiday 2026</li><li>New York City</li></ul>
-      <ul class="flags" data-flags aria-label="Flags of the Latin communities we celebrate"></ul>
-      <p class="flag-cap stage" style="--i:12" data-flag-cap></p>
+<div class="menu-panel" id="menu" data-menu aria-hidden="true">
+  <p class="eyebrow">Pull up a chair</p>
+  <a href="#about" data-menu-link>About</a>
+  <a href="#hours" data-menu-link>Hours</a>
+  <a href="#location" data-menu-link>Location</a>
+  <a class="btn" href="#reserve" data-menu-link>Reserve a Table</a>
+</div>
+
+<main>
+  <!-- HERO: the centrepiece, and the toothpick flags in a platter of pastelitos -->
+  <section id="hero" class="hero">
+    <div class="hero__copy">
+      <p class="kicker in" style="--i:0">Feliz Navidad, la casa is open.</p>
+      <h1 class="in" style="--i:1">Noche <em>Buena</em></h1>
+      <p class="tagline in" style="--i:2">A Latin Holiday Experience</p>
+      <p class="subline in" style="--i:3">Cocktails • Music • Culture • Christmas Vibes</p>
+      <p class="status in" style="--i:4" data-status></p>
+      <div class="cta-row in" style="--i:5">
+        <a class="btn" href="#reserve" data-reserve-link>Reserve a Table</a>
+        <a class="btn btn--ghost" href="#about">View Menu</a>
+      </div>
+    </div>
+
+    <div class="hero__piece in" style="--i:3;--er:6deg">
+      <svg class="piece" viewBox="0 0 240 240" role="img" aria-label="A poinsettia centrepiece on a lace doily between two lit candles">
+        <circle cx="127" cy="129" r="112" fill="rgba(0,0,0,.34)"/>
+        <circle cx="120" cy="120" r="106" fill="#f5e8d0"/>
+        <circle cx="120" cy="120" r="106" fill="none" stroke="#f5e8d0" stroke-width="12" stroke-dasharray="0.1 17.52" stroke-linecap="round"/>
+        <circle cx="120" cy="120" r="96" fill="none" stroke="rgba(179,32,42,.5)" stroke-width="1.6" stroke-dasharray="4 5"/>
+        <circle cx="120" cy="120" r="88" fill="none" stroke="rgba(179,32,42,.28)" stroke-width="1"/>
+        <circle cx="127" cy="128" r="80" fill="rgba(60,30,10,.3)"/>
+        <circle cx="120" cy="120" r="80" fill="url(#gBowl)"/>
+        <circle cx="120" cy="120" r="74" fill="none" stroke="rgba(179,32,42,.55)" stroke-width="2" stroke-dasharray="3 4"/>
+        <g transform="translate(120 120)"><g class="piece__flower"><use href="#poin" transform="scale(.9)"/></g></g>
+        <g class="candle" transform="translate(30 208)">
+          <circle class="glow" r="30" fill="url(#gGlow)"/>
+          <circle cx="3" cy="4" r="14" fill="rgba(0,0,0,.3)"/>
+          <circle r="13" fill="#f5e8d0"/><circle r="13" fill="none" stroke="rgba(120,90,50,.4)"/>
+          <circle cx="-4" cy="-4" r="4" fill="rgba(255,255,255,.7)"/>
+          <ellipse class="flame" cx="0" cy="0" rx="4.2" ry="6.6" fill="#ffe7a0"/>
+          <ellipse cx="0" cy="1.5" rx="2" ry="3" fill="#fff"/>
+        </g>
+        <g class="candle" transform="translate(212 208)">
+          <circle class="glow" r="30" fill="url(#gGlow)"/>
+          <circle cx="3" cy="4" r="14" fill="rgba(0,0,0,.3)"/>
+          <circle r="13" fill="#f5e8d0"/><circle r="13" fill="none" stroke="rgba(120,90,50,.4)"/>
+          <circle cx="-4" cy="-4" r="4" fill="rgba(255,255,255,.7)"/>
+          <ellipse class="flame" cx="0" cy="0" rx="4.2" ry="6.6" fill="#ffe7a0"/>
+          <ellipse cx="0" cy="1.5" rx="2" ry="3" fill="#fff"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="platter in" style="--i:5" aria-label="The nine flags">
+      <ul class="flags" data-flags>
+        <li class="flag-cell" style="--i:0"><button class="flag" type="button" data-name="Dominican Republic"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/do.webp" alt="Dominican Republic" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:1"><button class="flag" type="button" data-name="Puerto Rico"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/pr.svg" alt="Puerto Rico" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:2"><button class="flag" type="button" data-name="Cuba"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/cu.svg" alt="Cuba" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:3"><button class="flag" type="button" data-name="Jamaica"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/jm.svg" alt="Jamaica" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:4"><button class="flag" type="button" data-name="Colombia"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/co.svg" alt="Colombia" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:5"><button class="flag" type="button" data-name="Mexico"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/mx.webp" alt="Mexico" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:6"><button class="flag" type="button" data-name="Venezuela"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/ve.svg" alt="Venezuela" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:7"><button class="flag" type="button" data-name="Honduras"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/hn.svg" alt="Honduras" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+        <li class="flag-cell" style="--i:8"><button class="flag" type="button" data-name="El Salvador"><span class="flag__sway"><span class="flag__pole"></span><span class="flag__paper"><img src="../../../assets/flags/sv.webp" alt="El Salvador" width="90" height="60"></span></span><svg class="pastel" viewBox="0 0 84 44" aria-hidden="true"><use href="#pastel"/></svg></button></li>
+      </ul>
+      <p class="flag-caption" data-flag-caption aria-live="polite">Nine countries, one table.</p>
     </div>
   </section>
 
-  <section class="sec paper" id="about">
-    <div class="wrap">
-      <div class="rv"><h2 class="h2">About &amp; What to Expect</h2><div class="rule" aria-hidden="true"><i></i></div></div>
-      <div class="cols">
-        <div class="col rv" style="--d:1">
-          <h3>About</h3>
-          <p>Noche Buena is a Latin Christmas bar built around the night that matters most: the one with family, food, music, and nobody going home early.</p>
-          <p>Upstairs is the main room, loud, warm, and dressed for the holidays. Downstairs, a hidden holiday speakeasy keeps things low and candlelit. On salsa nights, the floor belongs to the dancers.</p>
+  <!-- ABOUT -->
+  <section id="about" class="sec">
+    <div class="about-grid">
+      <article class="recipe" data-settle style="--sx:-60px;--sy:26px;--sr:-6deg">
+        <h2>About</h2>
+        <p>Noche Buena is a Latin Christmas bar built around the night that matters most: the one with family, food, music, and nobody going home early.</p>
+        <p>Upstairs is the main room, loud, warm, and dressed for the holidays. Downstairs, a hidden holiday speakeasy keeps things low and candlelit. On salsa nights, the floor belongs to the dancers.</p>
+        <p class="hand">Come for the cocktails. Stay for the culture.</p>
+      </article>
+      <div class="expect">
+        <h3>What to Expect</h3>
+        <ol class="tents">
+          <li><div class="tent" data-settle style="--sx:60px;--sy:20px;--sr:5deg;--r:.8deg;--d:0ms">Holiday cocktails and zero-proof options</div></li>
+          <li><div class="tent" data-settle style="--sx:-60px;--sy:20px;--sr:-5deg;--r:-.7deg;--d:70ms">Latin hits, live energy, and salsa nights</div></li>
+          <li><div class="tent" data-settle style="--sx:60px;--sy:20px;--sr:5deg;--r:.5deg;--d:140ms">Two rooms, including a hidden speakeasy downstairs</div></li>
+          <li><div class="tent" data-settle style="--sx:-60px;--sy:20px;--sr:-5deg;--r:-.9deg;--d:210ms">Flags, farolitos, and Christmas decor from across Latin America</div></li>
+          <li><div class="tent" data-settle style="--sx:60px;--sy:20px;--sr:5deg;--r:.6deg;--d:280ms">A pan-Latin crowd that came to celebrate</div></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE: three place settings, tap a name card to turn it over -->
+  <section id="reserve" class="sec">
+    <div class="sec-head">
+      <p class="kicker">Your seat is waiting</p>
+      <h2>Reserve</h2>
+      <p>Pick a place setting and tap its name card to turn it over.</p>
+    </div>
+    <div class="settings">
+
+      <!-- 1 table -->
+      <article class="setting" data-settle style="--sx:-70px;--sy:40px;--sr:-6deg;--d:0ms">
+        <svg class="setting__art" viewBox="0 0 380 380" aria-hidden="true">
+          <use href="#napg" transform="translate(190 190)" style="--nap:#b3202a"/>
+          <use href="#plateg" transform="translate(190 190)" style="--band:#b3202a"/>
+          <use href="#holly" transform="translate(190 66) scale(.9)"/>
+          <use class="cut" href="#fork" x="22" y="105" width="22" height="160"/>
+          <use class="cut" href="#knife" x="336" y="105" width="22" height="160"/>
+        </svg>
+        <div class="namecard" data-card>
+          <div class="namecard__inner">
+            <button class="face face--front" type="button" aria-expanded="false" data-flip>
+              <span class="face-kick">Reserva</span>
+              <span class="face-name">Table Reservation</span>
+              <span class="face-hint">Tap to turn the card</span>
+            </button>
+            <div class="face face--back" inert>
+              <span class="face-name">Table Reservation</span>
+              <span class="face-sub">Thursday to Sunday • 1 to 6 guests</span>
+              <ul><li>Pick your room, upstairs or downstairs</li><li>Holiday atmosphere all night</li></ul>
+              <a class="btn" href="#reserve" data-book>Book Now</a>
+              <p class="soon" data-soon hidden></p>
+              <button class="turn" type="button" data-unflip>Turn back</button>
+            </div>
+          </div>
         </div>
-        <div class="col rv" style="--d:2">
-          <h3>What to Expect</h3>
-          <ul class="ticks">
-            <li>Holiday cocktails and zero-proof options</li>
-            <li>Latin hits, live energy, and salsa nights</li>
-            <li>Two rooms, including a hidden speakeasy downstairs</li>
-            <li>Flags, farolitos, and Christmas decor from across Latin America</li>
-            <li>A pan-Latin crowd that came to celebrate</li>
+      </article>
+
+      <!-- 2 package -->
+      <article class="setting" data-settle style="--sx:0px;--sy:60px;--sr:3deg;--d:90ms">
+        <svg class="setting__art" viewBox="0 0 380 380" aria-hidden="true">
+          <use href="#napg" transform="translate(190 190)" style="--nap:#14532d"/>
+          <use href="#plateg" transform="translate(190 190)" style="--band:#1e6b45"/>
+          <use href="#bow" transform="translate(190 62) scale(.95)"/>
+          <use class="cut" href="#fork" x="22" y="105" width="22" height="160"/>
+          <use class="cut" href="#knife" x="336" y="105" width="22" height="160"/>
+        </svg>
+        <div class="namecard" data-card>
+          <div class="namecard__inner">
+            <button class="face face--front" type="button" aria-expanded="false" data-flip>
+              <span class="face-kick">Regalo</span>
+              <span class="face-name">Holiday Package</span>
+              <span class="face-hint">Tap to turn the card</span>
+            </button>
+            <div class="face face--back" inert>
+              <span class="face-name">Holiday Package</span>
+              <span class="face-sub">Price coming soon • Details coming soon</span>
+              <ul><li>Holiday cocktail</li><li>Keepsake</li><li>More perks to be announced</li></ul>
+              <a class="btn" href="#reserve" data-book>Notify Me</a>
+              <p class="soon" data-soon hidden></p>
+              <button class="turn" type="button" data-unflip>Turn back</button>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 large parties -->
+      <article class="setting" data-settle style="--sx:70px;--sy:40px;--sr:6deg;--d:180ms" id="large-setting">
+        <svg class="setting__art" viewBox="0 0 380 380" aria-hidden="true">
+          <use href="#plateg" transform="translate(52 56) scale(.42)" style="--band:#b3202a"/>
+          <use href="#plateg" transform="translate(328 56) scale(.42)" style="--band:#1e6b45"/>
+          <use href="#plateg" transform="translate(52 324) scale(.42)" style="--band:#1e6b45"/>
+          <use href="#plateg" transform="translate(328 324) scale(.42)" style="--band:#b3202a"/>
+          <use href="#napg" transform="translate(190 190)" style="--nap:#e9dcc0"/>
+          <use href="#plateg" transform="translate(190 190)" style="--band:#7a0f18"/>
+          <use class="cut" href="#fork" x="22" y="105" width="22" height="160"/>
+          <use class="cut" href="#knife" x="336" y="105" width="22" height="160"/>
+        </svg>
+        <div class="namecard" data-card>
+          <div class="namecard__inner">
+            <button class="face face--front" type="button" aria-expanded="false" data-flip>
+              <span class="face-kick">La familia</span>
+              <span class="face-name face-name--long">Large Parties &amp; Private Events</span>
+              <span class="face-hint">Tap to turn the card</span>
+            </button>
+            <div class="face face--back" inert>
+              <span class="face-name face-name--long">Large Parties &amp; Private Events</span>
+              <span class="face-sub">Groups of 10 or more</span>
+              <ul><li>Group seating for your whole crew</li><li>Dedicated server</li></ul>
+              <a class="btn" href="#reserve" data-inquire>Email to Inquire</a>
+              <p class="soon" data-soon hidden></p>
+              <button class="turn" type="button" data-unflip>Turn back</button>
+            </div>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- HOURS: written on a folded menu card -->
+  <section id="hours" class="sec">
+    <div class="hours-grid">
+      <article class="menucard" data-settle style="--sx:0px;--sy:50px;--sr:-5deg">
+        <div class="menucard__top">
+          <p class="eyebrow">La casa abre</p>
+          <h2>Hours</h2>
+          <p>Thursday to Sunday, from five.</p>
+        </div>
+        <div class="menucard__bottom">
+          <ul class="hours-list" data-hours>
+            <li class="hours-row"><span class="day">Thursday</span><span class="dots"></span><span class="time">5 PM – 12 AM</span></li>
+            <li class="hours-row"><span class="day">Friday</span><span class="dots"></span><span class="time">5 PM – 2 AM</span></li>
+            <li class="hours-row"><span class="day">Saturday</span><span class="dots"></span><span class="time">5 PM – 2 AM</span></li>
+            <li class="hours-row"><span class="day">Sunday</span><span class="dots"></span><span class="time">5 PM – 2 AM</span></li>
           </ul>
+          <p class="closed" data-closed>Monday – Wednesday: closed</p>
         </div>
-        <div class="col pull-c rv" style="--d:3">
-          <div class="pull"><img src="../../../assets/decor/star.svg" alt="" width="34" height="34"><p>Come for the cocktails. Stay for the culture.</p><span>Feliz Navidad</span></div>
+      </article>
+
+      <div class="side-cards">
+        <article class="mini mini--salsa" data-settle style="--sx:70px;--sy:20px;--sr:6deg;--d:80ms">
+          <h3>Salsa Nights</h3>
+          <p>Live rhythm, open floor, and a crowd that actually dances. Beginners welcome, shoes you can move in recommended. Nights to be announced.</p>
+        </article>
+        <article class="mini mini--private" data-settle style="--sx:-70px;--sy:20px;--sr:-6deg;--d:160ms">
+          <h3>Private Parties</h3>
+          <p>Host your familia in our hidden room. Limited nights; book early.</p>
+          <a class="btn btn--paper" href="#reserve" data-inquire data-open-large>Inquire</a>
+          <p class="soon" data-soon hidden style="margin-top:10px"></p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION: on a matchbook -->
+  <section id="location" class="sec">
+    <div class="matchbook-wrap">
+      <article class="matchbook" data-settle data-matchbook style="--sx:0px;--sy:50px;--sr:5deg">
+        <div class="mb__flap" aria-hidden="true"><div class="mb__heads"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="mb__body">
+          <p class="eyebrow">Find la casa</p>
+          <h2>Location</h2>
+          <p data-venue>Hosted at <strong>Stadium</strong>.</p>
+          <p data-address>Address coming soon</p>
+          <p data-area>New York City</p>
+          <div class="mb__maps" data-maps hidden>
+            <a class="btn" href="#location" data-apple target="_blank" rel="noopener">Apple Maps</a>
+            <a class="btn" href="#location" data-google target="_blank" rel="noopener">Google Maps</a>
+          </div>
+          <p class="mb__soon" data-maps-soon>Map and directions coming soon.</p>
         </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec" id="reserve">
-    <div class="wrap">
-      <div class="rv"><h2 class="h2">Reserve</h2><div class="rule" aria-hidden="true"><i></i></div></div>
-      <div class="cards">
-        <article class="card rv" style="--d:1">
-          <div class="card-h"><img src="../../../assets/decor/star.svg" alt="" width="26" height="26"><h3>Table Reservation</h3><p>Thursday to Sunday</p></div>
-          <div class="card-b">
-            <ul><li>Pick your room, upstairs or downstairs</li><li>Holiday atmosphere all night</li></ul>
-            <p class="note2">For 1-6 guests</p>
-            <p class="soon" role="status" hidden>Reservations open soon. Check back shortly.</p>
-            <a class="btn btn-ink" href="#reserve" data-reserve>Book Now</a>
-          </div>
-        </article>
-        <article class="card g rv" style="--d:2">
-          <div class="card-h"><img src="../../../assets/decor/star.svg" alt="" width="26" height="26"><h3>Holiday Package</h3><p>Price coming soon</p></div>
-          <div class="card-b">
-            <ul><li>A holiday cocktail and a keepsake, details soon</li><li>Perks to be announced</li></ul>
-            <p class="note2">Details coming soon</p>
-            <p class="soon" role="status" hidden>Reservations open soon. Check back shortly.</p>
-            <a class="btn btn-ink green" href="#reserve" data-reserve>Notify Me</a>
-          </div>
-        </article>
-        <article class="card y rv" style="--d:3">
-          <div class="card-h"><img src="../../../assets/decor/star.svg" alt="" width="26" height="26"><h3>Large Parties &amp; Private Events</h3><p>Groups of 10+</p></div>
-          <div class="card-b">
-            <ul><li>Group seating for your whole crew</li><li>Dedicated server</li></ul>
-            <p class="note2">For parties of 10 or more</p>
-            <p class="soon" role="status" hidden>Inquiries open soon. Check back shortly.</p>
-            <a class="btn btn-ink gold" href="#reserve" data-inquire data-soon>Email to Inquire</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec green" id="hours">
-    <div class="wrap">
-      <div class="rv"><h2 class="h2">Hours</h2><div class="rule" aria-hidden="true"><i></i></div></div>
-      <div class="three">
-        <div class="box rv" style="--d:1"><h3>Hours</h3><ul class="hrs" data-hours></ul><p class="closed" data-closed></p></div>
-        <div class="box rv" style="--d:2"><h3>Salsa Nights</h3><p>Live rhythm, open floor, and a crowd that actually dances. Beginners welcome, shoes you can move in recommended. Nights to be announced.</p></div>
-        <div class="box rv" style="--d:3"><h3>Private Parties</h3><p>Host your familia in our hidden room. Limited nights; book early.</p><a class="btn btn-gold" href="#reserve" data-inquire>Inquire</a></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="sec loc" id="location">
-    <div class="wrap">
-      <div class="rv"><h2 class="h2">Location</h2><div class="rule" aria-hidden="true"><i></i></div></div>
-      <div class="rv" style="--d:1">
-        <p class="venue-sub">Hosted at</p>
-        <p class="venue" data-venue></p>
-        <p class="addr" data-address></p>
-        <ul class="badges"><li data-area></li><li>Thursday - Sunday</li></ul>
-        <div class="ctas"><a class="btn btn-gold" data-map="apple" href="#location" hidden>Apple Maps</a><a class="btn btn-line" data-map="google" href="#location" hidden>Google Maps</a></div>
-      </div>
+        <span class="mb__match" aria-hidden="true"><span class="mb__flame"></span></span>
+        <button class="strike" type="button" aria-pressed="false" data-strike>Strike a match</button>
+      </article>
     </div>
   </section>
 </main>
-<footer>
-  <p class="wm-f">Noche Buena</p>
-  <div class="rule" aria-hidden="true" style="margin-top:1rem"><i></i></div>
-  <div class="fl" data-flags-mini></div>
-  <a class="ig btn btn-line" data-ig href="#hero" hidden></a>
-  <p>&copy; 2026 Noche Buena &bull; New York City</p>
+
+<footer class="foot">
+  <span class="foot__ring">© 2026 Noche Buena • New York City</span>
+  <div><a href="#top" data-ig hidden>Instagram</a></div>
 </footer>
+
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
 <script src="../../../shared/config.js"></script>
 <script src="../../../shared/snow.js"></script>

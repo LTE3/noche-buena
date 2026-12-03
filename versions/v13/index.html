@@ -1,63 +1,71 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Noche Buena | A Latin Holiday Experience in NYC</title>
 <meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
 <meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
 <meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#3A0104">
-<link rel="icon" href="../../assets/decor/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#14392d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23123a2c'/%3E%3Cpath d='M18 48V16l28 32V16' fill='none' stroke='%23f3f0e6' stroke-width='6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M14 57q18-5 36 0' stroke='%23ff6a63' stroke-width='4' fill='none' stroke-linecap='round'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Great+Vibes&family=Hanken+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Caveat+Brush&family=Patrick+Hand&display=swap" rel="stylesheet">
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function(){ if(!document.documentElement.getAttribute('data-ok')){ document.documentElement.classList.add('show-all'); } },3500);
+</script>
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.className += ' js';</script>
 </head>
-<body data-root="../../" class="splash-page">
+<body class="splash" data-assets="../../assets">
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<div class="frame-wood" aria-hidden="true"></div>
 
-<main class="splash">
-  <div class="fringe" data-fringe aria-hidden="true"></div>
+<button class="eraser-mini corner" type="button" data-wipe aria-label="Wipe the board clean and watch it redraw"><span data-art="eraser"></span></button>
 
-  <div class="splash-in">
-    <h1 class="wordmark rise" style="--i:0">Noche Buena</h1>
-    <p class="script rise" style="--i:1">A Latin Holiday Experience</p>
+<main class="reveal">
+  <p class="kicker rise" style="--d:0">Feliz Navidad, New York</p>
+  <h1 class="wm">
+    <span class="sr">Noche Buena</span>
+    <svg class="wordmark" viewBox="0 0 600 140" aria-hidden="true" focusable="false" data-puff>
+      <text class="dtext" x="300" y="102" text-anchor="middle" textLength="570" lengthAdjust="spacingAndGlyphs">Noche Buena</text>
+      <path class="draw c-red" pathLength="1" style="--i:6" d="M50 124Q170 114 300 123T550 119"/>
+      <path class="draw c-red" pathLength="1" style="--i:8;stroke-width:3" d="M120 134Q300 128 480 132"/>
+    </svg>
+  </h1>
+  <p class="tagline rise" style="--d:3">A Latin Holiday Experience</p>
 
-    <section class="count rise" style="--i:2" aria-label="Countdown to opening night">
-      <p class="eyebrow" id="cd-label">Opening Night</p>
-      <div class="cd" id="cd" role="timer" aria-live="off">
-        <div class="cd-cell"><span class="cd-n" data-u="d">00</span><span class="cd-l">days</span></div>
-        <div class="cd-cell"><span class="cd-n" data-u="h">00</span><span class="cd-l">hours</span></div>
-        <div class="cd-cell"><span class="cd-n" data-u="m">00</span><span class="cd-l">min</span></div>
-        <div class="cd-cell"><span class="cd-n" data-u="s">00</span><span class="cd-l">sec</span></div>
-      </div>
-      <p class="when" id="when"></p>
-      <p class="state" id="state" hidden></p>
-    </section>
-
-    <a class="enter orn" href="home/" aria-label="Enter la casa, New York City" style="--s:clamp(150px,44vw,190px);--len:30px;--d:3.1s;--p:-1.2s;--a:3.2deg;--i:5">
-      <span class="drop"><span class="kick"><span class="swing">
-        <span class="string"></span><span class="cap"></span>
-        <span class="ball c-red">
-          <span class="halo"></span>
-          <span class="enter-txt">
-            <span class="enter-k">New York City</span>
-            <span class="enter-main">Enter</span>
-            <span class="enter-sub">la casa</span>
-          </span>
-          <span class="gloss"></span>
-        </span>
-      </span></span></span>
-    </a>
-
-    <p class="note rise" style="--i:7">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  <div class="drinks" aria-hidden="true">
+    <div class="art" data-art="coquito"></div>
+    <div class="art" data-art="martini"></div>
+    <div class="art" data-art="ponche"></div>
   </div>
+
+  <p class="cd-label rise" style="--d:5">Opening Night</p>
+  <div class="cd rise" style="--d:6" data-cd-wrap role="timer" aria-label="Countdown to opening night">
+    <div class="cdbox" data-frame="white"><b data-cd-d>00</b><span>days</span></div>
+    <div class="cdbox" data-frame="white"><b data-cd-h>00</b><span>hrs</span></div>
+    <div class="cdbox" data-frame="white"><b data-cd-m>00</b><span>min</span></div>
+    <div class="cdbox" data-frame="red"><b data-cd-s>00</b><span>sec</span></div>
+  </div>
+  <p class="status rise" style="--d:7" data-status></p>
+
+  <div class="enter-wrap rise" style="--d:8">
+    <a class="enter" href="home/" data-frame="red">
+      <span class="e1">Enter la casa</span>
+      <span class="e2">New York City</span>
+    </a>
+  </div>
+  <p class="hint rise" style="--d:9">
+    <svg viewBox="0 0 60 40" aria-hidden="true" focusable="false"><path class="draw c-green" pathLength="1" style="--i:10;stroke-width:3" d="M52 34Q22 36 12 10M4 20L12 8L22 16"/></svg>
+    Click here to come in
+  </p>
+  <p class="note rise" style="--d:10">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
 </main>
 
-<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
 <script src="../../shared/config.js"></script>
 <script src="../../shared/snow.js"></script>
 <script src="main.js"></script>

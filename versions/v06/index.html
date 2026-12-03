@@ -1,46 +1,59 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Noche Buena | A Latin Holiday Experience in NYC</title>
 <meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
 <meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
 <meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
 <meta property="og:type" content="website">
-<meta name="theme-color" content="#5a0209">
-<link rel="icon" href="../../assets/decor/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#07130e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e3a2a'/%3E%3Crect x='6' y='5' width='20' height='22' rx='1' fill='%23ffe4bf'/%3E%3Cpath d='M16 5v22M6 16h20' stroke='%231b5a3f' stroke-width='2'/%3E%3Ccircle cx='11' cy='22' r='2' fill='%23c8283a'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600;1,700&family=Jost:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@500;600;700&family=Fraunces:opsz,wght@9..144,700;9..144,800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbOK)document.documentElement.classList.add('ready')},1500);</script>
 <link rel="stylesheet" href="styles.css">
 </head>
 <body class="splash">
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
-<main>
-  <div class="decor" aria-hidden="true">
-    <div class="frond s-frond-a" style="transform:scaleY(-1)"><div data-par=".05" data-leaves="21"></div></div>
-    <div class="frond s-frond-b" style="transform:scaleX(-1)"><div data-par="-.05" data-leaves="34"></div></div>
-    <div class="s-side l"><div data-par=".03"><div data-poin="61"></div></div></div>
-    <div class="s-side r"><div data-par="-.03"><div data-poin="83"></div></div></div>
-  </div>
-  <div class="s-poin rise" style="--d:0" aria-hidden="true"><div data-poin="17"></div></div>
-  <h1 class="wordmark rise" style="--d:2">Noche <em>Buena</em></h1>
-  <p class="script rise" style="--d:3">A Latin Holiday Experience</p>
-  <section class="count rise" style="--d:4" aria-label="Countdown to opening night">
-    <p class="caps" data-opening-label>Opening Night</p>
-    <div class="cd" data-countdown role="timer" aria-live="off">
-      <div><b data-u="d">0</b><span>Days</span></div>
-      <div><b data-u="h">00</b><span>Hours</span></div>
-      <div><b data-u="m">00</b><span>Min</span></div>
-      <div><b data-u="s">00</b><span>Sec</span></div>
-    </div>
-    <p class="when" data-open-date></p>
-  </section>
-  <a class="enter rise" style="--d:5" href="home/"><span class="caps">New York City</span><span class="big">Enter la casa</span></a>
-  <p class="note rise" style="--d:6">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
-</main>
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="page s-wrap">
+  <p class="script enter" style="--i:0">Feliz Navidad, New York</p>
+  <h1 class="wordmark enter" style="--i:1">Noche Buena</h1>
+  <p class="tag enter" style="--i:2">A Latin Holiday Experience</p>
+
+  <div class="win win-s enter" style="--i:3" data-win>
+    <div class="glass">
+      <div class="scene" data-scene></div>
+      <i class="mun mun-v"></i><i class="mun mun-h"></i>
+      <canvas class="frost" data-lock aria-label="Frosted window. Wipe it with your finger or mouse."></canvas>
+    </div>
+    <div class="sill"></div>
+  </div>
+  <p class="hint s-hint enter" style="--i:4">Wipe the glass. Someone is dancing in there.</p>
+
+  <div class="cd enter" style="--i:5" data-cd-wrap role="timer" aria-label="Countdown to opening night">
+    <p class="cd-label">Opening night &middot; <span data-open-date></span></p>
+    <div class="cd-row">
+      <div class="cd-cell"><b data-cd-d>--</b><span>Days</span></div>
+      <div class="cd-cell"><b data-cd-h>--</b><span>Hours</span></div>
+      <div class="cd-cell"><b data-cd-m>--</b><span>Min</span></div>
+      <div class="cd-cell"><b data-cd-s>--</b><span>Sec</span></div>
+    </div>
+  </div>
+  <p class="cd-msg" data-cd-msg hidden></p>
+
+  <a class="door-btn enter" style="--i:6" href="home/">
+    <span class="door-main">Enter la casa</span>
+    <span class="door-sub">Knock to come in</span>
+    <span class="door-knob" aria-hidden="true"></span>
+  </a>
+  <p class="note enter" style="--i:7">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+</main>
+
 <script src="../../shared/config.js"></script>
 <script src="../../shared/snow.js"></script>
 <script src="main.js"></script>

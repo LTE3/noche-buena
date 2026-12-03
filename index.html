@@ -5,12 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Noche Buena: 20 versions</title>
-<link rel="icon" href="assets/decor/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#3A0104; --card:#5A0209; --gold:#E8AD48; --cream:#F5E0C3; --green:#1F4130; }
+  :root { --bg:#0B2419; --card:#7A0C14; --gold:#FFFFFF; --cream:#F7EEDD; --green:#14532D; }
   * { box-sizing: border-box; }
   body { margin:0; background:var(--bg); color:var(--cream); font:500 16px/1.45 Manrope, system-ui, sans-serif; }
   main { max-width: 1080px; margin: 0 auto; padding: 28px 16px 64px; }
@@ -24,6 +23,8 @@
   a.v:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
   a.v img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; background: var(--green); }
   a.v div { padding: 12px 14px 14px; display: flex; align-items: baseline; gap: 10px; }
+  a.v div { padding-bottom: 4px; }
+  a.v p { margin: 0; padding: 0 14px 14px; color: #D6BFA0; font-size: .9rem; }
   a.v b { color: var(--gold); font-weight: 700; letter-spacing: .08em; font-size: .8rem; }
   a.v span { font: 600 1.35rem/1.1 "Cormorant Garamond", serif; }
 </style>
@@ -31,17 +32,21 @@
 <body>
 <main>
   <h1>Noche Buena</h1>
-  <p class="lead">20 versions. 16 to 20 use no gold. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
+  <p class="lead">20 new concepts. Each one is a different idea, not a different colour. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
   <ol id="list"></ol>
 </main>
 <script>
-  const V = ["Mockup Faithful","Evergreen Velvet","Papel Picado","Luces de Navidad","Speakeasy Deco","Flor de Nochebuena",
-    "Cartel de Fiesta","Navidad Tropical","Estrella de Belen","Neon Salsa","Regalo","Talavera","Esferas","Loteria","Lujo Editorial",
-    "Rojo y Verde (no gold)","Nieve (no gold)","Cabana de Pino (no gold)","Plata (silver, no gold)","Medianoche (no gold)"];
+  const V = ["La Mesa","Medianoche","La Parranda","Pasaporte","Vinilo","La Ventana","Postal Aerea","El Arbol","Pirotecnia","La Bodega",
+    "Domino","La Pinata","La Pizarra","El Mapa","Tipografia","Calendario","La Emisora","Velitas","Diorama","El Tejido"];
+  const D = ["The dinner table from above","A clock running to midnight","Sheet music and a procession","Passport, stamps, boarding passes",
+    "A salsa LP and its liner notes","Looking in through a frosted window","An airmail Christmas card","One tall tree, top to bottom",
+    "Rooftop fireworks, tap to launch","A corner bodega at Christmas","Dominoes on green felt","A star pinata you can hit",
+    "The bar chalkboard","Nine countries, routes to New York","Type only, no pictures","An advent calendar of doors",
+    "A vintage radio, nine stations","Candles and paper lanterns","A paper-cut pop-up scene","A woven blanket"];
   document.getElementById("list").innerHTML = V.map((name, i) => {
     const id = "v" + String(i + 1).padStart(2, "0");
     return `<li><a class="v" href="versions/${id}/"><img src="thumbs/${id}.jpg" alt="" loading="lazy" width="640" height="400">
-      <div><b>${i + 1}</b><span>${name}</span></div></a></li>`;
+      <div><b>${i + 1}</b><span>${name}</span></div><p>${D[i]}</p></a></li>`;
   }).join("");
 </script>
 </body>

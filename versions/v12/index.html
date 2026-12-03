@@ -1,38 +1,64 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Noche Buena | A Latin Holiday Experience in NYC</title>
-<link rel="icon" href="../../assets/decor/favicon.svg" type="image/svg+xml">
-<meta name="theme-color" content="#3A0104">
-<meta property="og:type" content="website">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
 <meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
 <meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
-<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B2E20">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpolygon fill='%23D6293E' stroke='%23FFF4E0' stroke-width='1.2' stroke-linejoin='round' points='12,2 14.26,7.31 19.82,5.76 17.07,10.84 21.75,14.22 16.07,15.24 16.34,21.01 12,17.2 7.66,21.01 7.93,15.24 2.25,14.22 6.93,10.84 4.18,5.76 9.74,7.31'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT,WONK@9..144,500..800,100,1&family=Newsreader:opsz,wght@6..72,400..700&family=Pinyon+Script&display=swap" rel="stylesheet">
-<script>document.documentElement.classList.add("js")</script>
-<link rel="stylesheet" href="styles.css"></head>
-<body class="splash" data-root="../../">
+<link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Bricolage+Grotesque:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';window.__nbFS=setTimeout(function(){document.documentElement.className+=' nojs-fallback'},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash" data-assets="../../assets">
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
 <canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
-<div class="page">
-  <div class="band" aria-hidden="true" style="--rows:1"></div>
-  <main class="mid">
-    <div class="frame"><div class="panel dark">
-      <div class="stage" style="--i:0"><svg class="star" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 0c.9 6.6 4.5 10.2 12 12-7.5 1.8-11.1 5.4-12 12-.9-6.6-4.5-10.2-12-12C7.5 10.2 11.100 6.6 12 0z"/></svg></div>
-      <h1 class="wordmark stage" style="--i:1">Noche Buena</h1>
-      <p class="script stage" style="--i:2">A Latin Holiday Experience</p>
-      <p class="caps cd-label stage" style="--i:3" data-cdlabel>Opening Night</p>
-      <p class="cd-date stage" style="--i:3" data-opendate></p>
-      <div class="cd stage" style="--i:4" data-cd role="timer" aria-label="Countdown to opening night">
-        <div class="u"><b>0</b><span>Days</span></div><div class="u"><b>00</b><span>Hours</span></div><div class="u"><b>00</b><span>Mins</span></div><div class="u"><b>00</b><span>Secs</span></div>
-      </div>
-      <p class="status-line stage" style="--i:4" data-status hidden></p>
-      <a class="btn btn-gold enter stage" style="--i:5" href="home/"><span class="small caps">New York City</span><span class="big">Enter la casa</span></a>
-      <p class="note stage" style="--i:6">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
-    </div></div>
-  </main>
-  <div class="band" aria-hidden="true" style="--rows:1"></div>
-</div>
+
+<div class="ceil" aria-hidden="true"></div>
+
+<main class="splash-main">
+  <div class="pin-anchor st" style="--s:0">
+    <div class="pin" data-pin>
+      <div class="string"></div>
+      <button type="button" class="pin-hit" aria-label="Tap the piñata for confetti. Three taps break it open.">
+        <span class="pinata" data-pinata></span>
+      </button>
+    </div>
+    <span class="tap-tag" data-taghint aria-hidden="true">Tap me</span>
+  </div>
+  <p class="vh" role="status" aria-live="polite" data-tapmsg></p>
+
+  <h1 class="wordmark st" style="--s:1"><span>Noche</span> <span>Buena</span></h1>
+  <p class="tagline st" style="--s:2">A Latin Holiday Experience</p>
+
+  <p class="cd-label st" style="--s:3" data-cd-label>Opening Night</p>
+  <div class="cd st" style="--s:3" data-cd-wrap role="timer" aria-label="Countdown to opening night">
+    <div class="cd-tile"><b data-cd="d">--</b><span>Days</span></div>
+    <div class="cd-tile"><b data-cd="h">--</b><span>Hours</span></div>
+    <div class="cd-tile"><b data-cd="m">--</b><span>Minutes</span></div>
+    <div class="cd-tile"><b data-cd="s">--</b><span>Seconds</span></div>
+  </div>
+  <p class="cd-date st" style="--s:3" data-open-date></p>
+  <p class="cd-state" data-status hidden></p>
+
+  <a class="candy-btn st" style="--s:4" href="home/">
+    <span class="glow" aria-hidden="true"></span>
+    <span class="wl" aria-hidden="true"></span>
+    <span class="body"><b>Enter la casa</b><small>Tap to come in</small></span>
+    <span class="wr" aria-hidden="true"></span>
+  </a>
+
+  <p class="note st" style="--s:5">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
 <script src="../../shared/config.js"></script>
 <script src="../../shared/snow.js"></script>
 <script src="main.js"></script>
-</body></html>
+</body>
+</html>

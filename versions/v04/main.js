@@ -1,139 +1,225 @@
-/* Noche Buena v04: Luces de Navidad. Bulb strings, countdown, nav, reserve states, reveals. */
+/* Noche Buena v04 "Pasaporte". Runs on both pages: the cover (index.html) and the passport pages (home/). */
 (function () {
-  const NB = window.NB || {};
-  const $ = (s, r = document) => r.querySelector(s);
-  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
-  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const NS = "http://www.w3.org/2000/svg";
+  'use strict';
+  var root = document.documentElement;
+  var NB = window.NB || {};
+  var reduce = !!(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches);
 
-  /* ---------- strings of bulbs: swags of wire, bulbs hung along each swag ---------- */
-  const PERIOD = 2.4, STEP = 0.3;
-  function build(el) {
-    const W = el.clientWidth;
-    if (!W) return;
-    el.textContent = "";
-    const sag = +el.dataset.sag || 26, dir = +el.dataset.dir || 1, off = +el.dataset.off || 0;
-    const y0 = 6, small = W < 520;
-    const nSw = Math.max(1, Math.round(W / (small ? W / 2 : 240)));
-    const sw = W / nSw, per = small ? 4 : 5;
-    el.style.height = (y0 + sag + 44) + "px";
-    const svg = document.createElementNS(NS, "svg");
-    svg.setAttribute("aria-hidden", "true");
-    const path = document.createElementNS(NS, "path");
-    let d = "M0," + y0;
-    for (let s = 0; s < nSw; s++) d += " Q" + (s * sw + sw / 2) + "," + (y0 + sag * 2) + " " + ((s + 1) * sw) + "," + y0;
-    path.setAttribute("d", d);
-    svg.appendChild(path);
-    el.appendChild(svg);
-    let i = 0;
-    for (let s = 0; s < nSw; s++) {
-      for (let k = 0; k < per; k++) {
-        const t = (k + 0.5) / per;
-        const x = s * sw + t * sw, y = y0 + 4 * sag * t * (1 - t) - 3;
-        const b = document.createElement("span");
-        b.className = "bulb c" + (i % 4);
-        b.style.left = x.toFixed(1) + "px";
-        b.style.top = y.toFixed(1) + "px";
-        const dl = -((((i + off) * STEP * dir) % PERIOD) + PERIOD) % PERIOD;
-        b.style.setProperty("--dl", dl.toFixed(2) + "s");
-        b.innerHTML = '<i class="halo"></i><i class="sock"></i><i class="glass"></i><i class="lit"></i>';
-        el.appendChild(b);
-        i++;
+  function $(s, r) { return (r || document).querySelector(s); }
+  function $$(s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); }
+  function pad(n) { return n < 10 ? '0' + n : '' + n; }
+
+  /* ---------- opening night phases (shared) ---------- */
+  var openT = Date.parse(NB.openingDate);
+  var closeT = Date.parse(NB.closingDate);
+  function phase(now) {
+    if (!isNaN(openT) && now < openT) return 'before';
+    if (!isNaN(closeT) && now >= closeT) return 'after';
+    return 'open';
+  }
+  var fmt = null;
+  try {
+    fmt = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', weekday: 'short', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' });
+  } catch (e) { fmt = null; }
+  function openText() { return (fmt && !isNaN(openT)) ? fmt.format(openT) : 'Date coming soon'; }
+
+  /* ---------- the cover (entrance page) ---------- */
+  var cd = $('#cd');
+  if (cd) {
+    var cdLabel = $('#cd-label'), cdState = $('#cd-state'), cdDate = $('#cd-date');
+    var cells = {};
+    $$('[data-cd]').forEach(function (n) { cells[n.getAttribute('data-cd')] = n; });
+    var timer = 0;
+    var renderCd = function () {
+      var now = Date.now(), ph = phase(now);
+      if (ph === 'before') {
+        var s = Math.max(0, Math.floor((openT - now) / 1000));
+        var d = Math.floor(s / 86400); s -= d * 86400;
+        var h = Math.floor(s / 3600); s -= h * 3600;
+        var m = Math.floor(s / 60); s -= m * 60;
+        if (cells.d) cells.d.textContent = pad(d);
+        if (cells.h) cells.h.textContent = pad(h);
+        if (cells.m) cells.m.textContent = pad(m);
+        if (cells.s) cells.s.textContent = pad(s);
+        cd.hidden = false;
+        if (cdLabel) cdLabel.hidden = false;
+        if (cdState) cdState.hidden = true;
+        if (cdDate) { cdDate.hidden = false; cdDate.textContent = openText(); }
+      } else {
+        cd.hidden = true;
+        if (cdLabel) cdLabel.hidden = true;
+        if (cdDate) cdDate.hidden = true;
+        if (cdState) { cdState.hidden = false; cdState.textContent = ph === 'open' ? 'Now Open' : 'See you next Navidad'; }
+        if (timer) { clearInterval(timer); timer = 0; }
       }
+    };
+    var startCd = function () { renderCd(); if (!timer && phase(Date.now()) === 'before') timer = setInterval(renderCd, 1000); };
+    var stopCd = function () { if (timer) { clearInterval(timer); timer = 0; } };
+    startCd();
+    document.addEventListener('visibilitychange', function () { if (document.hidden) stopCd(); else startCd(); });
+
+    /* tapping the button opens the cover, then walks in */
+    var enter = $('[data-enter]');
+    if (enter) {
+      enter.addEventListener('click', function (e) {
+        if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey || (typeof e.button === 'number' && e.button !== 0)) return;
+        if (reduce) return;
+        e.preventDefault();
+        if (document.body.classList.contains('opening')) return;
+        document.body.classList.add('opening');
+        var href = enter.href;
+        setTimeout(function () { window.location.href = href; }, 900);
+      });
     }
+    window.addEventListener('pageshow', function () { document.body.classList.remove('opening'); });
   }
-  function buildAll() { $$(".lights").forEach(build); }
-  buildAll();
-  let lastW = innerWidth, rt;
-  addEventListener("resize", () => {
-    clearTimeout(rt);
-    rt = setTimeout(() => { if (innerWidth !== lastW) { lastW = innerWidth; buildAll(); } }, 200);
-  });
-  document.addEventListener("visibilitychange", () => {
-    document.documentElement.classList.toggle("paused", document.hidden);
-  });
 
-  /* ---------- countdown ---------- */
-  const opening = new Date(NB.openingDate), closing = new Date(NB.closingDate);
-  const fmt = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "long", month: "long", day: "numeric", hour: "numeric", minute: "2-digit" });
-  const pad = (n) => String(n).padStart(2, "0");
-  function tick() {
-    const now = new Date();
-    const pre = now < opening, live = !pre && now < closing, post = !pre && !live;
-    $$("[data-pre]").forEach((e) => (e.hidden = !pre));
-    $$("[data-now]").forEach((e) => (e.hidden = !live));
-    $$("[data-post]").forEach((e) => (e.hidden = !post));
-    if (pre) {
-      let s = Math.max(0, Math.floor((opening - now) / 1000));
-      const dd = Math.floor(s / 86400); s -= dd * 86400;
-      const hh = Math.floor(s / 3600); s -= hh * 3600;
-      const mm = Math.floor(s / 60); s -= mm * 60;
-      const v = { d: dd, h: pad(hh), m: pad(mm), s: pad(s) };
-      $$("[data-cd]").forEach((e) => (e.textContent = v[e.dataset.cd]));
-      $$("[data-cd-text]").forEach((e) => (e.textContent = dd + "d " + hh + "h " + mm + "m"));
-      $$("[data-open-date]").forEach((e) => (e.textContent = fmt.format(opening).replace(" at ", ", ")));
+  /* ---------- the passport pages (home) ---------- */
+  var bar = $('#bar');
+  if (bar) {
+    /* status lines */
+    var ph = phase(Date.now());
+    var statusText = ph === 'before' ? 'Opening night · ' + openText() : (ph === 'open' ? 'Now Open' : 'See you next Navidad');
+    var statusEl = $('#status');
+    if (statusEl) statusEl.textContent = statusText;
+    var validEl = $('#valid');
+    if (validEl) validEl.textContent = ph === 'before' ? openText() : (ph === 'open' ? 'Now Open' : 'See you next Navidad');
+
+    /* menu */
+    var burger = $('#burger'), menu = $('#menu');
+    var setMenu = function (open) {
+      if (!burger || !menu) return;
+      menu.classList.toggle('open', open);
+      burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+      burger.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    };
+    if (burger && menu) {
+      burger.addEventListener('click', function () { setMenu(!menu.classList.contains('open')); });
+      $$('a', menu).forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && menu.classList.contains('open')) { setMenu(false); burger.focus(); }
+      });
+      document.addEventListener('click', function (e) {
+        if (menu.classList.contains('open') && !bar.contains(e.target)) setMenu(false);
+      });
+      window.addEventListener('resize', function () { if (window.innerWidth >= 860) setMenu(false); });
     }
-  }
-  if ($("[data-pre],[data-now],[data-post]")) { tick(); setInterval(tick, 1000); }
 
-  /* ---------- config-driven bits ---------- */
-  $$("[data-nb]").forEach((e) => { const v = NB[e.dataset.nb]; if (v) e.textContent = v; });
-  const hl = $("[data-hours]");
-  if (hl && NB.hours) {
-    hl.innerHTML = NB.hours.map((h) => '<div class="row"><dt>' + h.day + "</dt><dd>" + h.time + "</dd></div>").join("");
-  }
-  $$("[data-maps]").forEach((e) => {
-    if (!NB.mapsQuery) { e.hidden = true; return; }
-    const q = encodeURIComponent(NB.mapsQuery);
-    e.href = e.dataset.maps === "apple" ? "https://maps.apple.com/?q=" + q : "https://www.google.com/maps/search/?api=1&query=" + q;
-    e.target = "_blank"; e.rel = "noopener";
-  });
-  $$("[data-ig]").forEach((e) => {
-    if (!NB.instagram) { e.hidden = true; return; }
-    e.href = "https://instagram.com/" + NB.instagram; e.textContent = "@" + NB.instagram; e.target = "_blank"; e.rel = "noopener";
-  });
+    /* hours from config */
+    var list = $('#hours-list');
+    if (list && Array.isArray(NB.hours) && NB.hours.length) {
+      list.textContent = '';
+      NB.hours.forEach(function (h) {
+        var row = document.createElement('div'); row.className = 'hrow';
+        var dt = document.createElement('dt'); dt.textContent = h.day;
+        var dots = document.createElement('span'); dots.className = 'lead-dots';
+        var dd = document.createElement('dd'); dd.textContent = h.time;
+        row.appendChild(dt); row.appendChild(dots); row.appendChild(dd);
+        list.appendChild(row);
+      });
+    }
+    var closed = $('#closed-line');
+    if (closed && NB.closedLine) closed.textContent = NB.closedLine;
 
-  /* ---------- reserve cards ---------- */
-  $$("[data-reserve]").forEach((b) => {
-    b.addEventListener("click", () => {
-      if (NB.reserveUrl) { window.open(NB.reserveUrl, "_blank", "noopener"); return; }
-      const msg = b.parentElement.querySelector(".msg");
-      if (msg) { msg.textContent = b.dataset.reserve === "notify" ? "We will announce the package very soon." : "Reservations open soon."; msg.classList.add("on"); }
+    /* location from config */
+    $$('[data-nb]').forEach(function (n) {
+      var v = NB[n.getAttribute('data-nb')];
+      if (v) n.textContent = v;
     });
-  });
-  $$("[data-inquire]").forEach((a) => {
-    if (NB.email) { a.href = "mailto:" + NB.email + "?subject=" + encodeURIComponent("Noche Buena inquiry"); return; }
-    a.addEventListener("click", () => {
-      const msg = a.parentElement.querySelector(".msg");
-      if (msg) { msg.textContent = "Inquiries open soon."; msg.classList.add("on"); }
-    });
-  });
-
-  /* ---------- nav ---------- */
-  const burger = $(".burger"), panel = $(".panel");
-  if (burger && panel) {
-    const set = (o) => { burger.setAttribute("aria-expanded", o); panel.classList.toggle("open", o); burger.setAttribute("aria-label", o ? "Close menu" : "Open menu"); };
-    burger.addEventListener("click", () => set(burger.getAttribute("aria-expanded") !== "true"));
-    $$("a", panel).forEach((a) => a.addEventListener("click", () => set(false)));
-    addEventListener("keydown", (e) => { if (e.key === "Escape") set(false); });
-    addEventListener("resize", () => { if (innerWidth >= 800) set(false); });
-  }
-
-  /* ---------- smooth anchor scroll (JS, so CSS stays free of scroll-behavior) ---------- */
-  $$('a[href^="#"]').forEach((a) => a.addEventListener("click", (e) => {
-    const t = $(a.getAttribute("href"));
-    if (!t) return;
-    e.preventDefault();
-    t.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
-  }));
-
-  /* ---------- scroll reveals ---------- */
-  const rv = $$(".rv");
-  if (rv.length) {
-    if (!("IntersectionObserver" in window) || reduce) rv.forEach((e) => e.classList.add("on"));
-    else {
-      const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("on"); io.unobserve(e.target); } }), { threshold: 0.12, rootMargin: "0px 0px -6% 0px" });
-      rv.forEach((e) => io.observe(e));
+    var actions = $('#map-actions');
+    if (actions && NB.mapsQuery) {
+      var q = encodeURIComponent(NB.mapsQuery);
+      var apple = $('#map-apple'), google = $('#map-google');
+      if (apple) apple.href = 'https://maps.apple.com/?q=' + q;
+      if (google) google.href = 'https://www.google.com/maps/search/?api=1&query=' + q;
+      actions.hidden = false;
     }
+    var ig = $('#ig');
+    if (ig && NB.instagram) {
+      ig.href = 'https://instagram.com/' + encodeURIComponent(NB.instagram);
+      ig.hidden = false;
+    }
+
+    /* reserve buttons: real link when configured, otherwise a stamp thumps onto the boarding pass */
+    var live = $('#soon-live');
+    var soonTimers = [];
+    function restart(el) {
+      el.classList.remove('in');
+      void el.offsetWidth;
+      el.classList.add('in');
+    }
+    function showSoon(host) {
+      var soon = host && $('[data-soon]', host);
+      if (!soon) return;
+      soon.hidden = false;
+      restart(soon);
+      if (live) live.textContent = soon.textContent.replace(/\s+/g, ' ');
+      clearTimeout(soonTimers[0]);
+      soonTimers[0] = setTimeout(function () { soon.hidden = true; }, 6000);
+    }
+    $$('[data-soon]').forEach(function (s) {
+      s.addEventListener('click', function () { s.hidden = true; });
+    });
+    $$('[data-reserve]').forEach(function (btn) {
+      var kind = btn.getAttribute('data-reserve');
+      if (kind === 'large') {
+        if (NB.email) { btn.href = 'mailto:' + NB.email + '?subject=' + encodeURIComponent('Large party or private event inquiry'); return; }
+      } else if (NB.reserveUrl) {
+        btn.href = NB.reserveUrl; btn.target = '_blank'; btn.rel = 'noopener'; return;
+      }
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        var host = $('[data-host="' + kind + '"]');
+        var section = $('#reserve');
+        var inReserve = section && section.contains(btn);
+        if (!inReserve && section) {
+          section.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth', block: 'start' });
+          setTimeout(function () { showSoon(host); }, reduce ? 0 : 500);
+        } else {
+          showSoon(host);
+        }
+      });
+    });
+
+    /* stamps and reveals */
+    var jolt = function (el) {
+      if (reduce || !el || !el.animate) return;
+      el.animate([{ transform: 'translateY(0)' }, { transform: 'translateY(2px)' }, { transform: 'translateY(0)' }], { duration: 150, easing: 'cubic-bezier(.23,1,.32,1)' });
+    };
+    var grid = $('#stamps');
+    var items = $$('.reveal, .thump');
+    var showAll = function () { items.forEach(function (n) { n.classList.add('in'); }); var m = $('#route-map'); if (m) m.classList.add('in'); };
+    if (reduce || !('IntersectionObserver' in window)) {
+      showAll();
+    } else {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var t = en.target;
+          if (t.hasAttribute('data-soon')) { io.unobserve(t); return; }
+          t.classList.add('in');
+          io.unobserve(t);
+          if (t.classList.contains('stamp')) {
+            var d = parseFloat(t.style.getPropertyValue('--delay')) || 0;
+            setTimeout(function () { jolt(grid); }, d * 1000 + 260);
+          }
+        });
+      }, { threshold: 0.25, rootMargin: '0px 0px -4% 0px' });
+      items.forEach(function (n) { if (!n.hasAttribute('data-soon')) io.observe(n); });
+      var map = $('#route-map');
+      if (map) io.observe(map);
+    }
+
+    /* tap a stamp to ink it again */
+    $$('.stamp').forEach(function (li) {
+      li.addEventListener('click', function () {
+        li.style.setProperty('--delay', '0s');
+        restart(li);
+        setTimeout(function () { jolt(grid); }, 260);
+      });
+    });
   }
+
+  /* everything ran: the failsafe in the head stands down */
+  root.classList.add('ready');
 })();
