@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta name="theme-color" content="#3a0610">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23FBE7A6'/%3E%3Cstop offset='1' stop-color='%23C48A2C'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='7' fill='%238e0b18'/%3E%3Crect x='2.5' y='2.5' width='27' height='27' rx='5' fill='none' stroke='url(%23g)' stroke-width='1.4'/%3E%3Cpath d='M16 5l3.2 7.8L27 16l-7.8 3.2L16 27l-3.2-7.8L5 16l7.8-3.2z' fill='url(%23g)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Pinyon+Script&family=Rozha+One&display=swap">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!document.documentElement.classList.contains('nb-ready')){document.documentElement.classList.remove('js')}},2500);</script>
+</head>
+<body data-root="../../">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="splash">
+  <p class="script rise" style="--n:0">Feliz Navidad</p>
+  <h1 class="mark rise" style="--n:1"><span>Noche</span> <span>Buena</span></h1>
+  <p class="tag rise" style="--n:2">A Latin Holiday Experience</p>
+
+  <div class="deck" role="group" aria-label="A shuffled deck of picture cards. Tap a card to turn it.">
+    <div class="card" data-flip role="button" tabindex="0" aria-pressed="false" aria-label="Card: La Copa" style="--i:0;--s:-1;--fr:-15deg;--fx:-78px">
+      <div class="card-in"><div class="face back"></div><div class="face front"><span class="cnum">1</span><svg class="art" aria-hidden="true"><use href="#i-copa"/></svg><span class="cname">La Copa</span></div></div>
+    </div>
+    <div class="card" data-flip role="button" tabindex="0" aria-pressed="false" aria-label="Card: El Baile" style="--i:1;--s:1;--fr:-7deg;--fx:-39px">
+      <div class="card-in"><div class="face back"></div><div class="face front"><span class="cnum">2</span><svg class="art" aria-hidden="true"><use href="#i-baile"/></svg><span class="cname">El Baile</span></div></div>
+    </div>
+    <div class="card" data-flip role="button" tabindex="0" aria-pressed="false" aria-label="Card: La Estrella" style="--i:2;--s:-1;--fr:0deg;--fx:0px">
+      <div class="card-in"><div class="face back"></div><div class="face front"><span class="cnum">3</span><svg class="art" aria-hidden="true"><use href="#i-estrella"/></svg><span class="cname">La Estrella</span></div></div>
+    </div>
+    <div class="card" data-flip role="button" tabindex="0" aria-pressed="false" aria-label="Card: La Mesa" style="--i:3;--s:1;--fr:7deg;--fx:39px">
+      <div class="card-in"><div class="face back"></div><div class="face front"><span class="cnum">4</span><svg class="art" aria-hidden="true"><use href="#i-mesa"/></svg><span class="cname">La Mesa</span></div></div>
+    </div>
+    <div class="card" data-flip role="button" tabindex="0" aria-pressed="false" aria-label="Card: La Campana" style="--i:4;--s:-1;--fr:15deg;--fx:78px">
+      <div class="card-in"><div class="face back"></div><div class="face front"><span class="cnum">5</span><svg class="art" aria-hidden="true"><use href="#i-campana"/></svg><span class="cname">La Campana</span></div></div>
+    </div>
+  </div>
+
+  <section class="count-wrap rise" style="--n:4" aria-label="Countdown to opening night">
+    <p class="label" data-label>Opening Night</p>
+    <div class="count" data-count role="timer" aria-live="off">
+      <div class="cd"><b data-d>00</b><span>Días</span></div>
+      <div class="cd"><b data-h>00</b><span>Horas</span></div>
+      <div class="cd"><b data-m>00</b><span>Min</span></div>
+      <div class="cd"><b data-s>00</b><span>Seg</span></div>
+    </div>
+    <p class="when" data-when></p>
+  </section>
+
+  <a class="enter rise" style="--n:5" href="home/">
+    <span class="enter-s">New York City</span>
+    <span class="enter-t">Enter la casa</span>
+  </a>
+  <p class="note rise" style="--n:6">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

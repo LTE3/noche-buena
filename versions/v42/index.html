@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="splash-page">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2a0508">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%238e0e1a'/%3E%3Cpath d='M0 0h20c-4 14-4 34 0 64H0z M64 0H44c4 14 4 34 0 64h20z' fill='%23d62a36'/%3E%3Cpath d='M32 10l6 16h16L41 36l5 16-14-10-14 10 5-16L10 26h16z' fill='%23f3c95e'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Pinyon+Script&family=Playfair+Display:wght@600;800;900&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('show-all')},3000);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<div class="theatre" data-theatre>
+  <div class="stage-back" aria-hidden="true">
+    <i class="beam b1"></i><i class="beam b2"></i>
+    <p class="welcome">Feliz Navidad</p>
+  </div>
+  <div class="curtain" aria-hidden="true"><div class="drape l"></div><div class="drape r"></div></div>
+  <div class="pelmet" aria-hidden="true"></div>
+
+  <main class="plaque-wrap">
+    <section class="plaque">
+      <p class="kicker rise" style="--i:0">Tonight on stage</p>
+      <h1 class="mark gold-text rise" style="--i:1"><span>Noche</span><span>Buena</span></h1>
+      <p class="tagline rise" style="--i:2">A Latin Holiday Experience</p>
+      <div class="cd rise" style="--i:3" data-countdown>
+        <p class="cd-label" data-cd-label>Opening Night</p>
+        <div class="cd-nums" data-cd-nums>
+          <div><b data-cd-d>00</b><span>Days</span></div>
+          <div><b data-cd-h>00</b><span>Hours</span></div>
+          <div><b data-cd-m>00</b><span>Min</span></div>
+          <div><b data-cd-s>00</b><span>Sec</span></div>
+        </div>
+        <p class="cd-date" data-cd-date></p>
+      </div>
+      <a class="btn btn-gold enter rise" style="--i:4" href="home/" data-enter>Take Your Seat<small>Enter la casa</small></a>
+      <p class="note rise" style="--i:5">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+    </section>
+  </main>
+
+  <div class="footlights" data-footlights="15" aria-hidden="true"></div>
+</div>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
