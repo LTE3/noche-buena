@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2B0409">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%232B0409'/%3E%3Cpath d='M10 12l44 4-4 40-42-3z' fill='%23F7EBD3'/%3E%3Cpath d='M18 24c8-8 14 6 22-2s6 8 8 4' fill='none' stroke='%23C8102E' stroke-width='4' stroke-linecap='round'/%3E%3Cpath d='M18 42c10-6 18 4 28-2' fill='none' stroke='%23E6B450' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Patrick+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';window.__nbFS=setTimeout(function(){document.documentElement.className+=' rv-off'},2500);</script>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body class="home-page">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<header class="top">
+  <a class="brand" href="#hero" aria-label="Noche Buena, back to the top">Noche Buena</a>
+  <nav class="links" aria-label="Main">
+    <a href="#about">About</a>
+    <a href="#hours">Hours</a>
+    <a href="#location">Location</a>
+  </nav>
+  <a class="btn btn-gold btn-sm" href="#reserve" data-reserve="nav">Reserve</a>
+  <button class="burger" type="button" data-nav-toggle aria-expanded="false" aria-controls="navpanel" aria-label="Open menu"><span></span><span></span><span></span></button>
+  <div class="panel" id="navpanel" data-nav-panel hidden>
+    <a href="#about">About</a>
+    <a href="#hours">Hours</a>
+    <a href="#location">Location</a>
+    <a href="#reserve">Reserve</a>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- HERO -->
+  <section id="hero" class="sec hero">
+    <div class="napkin hero-n rv" style="--r:-.8deg">
+      <div class="doodle-row" aria-hidden="true">
+        <svg viewBox="0 0 60 60" class="d-sm">
+          <path class="pen" pathLength="1" style="--k:0" d="M10 12H46L28 34Z"/>
+          <path class="pen" pathLength="1" style="--k:1" d="M28 34V50M17 52H39"/>
+          <path class="pen g" pathLength="1" style="--k:2" d="M40 5L25 24"/>
+          <path class="pen g" pathLength="1" style="--k:3" d="M38 6a3 3 0 1 0 .1 0"/>
+        </svg>
+        <p class="hand">feliz navidad, la casa is open</p>
+        <svg viewBox="0 0 60 60" class="d-sm">
+          <path class="pen g" pathLength="1" style="--k:0" d="M30 6V54M8 18L52 42M8 42L52 18"/>
+          <path class="pen" pathLength="1" style="--k:2" d="M23 11L30 18L37 11M23 49L30 42L37 49"/>
+        </svg>
+      </div>
+      <h1 class="wm">Noche Buena</h1>
+      <svg class="swash" viewBox="0 0 300 26" aria-hidden="true">
+        <path class="pen g w5" pathLength="1" style="--k:1" d="M6 14C60 3 120 21 180 10S270 12 294 8"/>
+        <path class="pen w3" pathLength="1" style="--k:2" d="M34 21C100 15 180 23 268 17"/>
+      </svg>
+      <p class="tagline">A Latin Holiday Experience</p>
+      <p class="subline">Cocktails &bull; Music &bull; Culture &bull; Christmas Vibes</p>
+      <p class="status" data-cd-msg hidden></p>
+
+      <p class="hand guest">the guest list (tap to circle)</p>
+      <ul class="flags" data-flags aria-label="Nine flags: Dominican Republic, Puerto Rico, Cuba, Jamaica, Colombia, Mexico, Venezuela, Honduras, El Salvador">
+        <li style="--tr:-5deg;--fr:-2deg"><button type="button" class="flag"><img src="../../../assets/flags/do.webp" alt="Dominican Republic" width="90" height="60"><span class="hand">Dominican Rep.</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:3deg;--fr:1.5deg"><button type="button" class="flag"><img src="../../../assets/flags/pr.svg" alt="Puerto Rico" width="90" height="60"><span class="hand">Puerto Rico</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:-3deg;--fr:-1deg"><button type="button" class="flag"><img src="../../../assets/flags/cu.svg" alt="Cuba" width="90" height="60"><span class="hand">Cuba</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:4deg;--fr:1.8deg"><button type="button" class="flag"><img src="../../../assets/flags/jm.svg" alt="Jamaica" width="90" height="60"><span class="hand">Jamaica</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:-4deg;--fr:-1.6deg"><button type="button" class="flag"><img src="../../../assets/flags/co.svg" alt="Colombia" width="90" height="60"><span class="hand">Colombia</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:2deg;--fr:1deg"><button type="button" class="flag"><img src="../../../assets/flags/mx.webp" alt="Mexico" width="90" height="60"><span class="hand">Mexico</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:-2deg;--fr:-1.2deg"><button type="button" class="flag"><img src="../../../assets/flags/ve.svg" alt="Venezuela" width="90" height="60"><span class="hand">Venezuela</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:5deg;--fr:1.4deg"><button type="button" class="flag"><img src="../../../assets/flags/hn.svg" alt="Honduras" width="90" height="60"><span class="hand">Honduras</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+        <li style="--tr:-3deg;--fr:-1.8deg"><button type="button" class="flag"><img src="../../../assets/flags/sv.webp" alt="El Salvador" width="90" height="60"><span class="hand">El Salvador</span><svg class="mark" viewBox="0 0 100 80" aria-hidden="true"><path pathLength="1" d="M12 40C8 12 62 2 90 20C104 38 80 74 40 72C14 70 4 46 22 24"/></svg></button></li>
+      </ul>
+
+      <div class="cta">
+        <a class="btn btn-red" href="#reserve" data-reserve="hero">Reserve a Table</a>
+        <a class="btn btn-line" href="#about">View Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="sec">
+    <div class="wrapn">
+      <div class="napkin rv" style="--r:.9deg">
+        <p class="hand kicker">plan for the night, page one</p>
+        <h2><span class="hl">About</span></h2>
+        <p>Noche Buena is a Latin Christmas bar built around the night that matters most: the one with family, food, music, and nobody going home early.</p>
+        <p>Upstairs is the main room, loud, warm, and dressed for the holidays. Downstairs, a hidden holiday speakeasy keeps things low and candlelit. On salsa nights, the floor belongs to the dancers.</p>
+        <p class="pull hand">Come for the cocktails. Stay for the culture.</p>
+        <svg class="squig" viewBox="0 0 220 14" aria-hidden="true"><path class="pen w3" pathLength="1" style="--k:0" d="M4 8C20 0 30 14 46 7S72 1 88 8S116 14 132 7S160 1 176 8S204 12 216 6"/></svg>
+      </div>
+
+      <div class="napkin rv" style="--r:-1.1deg">
+        <p class="hand kicker">plan for the night, page two</p>
+        <h2><span class="hl">What to Expect</span></h2>
+        <ol class="plan">
+          <li>
+            <svg class="ic" viewBox="0 0 56 56" aria-hidden="true">
+              <path class="pen" pathLength="1" style="--k:0" d="M10 10H46L28 32Z"/>
+              <path class="pen" pathLength="1" style="--k:1" d="M28 32V48M18 50H38"/>
+              <path class="pen g" pathLength="1" style="--k:2" d="M38 4L24 22"/>
+            </svg>
+            <p><b>1.</b> Holiday cocktails and zero-proof options</p>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 56 56" aria-hidden="true">
+              <path class="pen" pathLength="1" style="--k:0" d="M20 42V12L42 8V38"/>
+              <path class="pen g" pathLength="1" style="--k:1" d="M20 42a6 5 0 1 0-12 0a6 5 0 1 0 12 0M42 38a6 5 0 1 0-12 0a6 5 0 1 0 12 0"/>
+              <path class="pen" pathLength="1" style="--k:2" d="M20 20L42 16"/>
+            </svg>
+            <p><b>2.</b> Latin hits, live energy, and salsa nights</p>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 56 56" aria-hidden="true">
+              <path class="pen" pathLength="1" style="--k:0" d="M6 20H18V30H30V40H42V50H52"/>
+              <path class="pen g" pathLength="1" style="--k:1" d="M10 8H24M17 8V18"/>
+              <path class="pen" pathLength="1" style="--k:2" d="M36 12H50V32H36Z"/>
+            </svg>
+            <p><b>3.</b> Two rooms, including a hidden speakeasy downstairs</p>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 56 56" aria-hidden="true">
+              <path class="pen" pathLength="1" style="--k:0" d="M18 18H38L42 46H14Z"/>
+              <path class="pen g" pathLength="1" style="--k:1" d="M22 18Q28 4 34 18"/>
+              <path class="pen g" pathLength="1" style="--k:2" d="M28 40Q22 33 28 26Q34 33 28 40"/>
+            </svg>
+            <p><b>4.</b> Flags, farolitos, and Christmas decor from across Latin America</p>
+          </li>
+          <li>
+            <svg class="ic" viewBox="0 0 56 56" aria-hidden="true">
+              <path class="pen" pathLength="1" style="--k:0" d="M8 22a6 6 0 1 0 12 0a6 6 0 1 0-12 0M22 18a6 6 0 1 0 12 0a6 6 0 1 0-12 0M36 22a6 6 0 1 0 12 0a6 6 0 1 0-12 0"/>
+              <path class="pen g" pathLength="1" style="--k:1" d="M4 48Q14 32 24 48M16 48Q28 28 40 48M32 48Q42 32 52 48"/>
+            </svg>
+            <p><b>5.</b> A pan-Latin crowd that came to celebrate</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESERVE -->
+  <section id="reserve" class="sec">
+    <div class="wrapn">
+      <div class="table-h rv">
+        <p class="hand">pick a plan, any plan</p>
+        <h2>Reserve</h2>
+      </div>
+
+      <div class="plans">
+        <article class="napkin plan-n rv" data-card style="--r:-1.2deg">
+          <p class="hand kicker">Plan A</p>
+          <svg class="sk" viewBox="0 0 200 130" aria-hidden="true">
+            <path class="pen" pathLength="1" style="--k:0" d="M58 66a42 24 0 1 0 84 0a42 24 0 1 0-84 0"/>
+            <path class="pen g" pathLength="1" style="--k:1" d="M40 54Q26 66 40 80M160 54Q174 66 160 80M78 28Q100 14 122 28M78 104Q100 118 122 104"/>
+            <path class="pen" pathLength="1" style="--k:2" d="M100 58V44"/>
+            <path class="pen g" pathLength="1" style="--k:3" d="M100 42Q94 34 100 26Q106 34 100 42"/>
+          </svg>
+          <h3>Table Reservation</h3>
+          <p class="sub">Thursday to Sunday</p>
+          <ul class="bul">
+            <li>Pick your room, upstairs or downstairs</li>
+            <li>Holiday atmosphere all night</li>
+            <li>For 1 to 6 guests</li>
+          </ul>
+          <a class="btn btn-red" href="#reserve" data-reserve="table">Book Now</a>
+          <p class="soon" data-soon hidden>Reservations open soon. Check back for the booking link.</p>
+        </article>
+
+        <article class="napkin plan-n rv" data-card style="--r:1deg">
+          <p class="hand kicker">Plan B</p>
+          <svg class="sk" viewBox="0 0 200 130" aria-hidden="true">
+            <path class="pen" pathLength="1" style="--k:0" d="M44 58H116V114H44Z"/>
+            <path class="pen" pathLength="1" style="--k:1" d="M38 42H122V58H38Z"/>
+            <path class="pen g" pathLength="1" style="--k:2" d="M80 42V114"/>
+            <path class="pen g" pathLength="1" style="--k:3" d="M80 42C58 14 42 38 76 40M80 42C102 14 118 38 84 40"/>
+            <path class="pen" pathLength="1" style="--k:4" d="M138 70H168V100Q168 114 153 114Q138 114 138 100Z"/>
+            <path class="pen" pathLength="1" style="--k:5" d="M168 78Q184 80 178 94Q174 100 168 98"/>
+            <path class="pen g" pathLength="1" style="--k:6" d="M160 20L164 30L174 32L164 36L160 46L156 36L146 32L156 30Z"/>
+          </svg>
+          <h3>Holiday Package</h3>
+          <p class="sub">A night with the extras</p>
+          <ul class="bul">
+            <li>A holiday cocktail to start</li>
+            <li>A keepsake to take home</li>
+            <li>Perks to be announced</li>
+          </ul>
+          <a class="btn btn-red" href="#reserve" data-reserve="package">See the Package</a>
+          <p class="soon" data-soon hidden>Package details coming soon.</p>
+        </article>
+
+        <article class="napkin plan-n rv" data-card style="--r:-.6deg">
+          <p class="hand kicker">Plan C</p>
+          <svg class="sk" viewBox="0 0 200 130" aria-hidden="true">
+            <path class="pen" pathLength="1" style="--k:0" d="M24 54H176V76H24Z"/>
+            <path class="pen g" pathLength="1" style="--k:1" d="M34 38a7 7 0 1 0 14 0a7 7 0 1 0-14 0M72 38a7 7 0 1 0 14 0a7 7 0 1 0-14 0M110 38a7 7 0 1 0 14 0a7 7 0 1 0-14 0M148 38a7 7 0 1 0 14 0a7 7 0 1 0-14 0"/>
+            <path class="pen g" pathLength="1" style="--k:2" d="M34 92a7 7 0 1 0 14 0a7 7 0 1 0-14 0M72 92a7 7 0 1 0 14 0a7 7 0 1 0-14 0M110 92a7 7 0 1 0 14 0a7 7 0 1 0-14 0M148 92a7 7 0 1 0 14 0a7 7 0 1 0-14 0"/>
+            <path class="pen" pathLength="1" style="--k:3" d="M100 2L105 13L117 14L108 22L111 34L100 28L89 34L92 22L83 14L95 13Z"/>
+          </svg>
+          <h3>Large Parties &amp; Private Events</h3>
+          <p class="sub">Groups of 10+</p>
+          <ul class="bul">
+            <li>Group seating for your whole crew</li>
+            <li>A dedicated server</li>
+            <li>For parties of 10 or more</li>
+          </ul>
+          <a class="btn btn-red" href="#reserve" data-reserve="large">Email to Inquire</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- HOURS -->
+  <section id="hours" class="sec">
+    <div class="wrapn">
+      <div class="table-h rv">
+        <p class="hand">when to find us</p>
+        <h2>Hours</h2>
+      </div>
+      <div class="hours-grid">
+        <div class="napkin rv" style="--r:.8deg">
+          <svg class="clock" viewBox="0 0 100 90" aria-hidden="true">
+            <path class="pen w3" pathLength="1" style="--k:0" d="M45 6a39 39 0 1 0 .1 0"/>
+            <path class="pen" pathLength="1" style="--k:1" d="M45 46V22M45 46L62 55"/>
+            <path class="pen" pathLength="1" style="--k:2" d="M45 9V14M81 46H76M45 83V78M9 46H14"/>
+            <path class="pen g w3" pathLength="1" style="--k:3" d="M78 8a13 13 0 1 0 14 22a10 10 0 0 1-14-22z"/>
+          </svg>
+          <ul class="hrs" data-hours>
+            <li><span class="d">Thursday</span><i></i><span class="t">5 PM &ndash; 12 AM</span></li>
+            <li><span class="d">Friday</span><i></i><span class="t">5 PM &ndash; 2 AM</span></li>
+            <li><span class="d">Saturday</span><i></i><span class="t">5 PM &ndash; 2 AM</span></li>
+            <li><span class="d">Sunday</span><i></i><span class="t">5 PM &ndash; 2 AM</span></li>
+          </ul>
+          <p class="closed hand" data-closed>Monday &ndash; Wednesday: closed</p>
+          <svg class="squig" viewBox="0 0 220 14" aria-hidden="true"><path class="pen w3" pathLength="1" style="--k:4" d="M4 8C20 0 30 14 46 7S72 1 88 8S116 14 132 7S160 1 176 8S204 12 216 6"/></svg>
+        </div>
+
+        <div class="napkin rv" style="--r:-1.2deg">
+          <h3><span class="hl">Salsa Nights</span></h3>
+          <svg class="sk" viewBox="0 0 220 90" aria-hidden="true">
+            <path class="pen g w3" pathLength="1" style="--k:0" d="M14 68C50 20 90 90 130 46S190 20 208 40"/>
+            <path class="pen" pathLength="1" style="--k:1" d="M22 70a9 6 -20 1 0 .1 0M60 36a9 6 -20 1 0 .1 0M104 68a9 6 -20 1 0 .1 0M150 40a9 6 -20 1 0 .1 0M196 36a9 6 -20 1 0 .1 0"/>
+            <path class="pen k" pathLength="1" style="--k:2" d="M14 20h10M60 10v8M104 82h8M150 14l8 6"/>
+          </svg>
+          <p>Live rhythm, open floor, and a crowd that actually dances. Beginners welcome, shoes you can move in recommended. Nights to be announced.</p>
+        </div>
+
+        <div class="napkin small-n rv" style="--r:1.3deg">
+          <h3><span class="hl">Private Parties</span></h3>
+          <svg class="sk" viewBox="0 0 120 80" aria-hidden="true">
+            <path class="pen" pathLength="1" style="--k:0" d="M40 74V12H80V74"/>
+            <path class="pen g" pathLength="1" style="--k:1" d="M72 44a3 3 0 1 0 .1 0"/>
+            <path class="pen g" pathLength="1" style="--k:2" d="M20 24L24 32L32 34L24 38L20 46L16 38L8 34L16 32Z"/>
+          </svg>
+          <p>Host your familia in our hidden room. Limited nights; book early.</p>
+          <a class="btn btn-line btn-sm" href="#reserve" data-reserve="large">Inquire</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCATION -->
+  <section id="location" class="sec">
+    <div class="wrapn">
+      <div class="table-h rv">
+        <p class="hand">how to find la casa</p>
+        <h2>Location</h2>
+      </div>
+      <div class="napkin loc-n rv" style="--r:-.7deg">
+        <svg class="map" viewBox="0 0 300 180" aria-hidden="true">
+          <path class="pen k" pathLength="1" style="--k:0" d="M0 40C100 34 200 46 300 38M0 90C100 96 200 84 300 92M0 140C100 134 200 146 300 138"/>
+          <path class="pen k" pathLength="1" style="--k:1" d="M60 0C64 60 56 120 62 180M130 0C126 60 134 120 128 180M210 0C214 60 206 120 212 180"/>
+          <path class="pen g w5" pathLength="1" style="--k:2" d="M0 164C80 124 200 154 300 104"/>
+          <path class="pen w3" pathLength="1" style="--k:3" d="M24 168C60 136 92 116 130 94S160 74 170 68"/>
+          <path class="pen w5" pathLength="1" style="--k:4" d="M156 52L184 80M184 52L156 80"/>
+          <path class="pen w3" pathLength="1" style="--k:5" d="M142 66a28 28 0 1 0 56 0a28 28 0 1 0-56 0"/>
+          <path class="pen k" pathLength="1" style="--k:6" d="M272 38V10M265 19L272 10L279 19"/>
+        </svg>
+        <p class="hand pin">X marks the spot</p>
+        <p class="venue">Hosted at <strong data-nb="venue">Stadium</strong></p>
+        <p class="addr"><span data-nb="address">Address coming soon</span>, <span data-nb="area">New York City</span></p>
+        <div class="maps" data-maps hidden>
+          <a class="btn btn-line btn-sm" data-map="apple" href="#location" rel="noopener">Apple Maps</a>
+          <a class="btn btn-line btn-sm" data-map="google" href="#location" rel="noopener">Google Maps</a>
+        </div>
+        <p class="ig" data-ig hidden><a data-ig-link href="#location" rel="noopener">Instagram</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DOODLE -->
+  <section class="sec doodle-sec" aria-label="Draw your own plan">
+    <div class="wrapn">
+      <div class="napkin rv" style="--r:.6deg">
+        <p class="hand kicker">your turn</p>
+        <h3><span class="hl">Draw your own plan for the night</span></h3>
+        <canvas class="pad" data-pad width="600" height="240" aria-label="Drawing area. Draw with your finger or mouse."></canvas>
+        <div class="pens">
+          <button type="button" class="pen-btn on" data-pen="red"><i class="dot red"></i>Red pen</button>
+          <button type="button" class="pen-btn" data-pen="gold"><i class="dot gold"></i>Gold pen</button>
+          <button type="button" class="pen-btn" data-pen-clear>Clear</button>
+        </div>
+        <p class="tiny">Draw inside the box. Swipe outside it to keep scrolling.</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="coaster" aria-hidden="true"><span>Noche<br>Buena</span></div>
+  <p>&copy; 2026 Noche Buena &bull; New York City</p>
+</footer>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../../shared/config.js"></script>
+<script src="../../../shared/snow.js"></script>
+<script src="../main.js"></script>
+</body>
+</html>

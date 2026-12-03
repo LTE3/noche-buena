@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2a0409">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c8102e'/%3E%3Ccircle cx='16' cy='16' r='9.500' fill='%23fff4de'/%3E%3Cpath d='M16 8.500l2 5.500 5.500 2-5.500 2-2 5.500-2-5.500-5.500-2 5.500-2z' fill='%23e0a93a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Figtree:wght@500;700;800&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>
+document.documentElement.classList.add('js');
+setTimeout(function(){ if(!window.__nbReady){ document.documentElement.classList.add('show-all'); } },2500);
+</script>
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="splash" id="main">
+  <div class="drift" aria-hidden="true">
+    <i class="ball g" style="left:6%;--w:34px;--d:19s;--dl:-4s"></i>
+    <i class="ball" style="left:22%;--w:26px;--d:23s;--dl:-12s"></i>
+    <i class="ball g" style="left:41%;--w:30px;--d:17s;--dl:-9s"></i>
+    <i class="ball" style="left:63%;--w:38px;--d:21s;--dl:-2s"></i>
+    <i class="ball g" style="left:80%;--w:28px;--d:25s;--dl:-15s"></i>
+    <i class="ball" style="left:92%;--w:32px;--d:18s;--dl:-7s"></i>
+  </div>
+  <div class="splash-in">
+    <h1 class="wm">
+      <span class="vh">Noche Buena</span>
+      <span class="row" aria-hidden="true">
+        <i class="ball drop" style="--i:0">N</i><i class="ball drop" style="--i:1">O</i><i class="ball drop" style="--i:2">C</i><i class="ball drop" style="--i:3">H</i><i class="ball drop" style="--i:4">E</i>
+      </span>
+      <span class="row" aria-hidden="true">
+        <i class="ball g drop" style="--i:5">B</i><i class="ball g drop" style="--i:6">U</i><i class="ball g drop" style="--i:7">E</i><i class="ball g drop" style="--i:8">N</i><i class="ball g drop" style="--i:9">A</i>
+      </span>
+    </h1>
+    <p class="tag stg" style="--i:10">A Latin Holiday Experience</p>
+
+    <div data-countdown class="stg" style="--i:11;width:100%">
+      <p class="cd-label">Opening Night</p>
+      <div class="cdb" data-cd-grid>
+        <div><i class="ball"><span data-cd="d">00</span></i><span>Days</span></div>
+        <div><i class="ball g"><span data-cd="h">00</span></i><span>Hours</span></div>
+        <div><i class="ball"><span data-cd="m">00</span></i><span>Min</span></div>
+        <div><i class="ball g"><span data-cd="s">00</span></i><span>Sec</span></div>
+      </div>
+      <p class="cd-status" data-cd-status hidden></p>
+      <p class="cd-date" data-open-date style="text-align:center"></p>
+    </div>
+
+    <div class="enter-wrap stg" style="--i:12">
+      <a class="btn btn-xl" href="home/"><span>Enter la casa</span><small>New York City</small></a>
+    </div>
+    <p class="snote stg" style="--i:13">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  </div>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

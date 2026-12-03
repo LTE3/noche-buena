@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14060a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2314060a'/%3E%3Cpath d='M16 16L16 4A12 12 0 0 1 26.4 10Z' fill='%232a0f0c' stroke='%23e5b04c' stroke-width='1.2'/%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23e5b04c' stroke-width='2'/%3E%3Ccircle cx='19.5' cy='9' r='2.6' fill='%23d4182f'/%3E%3Ccircle cx='11' cy='20' r='3' fill='%23d4182f'/%3E%3Crect x='17' y='19' width='4' height='4' transform='rotate(45 19 21)' fill='%23e5b04c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){document.documentElement.classList.add('show-all')},3000);</script>
+</head>
+<body class="splash">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+<defs>
+<linearGradient id="flG" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e8791c"/><stop offset=".5" stop-color="#ffc24a"/><stop offset="1" stop-color="#fff1b8"/></linearGradient>
+<linearGradient id="sideG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#100404"/><stop offset=".25" stop-color="#3a160e"/><stop offset=".5" stop-color="#4a1d14"/><stop offset=".78" stop-color="#26100b"/><stop offset="1" stop-color="#0e0404"/></linearGradient>
+<radialGradient id="topG" cx=".4" cy=".35" r=".8"><stop offset="0" stop-color="#5a261a"/><stop offset="1" stop-color="#170707"/></radialGradient>
+<linearGradient id="goldG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".5" stop-color="#e5b04c"/><stop offset="1" stop-color="#9f6c1c"/></linearGradient>
+<radialGradient id="rubyG" cx=".35" cy=".3" r=".85"><stop offset="0" stop-color="#ff8a95"/><stop offset=".4" stop-color="#d4182f"/><stop offset="1" stop-color="#5e0412"/></radialGradient>
+<linearGradient id="plateG" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e3cfa6"/><stop offset=".5" stop-color="#fff5e0"/><stop offset="1" stop-color="#dcc597"/></linearGradient>
+</defs>
+</svg>
+
+<main class="stage">
+  <h1 class="wordmark rise" style="--i:0">Noche Buena</h1>
+  <p class="tag rise" style="--i:1">A Latin Holiday Experience</p>
+
+  <div class="cakewrap rise" style="--i:2" role="timer" aria-label="Countdown to opening night">
+    <div class="candles" data-cd>
+      <div class="candle" style="--h:86px;--d:0s"><svg class="flame" viewBox="0 0 20 30" aria-hidden="true"><path d="M10 1C14 8 18 13 18 19A8 8 0 0 1 2 19C2 13 6 8 10 1Z" fill="url(#flG)"/><path d="M10 13C12 17 14 19 14 22A4 4 0 0 1 6 22C6 19 8 17 10 13Z" fill="#fff6d0"/></svg><b data-cd-n="d">00</b><i>days</i></div>
+      <div class="candle" style="--h:78px;--d:-.5s"><svg class="flame" viewBox="0 0 20 30" aria-hidden="true"><path d="M10 1C14 8 18 13 18 19A8 8 0 0 1 2 19C2 13 6 8 10 1Z" fill="url(#flG)"/><path d="M10 13C12 17 14 19 14 22A4 4 0 0 1 6 22C6 19 8 17 10 13Z" fill="#fff6d0"/></svg><b data-cd-n="h">00</b><i>hours</i></div>
+      <div class="candle" style="--h:90px;--d:-.9s"><svg class="flame" viewBox="0 0 20 30" aria-hidden="true"><path d="M10 1C14 8 18 13 18 19A8 8 0 0 1 2 19C2 13 6 8 10 1Z" fill="url(#flG)"/><path d="M10 13C12 17 14 19 14 22A4 4 0 0 1 6 22C6 19 8 17 10 13Z" fill="#fff6d0"/></svg><b data-cd-n="m">00</b><i>min</i></div>
+      <div class="candle" style="--h:82px;--d:-1.3s"><svg class="flame" viewBox="0 0 20 30" aria-hidden="true"><path d="M10 1C14 8 18 13 18 19A8 8 0 0 1 2 19C2 13 6 8 10 1Z" fill="url(#flG)"/><path d="M10 13C12 17 14 19 14 22A4 4 0 0 1 6 22C6 19 8 17 10 13Z" fill="#fff6d0"/></svg><b data-cd-n="s">00</b><i>sec</i></div>
+    </div>
+    <svg class="cake3d" viewBox="0 0 300 230" aria-hidden="true">
+      <ellipse cx="150" cy="198" rx="148" ry="26" fill="url(#plateG)" stroke="url(#goldG)" stroke-width="3"/>
+      <ellipse cx="150" cy="198" rx="122" ry="17" fill="#e8d3a8"/>
+      <path d="M10 92V172C10 208 290 208 290 172V92Z" fill="url(#sideG)"/>
+      <path d="M10 128C10 164 290 164 290 128V140C290 176 10 176 10 140Z" fill="url(#goldG)"/>
+      <path d="M10 128C10 164 290 164 290 128" fill="none" stroke="#fff6d0" stroke-opacity=".5" stroke-width="1"/>
+      <path d="M30 100V176" stroke="#fff" stroke-opacity=".1" stroke-width="10" stroke-linecap="round"/>
+      <ellipse cx="150" cy="92" rx="140" ry="36" fill="url(#topG)" stroke="#e5b04c" stroke-opacity=".55" stroke-width="1.5"/>
+      <ellipse cx="108" cy="84" rx="62" ry="10" fill="#fff" opacity=".07"/>
+      <g>
+        <circle cx="256" cy="113" r="5.5" fill="url(#rubyG)"/><circle cx="205" cy="124" r="5.5" fill="url(#rubyG)"/><circle cx="139" cy="127" r="5.5" fill="url(#rubyG)"/><circle cx="75" cy="121" r="5.5" fill="url(#rubyG)"/><circle cx="32" cy="108" r="5" fill="url(#rubyG)"/>
+        <rect x="269" y="102" width="6" height="6" transform="rotate(45 272 105)" fill="url(#goldG)"/><rect x="231" y="116" width="6" height="6" transform="rotate(45 234 119)" fill="url(#goldG)"/><rect x="170" y="124" width="6" height="6" transform="rotate(45 173 127)" fill="url(#goldG)"/><rect x="102" y="123" width="6" height="6" transform="rotate(45 105 126)" fill="url(#goldG)"/><rect x="47" y="112" width="6" height="6" transform="rotate(45 50 115)" fill="url(#goldG)"/>
+        <circle cx="254" cy="111" r="1.6" fill="#fff" opacity=".7"/><circle cx="203" cy="122" r="1.6" fill="#fff" opacity=".7"/><circle cx="137" cy="125" r="1.6" fill="#fff" opacity=".7"/><circle cx="73" cy="119" r="1.6" fill="#fff" opacity=".7"/>
+      </g>
+    </svg>
+  </div>
+  <p class="cd-state" data-cd-state hidden></p>
+  <p class="date rise" style="--i:3" data-cd-date></p>
+
+  <a class="btn btn-gold btn-enter rise" style="--i:4" href="home/" data-enter><span>Enter la casa</span></a>
+  <p class="note rise" style="--i:5">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

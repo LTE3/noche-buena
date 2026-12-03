@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta name="theme-color" content="#2b050b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='32' fill='%23B3111F'/%3E%3Ccircle cx='32' cy='14' r='6' fill='%23F6CE7C'/%3E%3Cpath d='M30 20h4l1 12 12 22H17l12-22z' fill='%23E8AD48'/%3E%3Cpath d='M22 54h20' stroke='%23FFE9A8' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500;1,700&family=Jost:wght@500;600&family=Pinyon+Script&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';setTimeout(function(){if(!window.__nbReady)document.documentElement.classList.add('show-all')},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="stage">
+  <p class="kicker rise" style="--d:0">Una caja de m&uacute;sica navide&ntilde;a</p>
+  <h1 class="wm rise" style="--d:1"><span class="gold">Noche Buena</span></h1>
+  <p class="tag rise" style="--d:2">A Latin Holiday Experience</p>
+
+  <div class="box rise" style="--d:3">
+    <div class="interior">
+      <div class="dstage">
+        <div class="spot" aria-hidden="true"></div>
+        <button class="dancer-btn" type="button" data-spin aria-label="Give the dancer a spin"><span class="dancer" data-dancer></span></button>
+        <div class="pedestal" aria-hidden="true"></div>
+      </div>
+      <canvas class="roll" data-roll aria-hidden="true"></canvas>
+    </div>
+    <div class="front">
+      <div class="plaque" aria-label="Countdown to opening night">
+        <p class="plq-label" data-status>Opening Night</p>
+        <ol class="cells" data-cd-wrap>
+          <li><b data-cd="d">00</b><span>days</span></li>
+          <li><b data-cd="h">00</b><span>hours</span></li>
+          <li><b data-cd="m">00</b><span>minutes</span></li>
+          <li><b data-cd="s">00</b><span>seconds</span></li>
+        </ol>
+      </div>
+      <div class="keycol">
+        <button class="key" type="button" data-key aria-label="Wind the key to play the music">
+          <svg viewBox="0 0 64 64" aria-hidden="true"><g data-keyart><ellipse cx="17" cy="22" rx="13" ry="10" fill="#E8AD48" stroke="#7a4a12" stroke-width="2"/><ellipse cx="17" cy="22" rx="7" ry="5" fill="#3a0610"/><ellipse cx="47" cy="22" rx="13" ry="10" fill="#E8AD48" stroke="#7a4a12" stroke-width="2"/><ellipse cx="47" cy="22" rx="7" ry="5" fill="#3a0610"/><rect x="27" y="14" width="10" height="14" rx="4" fill="#F6CE7C" stroke="#7a4a12" stroke-width="2"/><rect x="29.5" y="28" width="5" height="30" rx="2" fill="#E8AD48" stroke="#7a4a12" stroke-width="1.5"/></g></svg>
+          <span>Wind me</span>
+        </button>
+        <button class="mute" type="button" data-mute aria-pressed="false">Sound off</button>
+      </div>
+    </div>
+  </div>
+
+  <a class="enter rise" href="home/" style="--d:5"><span class="enter-main">Enter la casa</span><span class="enter-sub">Open the music box</span></a>
+  <p class="note rise" style="--d:6">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

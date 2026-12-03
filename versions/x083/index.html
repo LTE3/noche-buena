@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14070a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='13' y='2' width='6' height='5' rx='1' fill='%23e3b04b'/%3E%3Ccircle cx='16' cy='19' r='12' fill='%23c8213a'/%3E%3Cellipse cx='11.5' cy='14' rx='3.5' ry='2' transform='rotate(-35 11.5 14)' fill='%23ffd9a0' opacity='.8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!document.documentElement.classList.contains('ready'))document.documentElement.classList.add('show-all')},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash-page">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="splash">
+  <h1 class="mark rise" style="--i:0">Noche Buena</h1>
+  <p class="tagline rise" style="--i:1">A Latin Holiday Experience</p>
+
+  <div class="forge rise" style="--i:2" data-forge>
+    <div class="halo" aria-hidden="true"></div>
+    <button class="blow" type="button" data-blow aria-label="Press and hold to blow the glass">
+      <svg viewBox="0 0 320 280" aria-hidden="true" focusable="false">
+        <defs>
+          <radialGradient id="ruby" cx=".36" cy=".3" r=".85"><stop offset="0" stop-color="#ff6a78"/><stop offset=".35" stop-color="#d6203a"/><stop offset=".75" stop-color="#8a0f26"/><stop offset="1" stop-color="#3a0510"/></radialGradient>
+          <radialGradient id="hot" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#fff3c4"/><stop offset=".4" stop-color="#ffb347"/><stop offset=".8" stop-color="#ff5a2a" stop-opacity=".85"/><stop offset="1" stop-color="#ff3a2a" stop-opacity="0"/></radialGradient>
+          <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d78c"/><stop offset=".5" stop-color="#a8741f"/><stop offset="1" stop-color="#5a360a"/></linearGradient>
+        </defs>
+        <g transform="rotate(-5 100 140)"><rect x="90" y="135" width="240" height="10" rx="5" fill="url(#steel)"/><rect x="296" y="131" width="26" height="18" rx="6" fill="#5a360a"/></g>
+        <g transform="translate(115 140)">
+          <g data-blobscale>
+            <circle r="34" fill="url(#ruby)"/>
+            <circle class="hotl" r="34" fill="url(#hot)"/>
+            <circle r="33" fill="none" stroke="#fff3d6" stroke-opacity=".3" stroke-width=".8"/>
+            <ellipse cx="-12" cy="-13" rx="9" ry="5" transform="rotate(-35 -12 -13)" fill="#fff" opacity=".55"/>
+            <path d="M18 18a26 26 0 0 1-22 10" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="2.4" stroke-linecap="round"/>
+          </g>
+          <g data-cap class="cap"><rect x="-9" y="-9" width="18" height="12" rx="3" fill="url(#steel)"/><circle cx="0" cy="-15" r="6" fill="none" stroke="#f4d78c" stroke-width="2.4"/></g>
+        </g>
+      </svg>
+    </button>
+    <p class="forge-label" data-label aria-live="polite">Press and hold to blow</p>
+  </div>
+
+  <section class="count rise" style="--i:3" aria-label="Countdown to opening night">
+    <p class="count-label" data-cd-label>Opening Night</p>
+    <p class="count-date" data-open-date></p>
+    <div class="plates" data-cd-clock role="timer" aria-live="off">
+      <div class="plate"><b data-cd-d>--</b><span>Days</span></div>
+      <div class="plate"><b data-cd-h>--</b><span>Hours</span></div>
+      <div class="plate"><b data-cd-m>--</b><span>Mins</span></div>
+      <div class="plate"><b data-cd-s>--</b><span>Secs</span></div>
+    </div>
+    <p class="count-msg" data-cd-msg hidden></p>
+  </section>
+
+  <a class="enter rise" style="--i:4" href="home/"><span class="enter-t">Enter</span><span class="enter-s">Enter la casa</span></a>
+  <p class="note rise" style="--i:5">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

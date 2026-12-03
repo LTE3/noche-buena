@@ -1,0 +1,189 @@
+/* Noche Buena x060: a hand-painted roadside kiosk with a shutter that lifts */
+:root{
+  --ink:#1a0508; --deep:#2a050b; --wall:#a8182a; --wall2:#7d0f1b; --red:#c8202e;
+  --gold:#f0b84a; --goldL:#ffd98a; --goldD:#c98a32; --cream:#fbeccd; --paper:#fff3dc; --pen:#4a0610;
+  --ease:cubic-bezier(.23,1,.32,1); --lift:cubic-bezier(.22,1,.36,1);
+  --planks:repeating-linear-gradient(180deg,#b01c2d 0 34px,#7d0f1b 34px 37px);
+}
+*{box-sizing:border-box}
+html{overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;overflow-x:clip;background:var(--ink);color:var(--cream);font-family:"Nunito",system-ui,sans-serif;font-size:17px;line-height:1.55}
+[hidden]{display:none!important}
+img{display:block;max-width:100%}
+a{color:inherit}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+button{font:inherit;color:inherit}
+section{position:relative;overflow-x:clip}
+.sky{position:fixed;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 78%,#6a0f1c 0,#3a0812 38%,#16040a 100%)}
+.page{position:relative;z-index:1}
+:focus-visible{outline:3px solid var(--goldL);outline-offset:3px;border-radius:6px}
+.rough{filter:url(#rough)}
+
+/* painted buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 26px;border-radius:10px;font:900 14px/1 "Nunito",sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;cursor:pointer;color:var(--pen);background:var(--gold);border:3px solid var(--ink);box-shadow:0 5px 0 var(--ink),inset 0 0 0 2px var(--goldL);transition:transform .2s var(--ease),box-shadow .2s var(--ease);-webkit-tap-highlight-color:transparent}
+.btn:active{transform:translateY(4px) scale(.97);box-shadow:0 1px 0 var(--ink),inset 0 0 0 2px var(--goldL)}
+.btn.ghost{background:var(--paper);color:var(--pen)}
+@media (hover:hover){.btn:hover{transform:translateY(-3px);box-shadow:0 8px 0 var(--ink),inset 0 0 0 2px var(--goldL)}.btn:active{transform:translateY(4px) scale(.97)}}
+
+@keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1}}
+.e{animation:up .6s var(--ease) both;animation-delay:calc(var(--n,0)*70ms + 60ms)}
+.js:not(.show) .rv:not(.in){opacity:0;transform:translateY(22px)}
+.rv{transition:opacity .6s var(--ease),transform .6s var(--ease)}
+
+/* sign board */
+.sign{position:relative;width:min(94%,660px);margin:0 auto;padding:16px 8px 12px;text-align:center;background:var(--planks);border:4px solid var(--ink);border-radius:6px;box-shadow:inset 0 0 0 3px var(--gold),0 10px 0 rgba(0,0,0,.4)}
+.sign::before,.sign::after{content:"";position:absolute;top:-34px;width:3px;height:34px;background:#c98a32}
+.sign::before{left:16%}.sign::after{right:16%}
+.wm{font:400 clamp(30px,11.6vw,84px)/1.05 "Titan One",Impact,sans-serif;color:var(--paper);white-space:nowrap;text-shadow:3px 3px 0 var(--ink),0 0 0 var(--gold);padding:.04em .06em .08em}
+.wm .b2{color:var(--goldL)}
+.script{font:400 clamp(24px,7vw,34px)/1.1 "Caveat Brush",cursive;color:var(--goldL);text-shadow:2px 2px 0 var(--ink)}
+
+/* awning */
+.awn{display:block;width:100%;height:auto;margin-top:-2px;position:relative;z-index:2;transform-origin:50% 0;animation:flap 7s ease-in-out infinite;filter:drop-shadow(0 6px 0 rgba(0,0,0,.35))}
+@keyframes flap{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.035)}}
+
+/* window + shutter */
+.facade{width:min(100%,680px);margin:0 auto;padding:0 6px}
+.window{position:relative;height:var(--wh,190px);margin:-10px 14px 0;border:6px solid var(--ink);border-radius:4px;box-shadow:0 0 0 4px var(--gold);overflow:hidden;background:#2a050b}
+.interior{position:absolute;inset:0}
+.interior svg{width:100%;height:100%;display:block}
+.chalk{position:absolute;left:8px;right:8px;bottom:8px;text-align:center;padding:6px 8px;background:rgba(26,5,8,.78);border:2px dashed rgba(255,217,138,.6);border-radius:6px;font:400 15px/1.3 "Caveat Brush",cursive;letter-spacing:.06em;color:var(--paper);z-index:1}
+.shutter{position:absolute;inset:0;z-index:2;background:repeating-linear-gradient(180deg,#ffe3a2 0 6px,#f0b84a 6px 9px,#b97d2a 9px 11px);transition:transform 1.05s var(--lift);box-shadow:0 8px 0 rgba(0,0,0,.35);will-change:transform;display:flex;align-items:center;justify-content:center;text-align:center;padding:22px 8px 26px}
+.shutter::after{content:"";position:absolute;left:0;right:0;bottom:0;height:16px;background:linear-gradient(180deg,#6a4210,#2a1806);border-top:3px solid var(--ink)}
+.open .shutter{transform:translateY(-101%)}
+.home.show .shutter,.show .home .shutter{transform:translateY(-101%)}
+.drum{position:absolute;left:0;right:0;top:0;height:14px;z-index:3;background:linear-gradient(180deg,#8a5a14,#ffd98a 40%,#4a2c06);border-bottom:3px solid var(--ink)}
+.paint{position:relative;z-index:1;width:100%}
+.stencil{font-family:"Black Ops One",Impact,sans-serif;font-weight:400;color:var(--pen);letter-spacing:.06em;text-transform:uppercase;line-height:1.05}
+.paint .stencil.big{font-size:clamp(22px,6.4vw,34px)}
+.paint .small{font-family:"Nunito",sans-serif;font-weight:900;font-size:13px;letter-spacing:.14em;color:var(--pen);text-transform:uppercase;margin-top:6px}
+.pull{position:absolute;right:8px;top:22px;z-index:4;width:48px;height:48px;border-radius:50%;border:3px solid var(--ink);background:var(--paper);color:var(--pen);cursor:pointer;display:flex;align-items:center;justify-content:center;font:900 11px/1 "Nunito",sans-serif;letter-spacing:.04em;text-transform:uppercase;box-shadow:0 3px 0 var(--ink);transition:transform .2s var(--ease);-webkit-tap-highlight-color:transparent}
+.pull:active{transform:scale(.94)}
+.ledge{height:16px;margin:0 6px;background:linear-gradient(180deg,var(--goldL),var(--goldD));border:3px solid var(--ink);border-radius:3px;box-shadow:0 6px 0 rgba(0,0,0,.4);position:relative;z-index:1}
+.counter{margin:0 12px;padding:16px 10px 12px;background:var(--planks);border:4px solid var(--ink);border-top:0;box-shadow:inset 0 0 0 3px var(--gold),0 10px 0 rgba(0,0,0,.35)}
+
+/* flag stickers */
+.stk-row{display:flex;justify-content:center;gap:8px;margin-bottom:9px}
+.sticker{flex:0 0 calc((100% - 32px)/5);padding:2px;border:0;background:none;cursor:pointer;transform:rotate(var(--r,0deg));filter:drop-shadow(0 3px 0 rgba(0,0,0,.5));animation:slap .5s var(--ease) both;animation-delay:calc(var(--i,0)*70ms + 500ms);-webkit-tap-highlight-color:transparent;position:relative}
+.sticker img{width:100%;aspect-ratio:3/2;object-fit:cover;border:3px solid var(--paper);border-radius:4px}
+.sticker::after{content:"";position:absolute;right:2px;top:2px;width:14px;height:14px;background:linear-gradient(225deg,rgba(26,5,8,.5) 50%,transparent 50%);border-radius:0 4px 0 0;pointer-events:none}
+@keyframes slap{from{opacity:0;transform:rotate(var(--r,0deg)) scale(1.4)}}
+.sticker.wig{animation:wig .5s var(--ease)}
+@keyframes wig{0%{transform:rotate(var(--r,0deg))}25%{transform:rotate(calc(var(--r,0deg) - 9deg)) scale(1.12)}60%{transform:rotate(calc(var(--r,0deg) + 7deg)) scale(1.12)}100%{transform:rotate(var(--r,0deg))}}
+.flagcap{text-align:center;font:400 22px/1.1 "Caveat Brush",cursive;color:var(--goldL);text-shadow:2px 2px 0 var(--ink);min-height:1.2em}
+.hero .ctas{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:20px 0 6px}
+
+/* splash */
+.splash .stage{min-height:100svh;padding:44px 0 26px;overflow:hidden;overflow:clip;text-align:center}
+.splash .window{--wh:clamp(250px,70vw,340px)}
+.splash .shutter{padding-top:26px}
+.cd{display:flex;gap:7px;justify-content:center;margin-top:12px}
+.cd div{min-width:62px;padding:6px 4px 5px;background:rgba(74,6,16,.16);border:3px solid var(--pen);border-radius:6px}
+.cd b{display:block;font:400 28px/1 "Black Ops One",sans-serif;color:var(--pen);font-variant-numeric:tabular-nums}
+.cd span{font:900 10px/1 "Nunito",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--pen)}
+.handle{position:relative;z-index:3;display:flex;flex-direction:column;align-items:center;justify-content:center;width:min(86%,360px);min-height:78px;margin:18px auto 0;padding:10px 16px;border-radius:12px;text-decoration:none;color:var(--pen);background:linear-gradient(180deg,var(--goldL),var(--gold) 55%,var(--goldD));border:4px solid var(--ink);box-shadow:0 7px 0 var(--ink),inset 0 0 0 2px var(--paper);animation:breathe 3.4s ease-in-out infinite;transition:transform .2s var(--ease);-webkit-tap-highlight-color:transparent}
+.handle b{font:400 clamp(24px,7vw,30px)/1 "Black Ops One",sans-serif;letter-spacing:.05em;text-transform:uppercase}
+.handle small{font:900 12px/1.3 "Nunito",sans-serif;letter-spacing:.22em;text-transform:uppercase;margin-top:3px}
+.handle .chev{width:16px;height:16px;border-left:4px solid var(--pen);border-top:4px solid var(--pen);transform:rotate(45deg);margin-bottom:-2px;animation:nudge 1.8s var(--ease) infinite}
+@keyframes nudge{0%,100%{transform:translateY(2px) rotate(45deg)}50%{transform:translateY(-3px) rotate(45deg)}}
+@keyframes breathe{0%,100%{box-shadow:0 7px 0 var(--ink),inset 0 0 0 2px var(--paper),0 0 0 0 rgba(255,217,138,0)}50%{box-shadow:0 7px 0 var(--ink),inset 0 0 0 2px var(--paper),0 0 36px 8px rgba(255,217,138,.5)}}
+.handle:active{transform:translateY(5px) scale(.97)}
+@media (hover:hover){.handle:hover{transform:translateY(-3px)}.handle:active{transform:translateY(5px) scale(.97)}}
+.taped{position:relative;width:min(88%,380px);margin:30px auto 0;padding:14px 16px;background:var(--paper);color:var(--pen);font:800 14px/1.4 "Nunito",sans-serif;letter-spacing:.04em;transform:rotate(-1.2deg);box-shadow:0 6px 0 rgba(0,0,0,.35)}
+.taped::before{content:"";position:absolute;top:-12px;left:50%;margin-left:-38px;width:76px;height:22px;background:rgba(255,217,138,.8);transform:rotate(-3deg)}
+.opendate{font:900 13px/1.3 "Nunito",sans-serif;color:var(--pen);margin-top:8px;letter-spacing:.06em}
+
+/* home bar */
+.bar{position:sticky;top:0;z-index:6;background:var(--planks);border-bottom:4px solid var(--ink);box-shadow:0 3px 0 var(--gold)}
+.bar-in{max-width:1180px;margin:0 auto;padding:0 12px;height:58px;display:flex;align-items:center;gap:10px}
+.brand{font:400 22px/1 "Titan One",sans-serif;color:var(--paper);text-decoration:none;margin-right:auto;min-height:44px;display:inline-flex;align-items:center;text-shadow:2px 2px 0 var(--ink)}
+.links{display:none}
+.links a{font:900 13px/1 "Nunito",sans-serif;letter-spacing:.18em;text-decoration:none;padding:16px 12px;min-height:44px;display:inline-block;color:var(--paper)}
+.rbtn{min-height:44px;padding:0 18px;font-size:13px}
+.burger{width:46px;height:46px;border:0;background:none;cursor:pointer;position:relative;-webkit-tap-highlight-color:transparent}
+.burger i{position:absolute;left:10px;right:10px;height:4px;background:var(--paper);border-radius:2px;box-shadow:0 2px 0 var(--ink);transition:transform .25s var(--ease),opacity .2s}
+.burger i:nth-child(1){top:12px}.burger i:nth-child(2){top:21px}.burger i:nth-child(3){top:30px}
+.bar.open .burger i:nth-child(1){transform:translateY(9px) rotate(45deg)}
+.bar.open .burger i:nth-child(2){opacity:0}
+.bar.open .burger i:nth-child(3){transform:translateY(-9px) rotate(-45deg)}
+.panel{position:absolute;top:100%;left:0;right:0;background:var(--ink);border-bottom:4px solid var(--gold);padding:6px 16px 16px;animation:up .25s var(--ease) both}
+.panel a{display:flex;align-items:center;min-height:54px;font:400 28px/1 "Caveat Brush",cursive;letter-spacing:.04em;color:var(--goldL);text-decoration:none;border-bottom:3px dotted rgba(255,217,138,.35)}
+@media (min-width:860px){.links{display:flex}.burger{display:none}.panel{display:none!important}}
+
+.hero{padding:42px 0 30px;overflow:hidden;overflow:clip}
+.hero .sign .sub{display:none}
+
+/* sections */
+.wrap{max-width:1060px;margin:0 auto;padding:56px 16px}
+.eyebrow{font:400 26px/1 "Caveat Brush",cursive;color:var(--goldL)}
+h2.h{font:400 clamp(38px,11.5vw,66px)/1 "Titan One",sans-serif;color:var(--paper);margin:4px 0 22px;text-shadow:4px 4px 0 var(--ink),0 0 0 var(--gold)}
+.chalkboard{padding:22px 18px;border:10px solid #8a5a14;border-radius:8px;background:radial-gradient(ellipse at 30% 20%,#2c1214,#150607);box-shadow:inset 0 0 40px rgba(0,0,0,.75),0 0 0 3px var(--ink),0 10px 0 rgba(0,0,0,.4)}
+.chalkboard p+p{margin-top:14px}
+.chalkboard h3{font:400 30px/1 "Caveat Brush",cursive;color:var(--goldL);margin-bottom:10px;letter-spacing:.03em}
+.chalkgrid{display:grid;gap:22px}
+.chk li{position:relative;padding:8px 0 8px 30px;border-bottom:2px dashed rgba(251,236,205,.22)}
+.chk li:last-child{border:0}
+.chk li::before{content:"";position:absolute;left:4px;top:15px;width:11px;height:11px;background:var(--gold);transform:rotate(45deg);border-radius:2px}
+@media (min-width:860px){.chalkgrid{grid-template-columns:1.1fr 1fr;gap:30px}}
+
+/* stalls: each reserve option is a small kiosk with its own shutter */
+.stalls{display:grid;gap:30px}
+.stall{position:relative}
+.stall .tent{height:26px;background:repeating-linear-gradient(90deg,var(--red) 0 20px,var(--cream) 20px 40px);border:4px solid var(--ink);border-bottom:0;border-radius:8px 8px 0 0;position:relative;z-index:2}
+.stall .tent::after{content:"";position:absolute;left:-4px;right:-4px;top:100%;height:14px;background:radial-gradient(circle at 10px 0,var(--red) 0 9px,transparent 10px) 0 0/40px 14px repeat-x,radial-gradient(circle at 30px 0,var(--cream) 0 9px,transparent 10px) 0 0/40px 14px repeat-x}
+.stall .bay{position:relative;overflow:hidden;overflow:clip;border:4px solid var(--ink);box-shadow:0 0 0 3px var(--gold),0 10px 0 rgba(0,0,0,.4);background:radial-gradient(circle at 50% 0,#7a1424,#2a050b 75%);padding:28px 18px 20px;text-align:center}
+.stall .nick{font:400 28px/1 "Caveat Brush",cursive;color:var(--goldL)}
+.stall h3{font:400 24px/1.1 "Titan One",sans-serif;color:var(--paper);margin:4px 0 10px;text-shadow:2px 2px 0 var(--ink)}
+.stall ul{margin:0 auto 10px;max-width:290px;text-align:left}
+.stall li{position:relative;padding:3px 0 3px 18px;font-size:15.5px}
+.stall li::before{content:"";position:absolute;left:0;top:.7em;width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+.stall .nt{font-size:13px;font-weight:800;letter-spacing:.06em;color:var(--goldL);margin-bottom:14px}
+.stall .sh{position:absolute;inset:0;z-index:4;background:repeating-linear-gradient(180deg,#ffe3a2 0 6px,#f0b84a 6px 9px,#b97d2a 9px 11px);transition:transform 1.05s var(--lift) .2s;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 0 rgba(0,0,0,.35)}
+.stall .sh::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:linear-gradient(180deg,#6a4210,#2a1806);border-top:3px solid var(--ink)}
+.stall .sh span{font:400 clamp(30px,10vw,44px)/1 "Black Ops One",sans-serif;color:var(--pen);letter-spacing:.08em;text-transform:uppercase}
+.stall.in .sh,.show .stall .sh{transform:translateY(-101%)}
+.soon{margin-top:12px;font-size:14px;background:rgba(0,0,0,.4);border-radius:8px;padding:8px 10px;animation:up .3s var(--ease) both}
+@media (min-width:860px){.stalls{grid-template-columns:repeat(3,1fr);align-items:stretch}.stall{display:flex;flex-direction:column}.stall .bay{flex:1}}
+
+/* hours board + flyers */
+.hgrid{display:grid;gap:24px}
+.hboard{position:relative;padding:22px 16px 18px;background:var(--planks);border:4px solid var(--ink);border-radius:6px;box-shadow:inset 0 0 0 3px var(--gold),0 10px 0 rgba(0,0,0,.4)}
+.hboard h3{font:400 30px/1 "Caveat Brush",cursive;color:var(--goldL);text-align:center;margin-bottom:8px;text-shadow:2px 2px 0 var(--ink)}
+.hrs li{display:flex;align-items:baseline;padding:10px 6px}
+.hrs .day{font:400 21px/1 "Titan One",sans-serif;color:var(--paper);text-shadow:2px 2px 0 var(--ink)}
+.hrs .lead{flex:1;margin:0 8px;border-bottom:4px dotted rgba(255,217,138,.55);transform:translateY(-4px)}
+.hrs .tm{font:900 16px/1.2 "Nunito",sans-serif;color:var(--goldL);text-align:right}
+.hrs-note{margin-top:10px;text-align:center;font-weight:800;letter-spacing:.05em;color:var(--paper)}
+.flyers{display:grid;gap:26px}
+.flyer{position:relative;padding:22px 18px 18px;background:var(--paper);color:var(--pen);box-shadow:0 8px 0 rgba(0,0,0,.4);transform:rotate(-1.2deg)}
+.flyer+.flyer{transform:rotate(1deg)}
+.flyer::before{content:"";position:absolute;top:-12px;left:50%;margin-left:-40px;width:80px;height:24px;background:rgba(255,217,138,.8);transform:rotate(-3deg)}
+.flyer h3{font:400 28px/1 "Caveat Brush",cursive;color:var(--wall2);margin-bottom:6px}
+.flyer p{font-weight:700}
+.flyer .btn{margin-top:14px;background:var(--red);color:var(--paper)}
+@media (min-width:860px){.hgrid{grid-template-columns:1.1fr 1fr;align-items:start}}
+
+/* location plaque */
+.plaque{position:relative;max-width:640px;margin:0 auto;padding:36px 20px 24px;background:var(--planks);border:4px solid var(--ink);border-radius:6px;box-shadow:inset 0 0 0 3px var(--gold),0 10px 0 rgba(0,0,0,.4);text-align:center}
+.plaque .arrow{position:absolute;left:-4px;top:-22px;padding:6px 36px 6px 18px;background:var(--gold);color:var(--pen);font:400 24px/1.1 "Black Ops One",sans-serif;letter-spacing:.06em;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 50%,calc(100% - 18px) 100%,0 100%);text-transform:uppercase}
+.plaque .big{font:400 clamp(30px,9vw,50px)/1.05 "Titan One",sans-serif;color:var(--paper);text-shadow:3px 3px 0 var(--ink)}
+.plaque p{margin-top:8px}
+.plaque strong{color:var(--goldL)}
+.plaque .btns{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+footer{position:relative;z-index:1;text-align:center;padding:38px 16px 44px;background:#0d0204;border-top:6px solid var(--gold);font-size:14px}
+footer::before{content:"";position:absolute;left:0;right:0;top:-6px;height:18px;background:radial-gradient(circle at 12px 6px,var(--goldL) 0 4px,transparent 5px) 0 0/34px 18px repeat-x;animation:tw 3s ease-in-out infinite}
+@keyframes tw{0%,100%{opacity:1}50%{opacity:.45}}
+footer .brand{margin:0 0 6px}
+
+/* interior svg bits */
+.tw0{animation:tw 3s ease-in-out infinite}.tw1{animation:tw 4s ease-in-out infinite -1s}.tw2{animation:tw 2.6s ease-in-out infinite -2s}
+.swing{transform-box:fill-box;transform-origin:50% 0;animation:swing 5s ease-in-out infinite}
+@keyframes swing{0%,100%{transform:rotate(-4deg)}50%{transform:rotate(4deg)}}
+
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+  .rv{opacity:1!important;transform:none!important}
+  .home .shutter,.stall .sh{transform:translateY(-101%)!important}
+}

@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3a0610">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='2' width='28' height='28' rx='8' fill='%239c1224'/%3E%3Crect x='2' y='13' width='28' height='6' fill='%23e0a93e'/%3E%3Crect x='13' y='2' width='6' height='28' fill='%23e0a93e'/%3E%3Ccircle cx='16' cy='16' r='4' fill='%23f7dc94'/%3E%3C/svg%3E">
+<script>document.documentElement.className+=" js";setTimeout(function(){if(!window.__nbReady)document.documentElement.className+=" nb-fail"},2500);</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,800;1,6..96,500;1,6..96,800&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<svg class="sprite" aria-hidden="true" focusable="false" width="1" height="1">
+  <defs>
+    <radialGradient id="bbGloss" cx=".34" cy=".26" r=".6"><stop offset="0" stop-color="#fff" stop-opacity=".6"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="bbEdge" cx=".5" cy=".5" r=".55"><stop offset=".6" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".42"/></radialGradient>
+    <symbol id="bbCup" viewBox="0 0 100 100">
+      <rect x="6" y="6" width="88" height="88" rx="18" fill="none" stroke="currentColor" stroke-width="9" stroke-linecap="round" stroke-dasharray="0 10.2"/>
+      <rect x="9" y="9" width="82" height="82" rx="15" fill="currentColor"/>
+      <g stroke="#000" stroke-opacity=".13" stroke-width="2"><path d="M20 12V88M32 12V88M44 12V88M56 12V88M68 12V88M80 12V88"/></g>
+      <rect x="9" y="9" width="82" height="82" rx="15" fill="url(#bbEdge)"/>
+      <rect x="22" y="22" width="56" height="56" rx="12" fill="#000" fill-opacity=".14"/>
+    </symbol>
+    <symbol id="bbRound" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="44" style="fill:var(--ch)"/>
+      <g fill="#fff" fill-opacity=".14"><circle cx="30" cy="44" r="1.6"/><circle cx="44" cy="30" r="1.4"/><circle cx="62" cy="36" r="1.6"/><circle cx="70" cy="56" r="1.4"/><circle cx="52" cy="70" r="1.6"/><circle cx="34" cy="64" r="1.4"/><circle cx="50" cy="50" r="1.5"/><circle cx="60" cy="60" r="1.2"/><circle cx="40" cy="52" r="1.2"/></g>
+      <circle cx="50" cy="50" r="44" fill="url(#bbEdge)"/><circle cx="50" cy="50" r="44" fill="url(#bbGloss)"/>
+    </symbol>
+    <symbol id="bbSquare" viewBox="0 0 100 100">
+      <rect x="9" y="9" width="82" height="82" rx="14" style="fill:var(--ch)"/>
+      <rect x="19" y="19" width="62" height="62" rx="8" fill="none" stroke="#fff" stroke-opacity=".2" stroke-width="2"/>
+      <path d="M24 76L76 24M24 60L60 24M40 76L76 40" stroke="#fff" stroke-opacity=".13" stroke-width="3" fill="none"/>
+      <rect x="9" y="9" width="82" height="82" rx="14" fill="url(#bbEdge)"/><rect x="9" y="9" width="82" height="82" rx="14" fill="url(#bbGloss)"/>
+    </symbol>
+    <symbol id="bbShell" viewBox="0 0 100 100">
+      <path id="shp" d="M50 90C24 90 8 70 10 48C12 28 28 12 50 12C72 12 88 28 90 48C92 70 76 90 50 90Z" style="fill:var(--ch)"/>
+      <path d="M50 88L50 16M50 88L28 20M50 88L72 20M50 88L14 42M50 88L86 42" stroke="#fff" stroke-opacity=".2" stroke-width="2.6" fill="none"/>
+      <path d="M10 48C12 28 28 12 50 12C72 12 88 28 90 48" fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="3"/>
+      <path d="M50 90C24 90 8 70 10 48C12 28 28 12 50 12C72 12 88 28 90 48C92 70 76 90 50 90Z" fill="url(#bbEdge)"/>
+      <path d="M50 90C24 90 8 70 10 48C12 28 28 12 50 12C72 12 88 28 90 48C92 70 76 90 50 90Z" fill="url(#bbGloss)"/>
+    </symbol>
+    <symbol id="bbHeart" viewBox="0 0 100 100">
+      <path d="M50 90C18 68 6 48 12 31C18 15 40 12 50 30C60 12 82 15 88 31C94 48 82 68 50 90Z" style="fill:var(--ch)"/>
+      <path d="M50 90C18 68 6 48 12 31C18 15 40 12 50 30C60 12 82 15 88 31C94 48 82 68 50 90Z" fill="url(#bbEdge)"/>
+      <path d="M50 90C18 68 6 48 12 31C18 15 40 12 50 30C60 12 82 15 88 31C94 48 82 68 50 90Z" fill="url(#bbGloss)"/>
+    </symbol>
+    <symbol id="bbHex" viewBox="0 0 100 100">
+      <path d="M50 8L88 29V71L50 92L12 71V29Z" style="fill:var(--ch)"/>
+      <path d="M32 40C50 28 70 36 66 52C62 66 40 62 44 50" stroke="#f7dc94" stroke-opacity=".8" stroke-width="3.4" fill="none" stroke-linecap="round"/>
+      <path d="M50 8L88 29V71L50 92L12 71V29Z" fill="url(#bbEdge)"/><path d="M50 8L88 29V71L50 92L12 71V29Z" fill="url(#bbGloss)"/>
+    </symbol>
+    <linearGradient id="coinG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdeeb8"/><stop offset=".45" stop-color="#e0a93e"/><stop offset=".75" stop-color="#9a6a1a"/><stop offset="1" stop-color="#f2cd72"/></linearGradient>
+    <symbol id="bbCoin" viewBox="0 0 100 100">
+      <circle cx="50" cy="50" r="44" fill="url(#coinG)"/>
+      <circle cx="50" cy="50" r="36" fill="none" stroke="#7a4f0f" stroke-opacity=".55" stroke-width="2.4"/>
+      <path d="M50 22L56 44L78 50L56 56L50 78L44 56L22 50L44 44Z" fill="#fdeeb8" stroke="#9a6a1a" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="50" cy="50" r="44" fill="url(#bbGloss)"/>
+    </symbol>
+  </defs>
+</svg>
+
+<main class="stage" id="stage">
+  <div class="lidS st" style="--i:0">
+    <div class="plate">
+      <span class="tag">A Latin Holiday Experience</span>
+      <h1 class="wm"><span>Noche</span> <span>Buena</span></h1>
+      <span class="tag">New York City</span>
+    </div>
+  </div>
+
+  <p class="cd-label st" style="--i:2">Opening Night</p>
+  <div class="trayS st" style="--i:3" role="timer" aria-label="Countdown to opening night" data-cd-box>
+    <div class="cell" style="--pc:#e0a93e"><div class="slot"><svg class="cupS" viewBox="0 0 100 100" aria-hidden="true"><use href="#bbCup"/></svg><svg class="chS" viewBox="0 0 100 100" aria-hidden="true" style="--ch:#4a2217"><use href="#bbRound"/></svg><b data-cd="d">00</b></div><span>Days</span></div>
+    <div class="cell" style="--pc:#f7ead2"><div class="slot"><svg class="cupS" viewBox="0 0 100 100" aria-hidden="true"><use href="#bbCup"/></svg><svg class="chS" viewBox="0 0 100 100" aria-hidden="true" style="--ch:#9c1224"><use href="#bbSquare"/></svg><b data-cd="h">00</b></div><span>Hours</span></div>
+    <div class="cell" style="--pc:#e0a93e"><div class="slot"><svg class="cupS" viewBox="0 0 100 100" aria-hidden="true"><use href="#bbCup"/></svg><svg class="chS" viewBox="0 0 100 100" aria-hidden="true" style="--ch:#4a2217"><use href="#bbShell"/></svg><b data-cd="m">00</b></div><span>Mins</span></div>
+    <div class="cell" style="--pc:#f7ead2"><div class="slot"><svg class="cupS" viewBox="0 0 100 100" aria-hidden="true"><use href="#bbCup"/></svg><svg class="chS" viewBox="0 0 100 100" aria-hidden="true" style="--ch:#9c1224"><use href="#bbHeart"/></svg><b data-cd="s">00</b></div><span>Secs</span></div>
+  </div>
+  <p class="cd-msg st" style="--i:3" data-cd-msg></p>
+
+  <a class="btn btn-gold enter st" style="--i:5" href="home/" data-enter><span class="btn-main">Open the box</span><span class="btn-sub">Enter la casa</span></a>
+  <p class="note st" style="--i:6">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

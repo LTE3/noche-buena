@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3a080c">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23a3182a'/%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%23e3b04b' stroke-width='1.5' stroke-dasharray='2 2'/%3E%3Cpath d='M16 6l2.4 7.6L26 16l-7.6 2.4L16 26l-2.4-7.6L6 16l7.6-2.4z' fill='%23f4d78c'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,500;0,700;1,400&family=Rye&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!document.documentElement.classList.contains('ready'))document.documentElement.classList.add('show-all')},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash-page">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+<symbol id="rosette" viewBox="0 0 100 100">
+<g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+<circle cx="50" cy="50" r="46"/><circle cx="50" cy="50" r="41" stroke-dasharray="1.5 4"/>
+<g id="petal"><path d="M50 50C38 38 38 18 50 8C62 18 62 38 50 50Z" fill="currentColor" fill-opacity=".2"/><path d="M50 42C46 35 46 25 50 17"/></g>
+<use href="#petal" transform="rotate(45 50 50)"/><use href="#petal" transform="rotate(90 50 50)"/><use href="#petal" transform="rotate(135 50 50)"/>
+<use href="#petal" transform="rotate(180 50 50)"/><use href="#petal" transform="rotate(225 50 50)"/><use href="#petal" transform="rotate(270 50 50)"/><use href="#petal" transform="rotate(315 50 50)"/>
+<circle cx="50" cy="50" r="9" fill="currentColor" fill-opacity=".35"/>
+<path d="M50 43l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="currentColor"/>
+</g></symbol>
+</defs></svg>
+
+<main class="splash">
+  <div class="sp-frame">
+    <svg class="sp-rosette rise" style="--i:0" viewBox="0 0 100 100" aria-hidden="true"><use href="#rosette"/></svg>
+    <h1 class="mark" aria-label="Noche Buena"><span class="stampin" style="--i:1">Noche</span><span class="stampin" style="--i:2">Buena</span></h1>
+    <p class="tag-line rise" style="--i:3">A Latin Holiday Experience</p>
+
+    <section class="count rise" style="--i:4" aria-label="Countdown to opening night">
+      <p class="count-label" data-cd-label>Opening Night</p>
+      <p class="count-date" data-open-date></p>
+      <div class="plates" data-cd data-cd-clock role="timer" aria-live="off">
+        <div class="plate"><b data-cd-d>--</b><span>Days</span></div>
+        <div class="plate"><b data-cd-h>--</b><span>Hours</span></div>
+        <div class="plate"><b data-cd-m>--</b><span>Mins</span></div>
+        <div class="plate"><b data-cd-s>--</b><span>Secs</span></div>
+      </div>
+      <p class="count-msg" data-cd-msg hidden></p>
+    </section>
+
+    <a class="buckle-big rise" style="--i:5" href="home/">
+      <span class="bk-bezel"><span class="bk-face"><span class="bk-t">Enter</span><span class="bk-s">Enter la casa</span></span></span>
+    </a>
+
+    <p class="note rise" style="--i:6">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+  </div>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

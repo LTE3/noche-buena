@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2a050b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23a3141f'/%3E%3Cpath d='M5 22a11 11 0 0 1 22 0z' fill='%23f2c35f'/%3E%3Crect x='3' y='22' width='26' height='3' fill='%23e8ad48'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;700&family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,900,100,1;1,9..144,900,100,1&family=Yellowtail&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbok)document.documentElement.classList.add('show')},2500);</script>
+</head>
+<body class="splash">
+<div class="sky"></div><div class="night"></div>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<main class="page stage">
+  <h1 class="wm e" style="--n:0"><span>Noche</span> <span>Buena</span></h1>
+  <p class="script tag e" style="--n:1">A Latin Holiday Experience</p>
+
+  <a class="sunbtn e" style="--n:3" href="home/" aria-label="Enter Noche Buena">
+    <b>Enter</b><small>Enter la casa</small>
+  </a>
+  <p class="hint e" style="--n:4">Tap the sun to come in</p>
+
+  <p class="cdlabel e" style="--n:5" data-when="before">Opening Night</p>
+  <div class="cd e" style="--n:5" data-when="before" role="timer" aria-label="Countdown to opening night">
+    <div><b data-cd="d">00</b><span>Days</span></div>
+    <div><b data-cd="h">00</b><span>Hours</span></div>
+    <div><b data-cd="m">00</b><span>Min</span></div>
+    <div><b data-cd="s">00</b><span>Sec</span></div>
+  </div>
+  <p class="opendate e" style="--n:6" data-when="before" data-opendate></p>
+  <p class="nowopen e" data-when="open" hidden>Now Open</p>
+  <p class="nowopen e" data-when="closed" hidden>See you next Navidad</p>
+
+  <p class="note e" style="--n:7">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+
+  <div class="shore" aria-hidden="false">
+    <svg class="sea" viewBox="0 0 390 150" preserveAspectRatio="none" aria-hidden="true">
+      <defs><linearGradient id="sg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a0f1e"/><stop offset="1" stop-color="#1b0409"/></linearGradient></defs>
+      <rect x="0" y="60" width="390" height="90" fill="url(#sg)"/>
+      <path d="M0 126 Q30 114 65 126 T130 126 T195 126 T260 126 T325 126 T390 126 V150 H0Z" fill="#14020a"/>
+    </svg>
+    <div class="pl" data-palm role="button" tabindex="0" aria-label="Light up the palm"></div>
+    <div class="pr" data-palm role="button" tabindex="0" aria-label="Light up the palm"></div>
+  </div>
+</main>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

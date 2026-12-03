@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#7c0f1d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%238c1020'/%3E%3Crect x='10' y='24' width='44' height='16' rx='3' fill='%23e3b252'/%3E%3Crect x='14' y='28' width='24' height='8' fill='%23220608'/%3E%3Ccircle cx='46' cy='32' r='3' fill='%23fff3c4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Limelight&family=Yellowtail&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="page stage" id="top" data-stage>
+  <div class="beyond" aria-hidden="true"></div>
+  <div class="door" data-door>
+    <div class="nameplate st" style="--i:0">
+      <p class="kicker">Opening Night</p>
+      <h1 class="mark"><span>Noche</span> <span>Buena</span></h1>
+      <p class="script">A Latin Holiday Experience</p>
+    </div>
+
+    <div class="hatchplate st" style="--i:1">
+      <div class="slot">
+        <svg class="eyes" viewBox="0 0 220 68" aria-hidden="true">
+          <g class="eye-g">
+            <path d="M40 36Q70 12 100 36Q70 60 40 36Z" fill="#f4e6c8"/>
+            <g class="iris-g"><circle cx="70" cy="36" r="12" fill="#3a1208" stroke="#d9a441" stroke-width="2"/><circle cx="70" cy="36" r="5.5" fill="#050102"/><circle cx="74" cy="31" r="2.4" fill="#fff"/></g>
+            <path d="M34 28Q68 4 104 26" fill="none" stroke="#120305" stroke-width="5" stroke-linecap="round"/>
+          </g>
+          <g class="eye-g">
+            <path d="M120 36Q150 12 180 36Q150 60 120 36Z" fill="#f4e6c8"/>
+            <g class="iris-g"><circle cx="150" cy="36" r="12" fill="#3a1208" stroke="#d9a441" stroke-width="2"/><circle cx="150" cy="36" r="5.5" fill="#050102"/><circle cx="154" cy="31" r="2.4" fill="#fff"/></g>
+            <path d="M116 26Q152 4 186 28" fill="none" stroke="#120305" stroke-width="5" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <button class="shutter" type="button" data-shutter aria-expanded="false" aria-label="Slide the hatch open">
+          <span class="eng">Slide me</span><span class="pull"></span>
+        </button>
+      </div>
+    </div>
+
+    <p class="say st" style="--i:2" data-say aria-live="polite">Who goes there?</p>
+
+    <form class="passform" data-pass-form autocomplete="off" hidden>
+      <label class="sr" for="pw">Password</label>
+      <input id="pw" type="text" data-pass placeholder="Password" autocapitalize="words" autocorrect="off" spellcheck="false" enterkeyhint="go">
+      <p class="hint">Tonight's word: <b>Feliz Navidad</b></p>
+    </form>
+
+    <div class="plaque st" style="--i:3">
+      <span class="kicker" data-open-label>Doors open in</span>
+      <div data-cd-live>
+        <div class="cd" data-countdown role="timer" aria-label="Countdown to opening night">
+          <div class="cd-cell"><b data-cd="d">00</b><small>Days</small></div>
+          <div class="cd-cell"><b data-cd="h">00</b><small>Hours</small></div>
+          <div class="cd-cell"><b data-cd="m">00</b><small>Mins</small></div>
+          <div class="cd-cell"><b data-cd="s">00</b><small>Secs</small></div>
+        </div>
+      </div>
+      <p class="status" data-cd-status hidden></p>
+      <p class="when" data-open-line></p>
+    </div>
+
+    <a class="enter st" style="--i:4" href="home/" data-enter>
+      <span class="enter-main" data-enter-main>Slide the hatch</span>
+      <span class="enter-sub" data-enter-sub>Enter la casa</span>
+    </a>
+    <p class="note st" style="--i:5">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+  </div>
+</main>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

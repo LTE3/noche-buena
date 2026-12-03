@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#14080a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='4' fill='%23b3122b'/%3E%3Crect x='4' y='4' width='24' height='24' fill='none' stroke='%23e3a83a' stroke-width='2'/%3E%3Cpath d='M16 7l2.6 6.4 6.9.5-5.3 4.5 1.7 6.7L16 21.4l-5.9 3.7 1.7-6.7-5.3-4.5 6.9-.5z' fill='%23f3cf7a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,600..900;1,600..900&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__nbok){document.documentElement.className+=' show-all';}},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<div class="page">
+  <main class="splash">
+    <h1 class="wordmark ent" style="--i:0">Noche Buena</h1>
+    <p class="tagline ent" style="--i:1">A Latin Holiday Experience</p>
+
+    <div class="cover ent" style="--i:2">
+      <div class="book" data-book>
+        <div class="stage hint" data-stage tabindex="0" role="img" aria-label="A flip book of one night at Noche Buena. Drag, tap or use the slider to turn the pages."></div>
+        <div class="book-ui">
+          <button class="step" type="button" data-prev aria-label="Previous page">&lsaquo;</button>
+          <div class="mid">
+            <div class="cap"><b data-time>5 PM</b><span data-cap>Doors open</span></div>
+            <input class="scrub" type="range" min="0" max="11" value="0" data-scrub aria-label="Scrub through the night">
+          </div>
+          <button class="step" type="button" data-next aria-label="Next page">&rsaquo;</button>
+        </div>
+      </div>
+
+      <p class="cd-label" data-cd-label>Opening Night</p>
+      <div class="cd" data-cd-wrap role="timer" aria-label="Countdown to opening night">
+        <div><b data-cd="d">00</b><span>Days</span></div>
+        <div><b data-cd="h">00</b><span>Hours</span></div>
+        <div><b data-cd="m">00</b><span>Min</span></div>
+        <div><b data-cd="s">00</b><span>Sec</span></div>
+      </div>
+      <p class="cd-msg" data-cd-msg hidden></p>
+      <p class="cd-date" data-cd-date></p>
+
+      <a class="enter" href="home/">
+        <strong>Open the book</strong>
+        <small>Enter la casa</small>
+      </a>
+    </div>
+    <p class="note ent" style="--i:5">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  </main>
+</div>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3E0710">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23A3121F'/%3E%3Ccircle cx='16' cy='20' r='9' fill='%23F7D68A'/%3E%3Cpath d='M0 32V24H5V18H10V24H13V12H19V24H22V19H27V24H32V32Z' fill='%231B0407'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Limelight&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbOk)document.documentElement.classList.add('show-all')},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="splash">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="splash">
+  <div class="poster">
+    <p class="eyebrow ent" style="--d:0">Visit &middot; Nueva York &middot; Navidad</p>
+    <h1 class="wordmark ent" style="--d:1"><span>Noche</span><span>Buena</span></h1>
+    <div class="ribbon ent" style="--d:3">A Latin Holiday Experience</div>
+    <div class="art ent" style="--d:4">
+      <div class="rays" aria-hidden="true"></div>
+      <div class="sun" aria-hidden="true"></div>
+      <div class="skywrap" data-skyline></div>
+    </div>
+    <div class="lit-row ent" style="--d:5">
+      <span data-lit aria-live="polite">Tap a building to light it</span>
+      <button class="btn sm" type="button" data-lightall>Light the city</button>
+    </div>
+
+    <div class="board-cd ent" style="--d:6" data-cdwrap>
+      <p class="eyebrow">Opening Night</p>
+      <p class="date" data-opening></p>
+      <div class="digits" data-cd role="timer" aria-live="off">
+        <div class="grp"><div class="frow" data-u="d"></div><span>Days</span></div>
+        <div class="grp"><div class="frow" data-u="h"></div><span>Hours</span></div>
+        <div class="grp"><div class="frow" data-u="m"></div><span>Min</span></div>
+        <div class="grp"><div class="frow" data-u="s"></div><span>Sec</span></div>
+      </div>
+    </div>
+    <p class="state" data-state hidden></p>
+
+    <div class="ent" style="--d:8">
+      <a class="btn pri enter" href="home/"><b>Enter la casa</b><small>All aboard, tap to come in</small></a>
+    </div>
+    <p class="note ent" style="--d:9">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  </div>
+</main>
+<div class="toast" data-toast role="status">La ciudad se enciende. Feliz Navidad.</div>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
