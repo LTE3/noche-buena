@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#2e0612">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%238E0F22'/%3E%3Cpath d='M16 4l3.2 8.2L28 13l-6.8 5.4L23.5 27 16 22.2 8.5 27l2.3-8.6L4 13l8.8-.8z' fill='%23E4AE45'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Figtree:wght@400;500;600;700&family=Kaushan+Script&family=Rozha+One&display=swap" rel="stylesheet">
+<script>document.documentElement.className+=' js';setTimeout(function(){if(!window.__nbReady)document.documentElement.className+=' show-all'},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="splash">
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBE3A0"/><stop offset=".5" stop-color="#E4AE45"/><stop offset="1" stop-color="#A9701F"/></linearGradient>
+  <radialGradient id="gLant" cx=".5" cy=".45" r=".62"><stop offset="0" stop-color="#FF7A5C"/><stop offset=".5" stop-color="#D71A2D"/><stop offset="1" stop-color="#6E0814"/></radialGradient>
+  <radialGradient id="gGlowG"><stop offset="0" stop-color="#FFD678" stop-opacity=".85"/><stop offset="1" stop-color="#FFBE50" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gGlowR"><stop offset="0" stop-color="#FF5A5A" stop-opacity=".8"/><stop offset="1" stop-color="#FF3040" stop-opacity="0"/></radialGradient>
+  <radialGradient id="gBulbG" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFF6D2"/><stop offset=".5" stop-color="#FFD36B"/><stop offset="1" stop-color="#E39A25"/></radialGradient>
+  <radialGradient id="gBulbR" cx=".4" cy=".35" r=".7"><stop offset="0" stop-color="#FFD0C8"/><stop offset=".5" stop-color="#FF4658"/><stop offset="1" stop-color="#B1081F"/></radialGradient>
+  <linearGradient id="gBulbOff" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7b5a45"/><stop offset="1" stop-color="#3b241d"/></linearGradient>
+  <linearGradient id="gBarrel" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#1b0409"/><stop offset=".4" stop-color="#4b1519"/><stop offset="1" stop-color="#1e050a"/></linearGradient>
+</defs></svg>
+
+<div class="sky" aria-hidden="true"></div>
+<div class="sky-night" aria-hidden="true"></div>
+<div class="stars" data-stars="time" aria-hidden="true"></div>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+
+<main class="stage">
+  <div class="skyline" data-skyline aria-hidden="true"></div>
+  <div class="bulbs" data-bulbs data-sag="26" aria-hidden="true"></div>
+  <div class="lant l1" aria-hidden="true"></div>
+  <div class="lant l2" aria-hidden="true"></div>
+  <div class="lant l3" aria-hidden="true"></div>
+
+  <div class="content">
+    <p class="kick rise" style="--i:0">Feliz Navidad, from the roof</p>
+    <h1 class="wordmark wm-stack rise" style="--i:1" aria-label="Noche Buena"><span>Noche</span> <span>Buena</span></h1>
+    <p class="tagline rise" style="--i:2">A Latin Holiday Experience</p>
+
+    <section class="board rise" style="--i:3" aria-label="Countdown to opening night">
+      <p class="board-cap">Opening night</p>
+      <div class="cd" data-cd-live>
+        <div><b data-cd="d">00</b><small>Days</small></div>
+        <div><b data-cd="h">00</b><small>Hours</small></div>
+        <div><b data-cd="m">00</b><small>Min</small></div>
+        <div><b data-cd="s">00</b><small>Sec</small></div>
+      </div>
+      <p class="cd-msg" data-cd-msg hidden></p>
+      <p class="open-date" data-open-date></p>
+    </section>
+
+    <a class="enter rise" style="--i:4" href="home/">
+      <svg viewBox="0 0 18 12" aria-hidden="true"><path d="M2 10 L9 3 L16 10" fill="none" stroke="#2A0509" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span class="enter-main">Enter la casa</span>
+      <span class="enter-sub">Climb up to la azotea</span>
+    </a>
+    <p class="note rise" style="--i:5">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  </div>
+
+  <div class="parapet" aria-hidden="true"></div>
+</main>
+
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

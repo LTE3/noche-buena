@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#3a0610">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23a5111f'/%3E%3Crect x='14' y='14' width='36' height='42' rx='3' fill='%23e5b754'/%3E%3Cpath d='M32 14v42' stroke='%23704a12' stroke-width='2'/%3E%3Cpath d='M32 5l6 8h-12z' fill='%23fbe6a2'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Limelight&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbReady)document.documentElement.classList.add('nb-fail')},2500);</script>
+</head>
+<body class="splash">
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="entry" id="entry">
+  <header class="top rise" style="--d:0">
+    <h1 class="mark metal"><span>Noche</span> <span>Buena</span></h1>
+    <p class="tag">A Latin Holiday Experience</p>
+  </header>
+
+  <div class="dialwrap rise" style="--d:1" id="sdial" data-dial="9" data-nums></div>
+
+  <section class="indicator rise" style="--d:2" data-cd aria-label="Countdown to opening night">
+    <p class="ind-label">Opening Night</p>
+    <div class="cd-count" role="timer">
+      <div class="cell"><b data-cd-d>00</b><span>Days</span></div>
+      <div class="cell"><b data-cd-h>00</b><span>Hours</span></div>
+      <div class="cell"><b data-cd-m>00</b><span>Min</span></div>
+      <div class="cell"><b data-cd-s>00</b><span>Sec</span></div>
+    </div>
+    <div class="cd-msg" hidden><b data-cd-msg></b></div>
+    <p class="cd-date" data-cd-date></p>
+  </section>
+
+  <div class="hoist rise" style="--d:3" id="hoist" aria-hidden="true">
+    <div class="shaft"><span class="welcome">Bienvenidos</span></div>
+    <div class="door l"></div>
+    <div class="door r"></div>
+  </div>
+
+  <a class="callbtn rise" style="--d:4" id="enter" href="home/">
+    <span class="bulb" aria-hidden="true"></span>
+    <span class="ctxt"><b>Enter la casa</b><small>Press to come in</small></span>
+    <svg class="carrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 9h-5v9H9v-9H4z" fill="currentColor"/></svg>
+  </a>
+
+  <p class="note rise" style="--d:5">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta name="theme-color" content="#3a0712">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23a1122b'/%3E%3Cpath d='M16 4l2.6 8.4L27 16l-8.4 3.6L16 28l-2.6-8.4L5 16l8.4-3.6z' fill='%23f0c24f'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,500;9..144,700;9..144,800&family=Pinyon+Script&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__nbOk)document.documentElement.classList.add('show-all')},2500);</script>
+</head>
+<body class="splash">
+<svg class="defs" width="0" height="0" aria-hidden="true" focusable="false">
+  <defs>
+    <linearGradient id="gGold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff0b8"/><stop offset=".45" stop-color="#e9b949"/><stop offset="1" stop-color="#a8701c"/></linearGradient>
+    <linearGradient id="gVel" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9213f"/><stop offset="1" stop-color="#7b0b1f"/></linearGradient>
+    <linearGradient id="gBld" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6ce7c"/><stop offset=".4" stop-color="#c98a32"/><stop offset="1" stop-color="#3a0712"/></linearGradient>
+    <symbol id="sleigh" viewBox="0 0 160 90">
+      <path d="M8 77 C30 87 96 87 136 78 C150 75 156 65 150 57 C147 53 142 55 144 59" fill="none" stroke="url(#gGold)" stroke-width="4.5" stroke-linecap="round"/>
+      <path d="M34 66 V79 M74 69 V83 M112 68 V81" stroke="#b07a22" stroke-width="3" stroke-linecap="round"/>
+      <path d="M10 32 C3 27 7 17 16 18" fill="none" stroke="url(#gGold)" stroke-width="4" stroke-linecap="round"/>
+      <path d="M22 28 C8 34 12 51 30 51 L52 51 C56 38 46 25 22 28Z" fill="url(#gVel)"/>
+      <path d="M24 29 C28 21 38 22 40 28" fill="none" stroke="#fbe29a" stroke-width="2" stroke-linecap="round"/>
+      <rect x="60" y="30" width="22" height="21" rx="2" fill="#d9213f"/>
+      <path d="M71 30 V51 M60 40 H82" stroke="#fbe29a" stroke-width="3"/>
+      <path d="M71 30 C64 22 62 30 71 30 C80 30 78 22 71 30Z" fill="#fbe29a"/>
+      <rect x="86" y="38" width="17" height="13" rx="2" fill="#8e0f26"/>
+      <path d="M94.500 38 V51 M86 44.500 H103" stroke="#fbe29a" stroke-width="2.400"/>
+      <path d="M10 32 C4 55 28 71 68 71 L124 71 C142 71 150 55 152 34 C142 46 130 50 116 50 L36 50 C22 50 12 44 10 32Z" fill="url(#gGold)"/>
+      <path d="M14 39 C26 53 44 55 70 55 L118 55" fill="none" stroke="#fff3c2" stroke-opacity=".75" stroke-width="1.600" stroke-linecap="round"/>
+      <path d="M30 63 C54 69 98 69 126 63" fill="none" stroke="#8a5614" stroke-width="2" stroke-linecap="round"/>
+      <path d="M152 34 C159 28 157 20 148 20" fill="none" stroke="url(#gGold)" stroke-width="4" stroke-linecap="round"/>
+      <circle cx="148" cy="20" r="9" fill="#fff3c2" fill-opacity=".28"/>
+      <circle cx="148" cy="20" r="4.500" fill="#fff6cf"/>
+      <circle cx="6" cy="41" r="3.200" fill="none" stroke="#e9b949" stroke-width="2"/>
+    </symbol>
+  </defs>
+</svg>
+<div class="sky" aria-hidden="true"></div>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="stage">
+  <div class="fly" aria-hidden="true">
+    <div class="fly-x"><div class="fly-y"><div class="tail"></div><svg viewBox="0 0 160 90"><use href="#sleigh"/></svg></div></div>
+  </div>
+  <div class="splash-in">
+    <p class="eyebrow rise" style="--i:0">Feliz Navidad, New York</p>
+    <h1 class="wordmark rise" style="--i:1">Noche Buena</h1>
+    <p class="tagline rise" style="--i:2">A Latin Holiday Experience</p>
+    <div class="count rise" style="--i:3" data-countdown>
+      <p class="count-label">Opening Night</p>
+      <dl class="cells">
+        <div class="cell"><dt>Days</dt><dd data-u="d">00</dd></div>
+        <div class="cell"><dt>Hours</dt><dd data-u="h">00</dd></div>
+        <div class="cell"><dt>Mins</dt><dd data-u="m">00</dd></div>
+        <div class="cell"><dt>Secs</dt><dd data-u="s">00</dd></div>
+      </dl>
+      <p class="open-date" data-opendate></p>
+    </div>
+    <p class="status-big rise" style="--i:3" data-status data-quiet hidden></p>
+    <a class="enter rise" style="--i:4" href="home/"><span class="enter-main">Board the sleigh</span><span class="enter-sub">Enter la casa</span></a>
+    <p class="note rise" style="--i:5">Reservations recommended &bull; Thursday to Sunday &bull; Limited holiday run</p>
+  </div>
+  <div class="roof roof-hero"><svg class="skyline sl-gold" data-skyline="gold" viewBox="0 0 1200 120" preserveAspectRatio="xMidYMax slice" aria-hidden="true"></svg></div>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
