@@ -23,7 +23,7 @@
 
 *, *::before, *::after { box-sizing: border-box; }
 [hidden] { display: none !important; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; overflow-x: clip; }
 body {
   margin: 0;
   min-height: 100svh;
@@ -288,7 +288,7 @@ ul, ol { padding: 0; list-style: none; }
 /* =====================================================
    HOME : hero (the centrepiece and the pastelito platter)
    ===================================================== */
-main { position: relative; z-index: 1; }
+main { position: relative; z-index: 1; overflow-x: clip; } /* unrevealed [data-settle] cards start up to 70px sideways; clip them so they never widen the page */
 section[id] { scroll-margin-top: 72px; }
 .sec { position: relative; max-width: 1160px; margin: 0 auto; padding: 64px 20px; }
 .sec h2 { font-family: var(--f-display); font-weight: 700; letter-spacing: -.02em; line-height: 1; }

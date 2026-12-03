@@ -174,7 +174,8 @@ ul{padding:0;list-style:none}
 
 /* ---------- home: sections ---------- */
 section[id]{scroll-margin-top:70px}
-.sec{position:relative;max-width:1180px;margin:0 auto;padding:60px 16px}
+.sec{position:relative;max-width:1180px;margin:0 auto;padding:60px 16px;overflow-x:clip}
+html{overflow-x:clip}
 .sec+.sec::before,.hero+.sec::before{content:"";position:absolute;left:16px;right:16px;top:0;border-top:2px dashed rgba(245,236,214,.28)}
 .hero{position:relative;overflow:hidden;padding:26px 16px 52px;text-align:center}
 .hero::before,.hero::after{content:"";position:absolute;pointer-events:none;--c:rgba(255,255,255,.07)}

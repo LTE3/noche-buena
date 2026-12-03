@@ -332,7 +332,8 @@ section[id] { scroll-margin-top: 62px; }
 
 /* ---------- splash ---------- */
 .splash { --pw: min(56vw, 30svh, 300px); --str: 56px; }
-.ceil { position: absolute; left: -14px; right: -14px; top: 0; height: 42px; z-index: 3; background: var(--fr-g) repeat-x 0 0 / 48px 42px; pointer-events: none; animation: flutter 5s ease-in-out infinite alternate; }
+.ceil { position: absolute; left: 0; right: 0; top: 0; height: 42px; z-index: 3; background: var(--fr-g) repeat-x 0 0 / 48px 42px; pointer-events: none; animation: flutter-bg 5s ease-in-out infinite alternate; }
+@keyframes flutter-bg { from { background-position: -6px 0; } to { background-position: 6px 0; } }
 .splash-main { position: relative; z-index: 1; min-height: 100vh; min-height: 100svh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 30px 20px 26px; gap: 10px; overflow-x: clip; }
 .splash .pin-anchor { position: relative; margin: 0 auto; flex: none; }
 .splash .wordmark { font-size: clamp(3.1rem, 16.5vw, 6.2rem); }
