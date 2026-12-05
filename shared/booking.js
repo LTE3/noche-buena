@@ -57,7 +57,7 @@
     var h = Math.floor(m / 60), label = (h > 12 ? h - 12 : h) + ":" + (m % 60 ? "30" : "00") + " PM";
     time.add(new Option(label, label));
   }
-  $("hoursLine").textContent = (NB.hours || []).map(function (h) { return h.day.slice(0, 3) + " " + h.time; }).join(" · ");
+  $("hoursLine").textContent = (NB.hours || []).map(function (h) { return h.day.slice(0, 3) + " " + h.time; }).join(", ");
 
   // ---- navigation
   $("goPackage").addEventListener("click", function () { show("s-details"); });

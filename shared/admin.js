@@ -31,13 +31,13 @@
     shown.forEach(function (r) {
       var li = el("li", "res" + (r.status === "paid" ? "" : " inc"));
       var top = el("div", "top");
-      top.appendChild(el("span", "", r.name + " · " + r.people));
+      top.appendChild(el("span", "", r.name + ", party of " + r.people));
       top.appendChild(el("span", "", r.status === "paid" ? money(r.total) : "not paid"));
       li.appendChild(top);
-      li.appendChild(el("div", "meta", r.date + " at " + r.time + " · " + r.id));
+      li.appendChild(el("div", "meta", r.date + " at " + r.time + ", " + r.id));
       var c = el("div", "meta");
       var a = el("a", "", r.email); a.href = "mailto:" + encodeURIComponent(r.email); c.appendChild(a);
-      if (r.phone) c.appendChild(document.createTextNode(" · " + r.phone));
+      if (r.phone) c.appendChild(document.createTextNode(", " + r.phone));
       li.appendChild(c);
       list.appendChild(li);
     });
