@@ -5,11 +5,11 @@ window.NB = {
   tagline: "A Latin Holiday Experience",
   subline: "Cocktails • Music • Culture • Christmas Vibes",
 
-  // PLACEHOLDER dates. Keep the -05:00 offset (New York, winter).
+  // Opening night confirmed by owner: Thursday December 10, 2026. Closing date is still a PLACEHOLDER. Keep the -05:00 offset (New York, winter).
   openingDate: "2026-12-10T17:00:00-05:00",
   closingDate: "2027-01-10T02:00:00-05:00",
 
-  // PLACEHOLDER location. Owner said "at Stadium"; borough and address not confirmed.
+  // Venue confirmed by owner: Stadium. Street address still needed (several NYC venues use this name).
   area: "New York City",
   venue: "Stadium",
   address: "Address coming soon",
