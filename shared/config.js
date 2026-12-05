@@ -28,12 +28,12 @@ window.NB = {
   instagram: "",                       // PLACEHOLDER handle, without the @
   reserveUrl: "/noche-buena/reserve/", // the booking page. Change the path when the site moves to its own domain.
 
-  // Booking. PLACEHOLDER package copied from the North Pole pop-up; owner to confirm.
+  // Booking. Owner: mystery package for now; contents to be decided. Price is still the North Pole PLACEHOLDER.
   resyVenueId: "",                     // Resy venue number. Empty = the table button says the Resy link is coming.
   resyUrl: "",                         // or a full Resy page link
-  packageName: "Noche Buena Holiday Package",
+  packageName: "Noche Buena Mystery Package",
   packagePrice: 19.99,                 // per person, USD
-  packageIncludes: ["Custom branded mug", "Christmas hat", "1 signature cocktail", "20% off 1 dessert"],
+  packageIncludes: ["A holiday surprise for each guest", "What's inside stays secret", "Revealed at your table", "Table reservation included"],
   maxPeople: 10,
   stripePublishableKey: "",            // empty = DEMO MODE: nobody is charged, bookings stay on this device
   apiBase: "",                         // booking backend address, set together with the Stripe key
