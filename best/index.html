@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Noche Buena: 20 new concepts</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#17110F; --card:#2A1F1B; --gold:#FFFFFF; --cream:#F7EEDD; --green:#2A1F1B; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--cream); font:500 16px/1.45 Manrope, system-ui, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 16px 64px; }
+  h1 { font: 600 clamp(2rem, 8vw, 3.2rem)/1.05 "Cormorant Garamond", serif; margin: 0 0 6px; }
+  p.lead { margin: 0 0 22px; color: #D6BFA0; max-width: 46ch; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  a.v { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid rgba(232,173,72,.35);
+        border-radius: 10px; overflow: hidden; transition: transform .16s cubic-bezier(.23,1,.32,1), border-color .2s ease-out; }
+  a.v:active { transform: scale(.98); }
+  @media (hover:hover) { a.v:hover { transform: translateY(-2px); border-color: var(--gold); } }
+  a.v:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  a.v img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; background: var(--green); }
+  a.v div { padding: 12px 14px 14px; display: flex; align-items: baseline; gap: 10px; }
+  a.v div { padding-bottom: 4px; }
+  a.v p { margin: 0; padding: 0 14px 14px; color: #D6BFA0; font-size: .9rem; }
+  a.v b { color: var(--gold); font-weight: 700; letter-spacing: .08em; font-size: .8rem; }
+  a.v span { font: 600 1.35rem/1.1 "Cormorant Garamond", serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Noche Buena</h1>
+  <p class="lead">20 new concepts, numbered 261 to 280, built by the stronger model and modelled on last year's North Pole site. All red and gold, all titled Noche Buena. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
+  <p class="lead"><a href="../" style="color:#fff">First 60</a> &middot; <a href="../more/" style="color:#fff">61 to 260</a></p>
+  <ol id="list" start="261"></ol>
+</main>
+<script>
+  const I = [["y01", "North Pole, faithful", "Closest to last year's site, in red and gold"], ["y02", "North Pole, luxe", "Same bones, gold foil and velvet"], ["y03", "North Pole, festive", "Same bones, more party"], ["y04", "Midnight feast", "The family table from above"], ["y05", "Parranda", "A street of red doors and musicians"], ["y06", "Velvet lounge", "Quiet luxury, huge type, one gold line"], ["y07", "Engraved invitation", "A red envelope that unfolds"], ["y08", "Gold papel picado", "Cut-paper banners on strings"], ["y09", "Poinsettia", "Editorial botanical"], ["y10", "Bar sign at night", "Glowing tube lettering on brick"], ["y11", "Candlelight", "Candles light the page as you scroll"], ["y12", "Salsa record sleeve", "Bold 1970s record-cover type"], ["y13", "Midnight fireworks", "Fireworks over the skyline"], ["y14", "Nine ornaments", "Nine glass ornaments, one per flag"], ["y15", "Walk into the bar", "A cinematic walk from snow to table"], ["y16", "Gift ribbon", "One gold ribbon through every section"], ["y17", "Dominoes night", "Gold-pipped tiles on red felt"], ["y18", "Coquito pour", "Cocktail-first, liquid gold"], ["y19", "Star of the Kings", "A constellation of nine flags"], ["y20", "Grand hotel deco", "Art deco gold on lacquer red"]];
+  document.getElementById("list").innerHTML = I.map((c, i) =>
+    `<li><a class="v" href="../versions/${c[0]}/"><img src="../thumbs/${c[0]}.jpg" alt="" loading="lazy" width="640" height="400">
+      <div><b>${i + 261}</b><span>${c[1]}</span></div><p>${c[2]}</p></a></li>`).join("");
+</script>
+</body>
+</html>

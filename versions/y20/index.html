@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#9a0f21">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%239a0f21'/%3E%3Cpath fill='%23e0b45a' d='M16 25L4 25A12 12 0 0 1 6.3 17.9ZM16 25L12.3 13.6A12 12 0 0 1 19.7 13.6ZM16 25L25.7 17.9A12 12 0 0 1 28 25Z'/%3E%3Cpath fill='%2316040a' stroke='%23f8e2a6' stroke-width='1.2' d='M10 25A6 6 0 0 1 22 25Z'/%3E%3Cpath fill='none' stroke='%23f8e2a6' stroke-width='1.4' d='M3 25.7H29'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&family=Limelight&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__nbOk)document.documentElement.className+=' fail'},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <radialGradient id="fanfill" cx=".5" cy="1" r="1"><stop offset="0" stop-color="#9a6f23"/><stop offset=".55" stop-color="#e0b45a"/><stop offset="1" stop-color="#f8e2a6"/></radialGradient>
+    <symbol id="fan" viewBox="0 0 200 100">
+      <path fill="url(#fanfill)" d="M100 100L4 100A96 96 0 0 1 6.1 80ZM100 100L12.3 60.9A96 96 0 0 1 22.3 43.6ZM100 100L35.8 28.7A96 96 0 0 1 52 16.9ZM100 100L70.3 8.7A96 96 0 0 1 90 4.5ZM100 100L110 4.5A96 96 0 0 1 129.7 8.7ZM100 100L148 16.9A96 96 0 0 1 164.2 28.7ZM100 100L177.7 43.6A96 96 0 0 1 187.7 60.9ZM100 100L193.9 80A96 96 0 0 1 196 100Z"/>
+      <path fill="none" stroke="#f8e2a6" stroke-width="1.4" d="M4 100H196M18 100A82 82 0 0 1 182 100"/>
+      <path fill="#16040a" stroke="#f8e2a6" stroke-width="1.4" d="M70 100A30 30 0 0 1 130 100Z"/>
+      <path fill="none" stroke="#e0b45a" stroke-width="1.2" d="M82 100A18 18 0 0 1 118 100"/>
+    </symbol>
+  </defs>
+</svg>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="splash" id="top">
+  <svg class="crown stamp" style="--i:0" viewBox="0 0 200 100" aria-hidden="true"><use href="#fan"/></svg>
+  <h1 class="wordmark splash-mark"><span class="metal-text stamp" style="--i:1">Noche</span> <span class="metal-text stamp" style="--i:2">Buena</span></h1>
+  <p class="tagline stamp" style="--i:3">A Latin Holiday Experience</p>
+
+  <section class="cdwrap stamp" style="--i:4" aria-label="Countdown to opening night">
+    <div data-cd-live>
+      <p class="cdlabel">Opening Night</p>
+      <div class="cd" role="timer">
+        <div class="cell frame"><div class="frame-in"><b data-cd="d">00</b><small>Days</small></div></div>
+        <div class="cell frame"><div class="frame-in"><b data-cd="h">00</b><small>Hours</small></div></div>
+        <div class="cell frame"><div class="frame-in"><b data-cd="m">00</b><small>Mins</small></div></div>
+        <div class="cell frame"><div class="frame-in"><b data-cd="s">00</b><small>Secs</small></div></div>
+      </div>
+      <p class="opendate" data-open-date></p>
+    </div>
+    <p class="nowopen" data-cd-msg hidden></p>
+  </section>
+
+  <div class="indicator stamp" style="--i:5" data-indicator aria-hidden="true">
+    <svg viewBox="0 0 200 84">
+      <path fill="none" stroke="#e0b45a" stroke-width="1.4" d="M12 76A88 88 0 0 1 188 76M4 76H196"/>
+      <path fill="none" stroke="rgba(224,180,90,.45)" stroke-width="1" d="M48 76A52 52 0 0 1 152 76"/>
+      <text x="33.4" y="54.4">L</text><text x="58.9" y="19.4">1</text><text x="100" y="6">2</text><text x="141.1" y="19.4">3</text><text x="166.6" y="54.4">4</text>
+    </svg>
+    <i class="needle-i" data-needle></i>
+    <i class="hub-i"></i>
+  </div>
+  <div class="doors stamp" style="--i:5" data-doors aria-hidden="true">
+    <div class="frame"><div class="frame-in doors-in">
+      <div class="cab"></div>
+      <div class="door door-l"></div>
+      <div class="door door-r"></div>
+    </div></div>
+  </div>
+
+  <a class="btn btn-gold enter stamp" style="--i:6" href="home/" data-enter>Enter la casa<small>Going up</small></a>
+  <p class="splash-note stamp" style="--i:7">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f040d">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%236b0b17'/%3E%3Cg stroke='%23f0c765' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M16 5v6M16 21v6M5 16h6M21 16h6M8.5 8.5l4 4M19.5 19.5l4 4M23.5 8.5l-4 4M12.5 19.5l-4 4'/%3E%3C/g%3E%3Ccircle cx='16' cy='16' r='2.2' fill='%23fff3d6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__nbOk)document.documentElement.className+=' fail'},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="page-gate">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <defs>
+    <pattern id="win" width="14" height="18" patternUnits="userSpaceOnUse">
+      <rect x="4" y="5" width="3" height="4" fill="#f4cf7a"/>
+      <rect x="10" y="12" width="2.5" height="3.5" fill="#f4cf7a" opacity=".6"/>
+    </pattern>
+    <g id="sky-shape">
+      <path id="sky-path" d="M0 220V160H30V130H70V150H100V110H150V135H175V95H215V120H245V140H290V100H320V70H345V50L352 38L359 50V70H385V105H420V125H455V85H490V105H520V80H548V62H570V44H588V30H594L600 2L606 30H612V44H630V62H652V80H680V105H710V90H745V115H775V75H805V58H820L835 30L850 58H865V75H895V110H930V130H965V100H1000V125H1030V90H1065V115H1090V140H1125V120H1160V150H1200V220Z" fill="#0b0207" stroke="rgba(240,199,101,.4)" stroke-width="1" vector-effect="non-scaling-stroke"/>
+      <path d="M0 220V160H30V130H70V150H100V110H150V135H175V95H215V120H245V140H290V100H320V70H345V50L352 38L359 50V70H385V105H420V125H455V85H490V105H520V80H548V62H570V44H588V30H594L600 2L606 30H612V44H630V62H652V80H680V105H710V90H745V115H775V75H805V58H820L835 30L850 58H865V75H895V110H930V130H965V100H1000V125H1030V90H1065V115H1090V140H1125V120H1160V150H1200V220Z" fill="url(#win)" opacity=".42"/>
+    </g>
+  </defs>
+</svg>
+
+<div class="city" aria-hidden="true"><svg viewBox="0 0 1200 220" preserveAspectRatio="xMidYMax slice"><use href="#sky-shape"/></svg></div>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+<canvas class="fx" data-fx aria-hidden="true"></canvas>
+
+<main class="gate" id="top">
+  <p class="eyebrow stamp" style="--i:0">A Latin Holiday Experience</p>
+  <h1 class="wordmark wm-stack"><span class="gold-type stamp" style="--i:1">Noche</span><span class="gold-type stamp" style="--i:2">Buena</span></h1>
+
+  <section class="count stamp" style="--i:3" aria-label="Countdown to opening night">
+    <div data-pre>
+      <p class="kicker">Opening Night</p>
+      <div class="cd" role="timer">
+        <div class="cell"><b data-cd="d">00</b><small>Days</small></div>
+        <div class="cell"><b data-cd="h">00</b><small>Hours</small></div>
+        <div class="cell"><b data-cd="m">00</b><small>Mins</small></div>
+        <div class="cell"><b data-cd="s">00</b><small>Secs</small></div>
+      </div>
+      <p class="when" data-open-date></p>
+    </div>
+    <p class="status" data-status hidden></p>
+  </section>
+
+  <div class="stamp" style="--i:4"><a class="btn btn-gold enter" href="home/">Enter la casa<small>Come in</small></a></div>
+  <p class="note stamp" style="--i:5">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>
