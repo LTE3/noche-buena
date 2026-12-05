@@ -15,7 +15,7 @@ window.NB = {
   address: "66-48 Myrtle Ave, Glendale, NY 11385",
   mapsQuery: "66-48 Myrtle Ave, Glendale, NY 11385",                       // e.g. "123 Example Ave, Queens, NY". Empty = map buttons hidden.
 
-  // Hours from the owner's notes (Thursday to Sunday).
+  // Hours confirmed by owner (Thursday to Sunday).
   hours: [
     { day: "Thursday", time: "5 PM – 12 AM" },
     { day: "Friday",   time: "5 PM – 2 AM" },
