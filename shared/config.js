@@ -32,6 +32,7 @@ window.NB = {
   resyVenueId: "",                     // Resy venue number. Empty = the table button says the Resy link is coming.
   resyUrl: "",                         // or a full Resy page link
   packageName: "Noche Buena Mystery Package",
+  packageForSale: false,               // false = package shown as coming soon; nobody can buy it
   packagePrice: 19.99,                 // per person, USD
   packageIncludes: ["A holiday surprise for each guest", "What's inside stays secret", "Revealed at your table", "Table reservation included"],
   maxPeople: 10,
