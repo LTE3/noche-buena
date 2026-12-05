@@ -9,11 +9,11 @@ window.NB = {
   openingDate: "2026-12-10T17:00:00-05:00",
   closingDate: "2027-01-10T02:00:00-05:00",
 
-  // Venue confirmed by owner: Stadium. Street address still needed (several NYC venues use this name).
-  area: "New York City",
+  // Venue and address confirmed by owner.
+  area: "Glendale, Queens",
   venue: "Stadium",
-  address: "Address coming soon",
-  mapsQuery: "",                       // e.g. "123 Example Ave, Queens, NY". Empty = map buttons hidden.
+  address: "66-48 Myrtle Ave, Glendale, NY 11385",
+  mapsQuery: "66-48 Myrtle Ave, Glendale, NY 11385",                       // e.g. "123 Example Ave, Queens, NY". Empty = map buttons hidden.
 
   // Hours from the owner's notes (Thursday to Sunday).
   hours: [
