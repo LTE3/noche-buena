@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Noche Buena: 50 colour worlds</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600&family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root { --bg:#17110F; --card:#2A1F1B; --gold:#FFFFFF; --cream:#F7EEDD; --green:#2A1F1B; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--cream); font:500 16px/1.45 Manrope, system-ui, sans-serif; }
+  main { max-width: 1080px; margin: 0 auto; padding: 28px 16px 64px; }
+  h1 { font: 600 clamp(2rem, 8vw, 3.2rem)/1.05 "Cormorant Garamond", serif; margin: 0 0 6px; }
+  p.lead { margin: 0 0 22px; color: #D6BFA0; max-width: 46ch; }
+  ol { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+  a.v { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid rgba(232,173,72,.35);
+        border-radius: 10px; overflow: hidden; transition: transform .16s cubic-bezier(.23,1,.32,1), border-color .2s ease-out; }
+  a.v:active { transform: scale(.98); }
+  @media (hover:hover) { a.v:hover { transform: translateY(-2px); border-color: var(--gold); } }
+  a.v:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+  a.v img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: top; background: var(--green); }
+  a.v div { padding: 12px 14px 14px; display: flex; align-items: baseline; gap: 10px; }
+  a.v div { padding-bottom: 4px; }
+  a.v p { margin: 0; padding: 0 14px 14px; color: #D6BFA0; font-size: .9rem; }
+  a.v b { color: var(--gold); font-weight: 700; letter-spacing: .08em; font-size: .8rem; }
+  a.v span { font: 600 1.35rem/1.1 "Cormorant Garamond", serif; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Noche Buena</h1>
+  <p class="lead">50 new sites, numbered 281 to 330. Every one is a different colour world, modelled on the Maui and La Casita sites. All titled Noche Buena. Tap one to open it, use your browser's back button to return. Tell me the number you like, or which parts to mix.</p>
+  <p class="lead"><a href="../" style="color:#fff">First 60</a> &middot; <a href="../more/" style="color:#fff">61 to 260</a> &middot; <a href="../best/" style="color:#fff">261 to 280</a></p>
+  <ol id="list" start="281"></ol>
+</main>
+<script>
+  const I = [["z01", "Teal water (Maui cousin)", ""],["z02", "Neon on black (Casita cousin)", ""],["z03", "Snow globe blue", ""],["z04", "Hot pink Navidad", ""],["z05", "Piragua cart", ""],["z06", "Purple disco", ""],["z07", "Old San Juan pastels", ""],["z08", "Loteria cards", ""],["z09", "Tropical night jungle", ""],["z10", "Risograph print", ""],["z11", "Sunset gradient", ""],["z12", "Cobalt and orange", ""],["z13", "Mint diner", ""],["z14", "Carnival masks", ""],["z15", "Ice white minimal", ""],["z16", "Turquoise tile", ""],["z17", "Boombox reggaeton", ""],["z18", "Papaya and palm", ""],["z19", "Night sky line art", ""],["z20", "Bodega awning", ""],["z21", "Lavender dusk", ""],["z22", "Comic book", ""],["z23", "Terracotta and cream", ""],["z24", "Cassette tape", ""],["z25", "Electric blue ice rink", ""],["z26", "Pinata burst", ""],["z27", "Black, white, one yellow", ""],["z28", "Rum bar amber", ""],["z29", "Vaporwave Caribbean", ""],["z30", "Kraft paper gift", ""],["z31", "Flamingo and teal", ""],["z32", "Chalkboard menu", ""],["z33", "Orange grove", ""],["z34", "Stained glass", ""],["z35", "Arcade pixel", ""],["z36", "Cotton candy sky", ""],["z37", "Havana car chrome", ""],["z38", "Mercado stripes", ""],["z39", "Glass and blur", ""],["z40", "Yellow taxi NYC", ""],["z41", "Coconut white beach", ""],["z42", "Emerald and pink", ""],["z43", "Graffiti wall", ""],["z44", "Northern lights", ""],["z45", "Mango sorbet", ""],["z46", "Tiki postcard", ""],["z47", "Silver tinsel", ""],["z48", "Food truck", ""],["z49", "Domino park daylight", ""],["z50", "Gold foil on navy", ""]];
+  document.getElementById("list").innerHTML = I.map((c, i) =>
+    `<li><a class="v" href="../versions/${c[0]}/"><img src="../thumbs/${c[0]}.jpg" alt="" loading="lazy" width="640" height="400">
+      <div><b>${i + 281}</b><span>${c[1]}</span></div><p>${c[2]}</p></a></li>`).join("");
+</script>
+</body>
+</html>

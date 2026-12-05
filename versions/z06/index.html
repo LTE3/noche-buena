@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1B0B3A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231B0B3A'/%3E%3Ccircle cx='16' cy='18' r='10' fill='%23D9DCE8'/%3E%3Cpath d='M8 15h16M7 20h18M16 8v20' stroke='%231B0B3A' stroke-width='1.2'/%3E%3Crect x='17' y='16' width='5' height='4' fill='%23FF2E93'/%3E%3Crect x='10' y='21' width='5' height='4' fill='%232DE2E6'/%3E%3Cpath d='M16 2v6' stroke='%23D9DCE8' stroke-width='1.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Monoton&family=Pacifico&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__nbOk)document.documentElement.className+=' fail'},2500);</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="room" aria-hidden="true">
+  <span class="dot" style="--x:6%;--y:10%;--s:64px;--c:#FF2E93;--dx:70px;--dy:120px;--t:22s;--w:-3s"></span>
+  <span class="dot" style="--x:78%;--y:6%;--s:90px;--c:#2DE2E6;--dx:-80px;--dy:100px;--t:26s;--w:-9s"></span>
+  <span class="dot" style="--x:40%;--y:22%;--s:38px;--c:#D9DCE8;--dx:60px;--dy:-60px;--t:18s;--w:-5s"></span>
+  <span class="dot" style="--x:70%;--y:34%;--s:70px;--c:#FF2E93;--dx:-60px;--dy:90px;--t:24s;--w:-12s"></span>
+  <span class="dot" style="--x:14%;--y:42%;--s:100px;--c:#2DE2E6;--dx:90px;--dy:-70px;--t:28s;--w:-7s"></span>
+  <span class="dot" style="--x:88%;--y:50%;--s:46px;--c:#D9DCE8;--dx:-70px;--dy:60px;--t:20s;--w:-2s"></span>
+  <span class="dot" style="--x:52%;--y:58%;--s:60px;--c:#FF2E93;--dx:50px;--dy:110px;--t:25s;--w:-15s"></span>
+  <span class="dot" style="--x:28%;--y:70%;--s:42px;--c:#2DE2E6;--dx:80px;--dy:-90px;--t:21s;--w:-6s"></span>
+  <span class="dot" style="--x:74%;--y:72%;--s:80px;--c:#2DE2E6;--dx:-90px;--dy:-80px;--t:27s;--w:-10s"></span>
+  <span class="dot" style="--x:8%;--y:84%;--s:70px;--c:#FF2E93;--dx:100px;--dy:-50px;--t:23s;--w:-4s"></span>
+  <span class="dot" style="--x:58%;--y:86%;--s:44px;--c:#D9DCE8;--dx:-80px;--dy:-70px;--t:19s;--w:-8s"></span>
+  <span class="dot" style="--x:36%;--y:46%;--s:30px;--c:#2DE2E6;--dx:50px;--dy:70px;--t:17s;--w:-1s"></span>
+  <span class="dot" style="--x:86%;--y:22%;--s:34px;--c:#FF2E93;--dx:-50px;--dy:80px;--t:16s;--w:-11s"></span>
+  <span class="dot" style="--x:22%;--y:6%;--s:34px;--c:#D9DCE8;--dx:40px;--dy:90px;--t:18s;--w:-14s"></span>
+  <span class="star" style="--x:12%;--y:30%;--z:18px;--w:-1s;--t:4s"></span>
+  <span class="star" style="--x:84%;--y:16%;--z:22px;--w:-2s;--t:5s"></span>
+  <span class="star" style="--x:62%;--y:44%;--z:14px;--w:-3s;--t:3.6s"></span>
+  <span class="star" style="--x:20%;--y:62%;--z:24px;--w:-1.5s;--t:4.6s"></span>
+  <span class="star" style="--x:90%;--y:68%;--z:16px;--w:-2.5s;--t:5.2s"></span>
+  <span class="star" style="--x:48%;--y:80%;--z:20px;--w:-3.5s;--t:4.2s"></span>
+  <span class="star" style="--x:4%;--y:54%;--z:12px;--w:-.5s;--t:3.8s"></span>
+  <span class="star" style="--x:70%;--y:90%;--z:14px;--w:-4s;--t:4.4s"></span>
+  <span class="flash" data-flash></span>
+</div>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<main class="splash" id="top">
+  <div class="garland" aria-hidden="true"><i style="--k:0"></i><i style="--k:1"></i><i style="--k:2"></i><i style="--k:3"></i><i style="--k:4"></i><i style="--k:5"></i><i style="--k:6"></i><i style="--k:7"></i><i style="--k:8"></i><i style="--k:9"></i><i style="--k:10"></i><i style="--k:11"></i></div>
+
+  <div class="stamp" style="--i:0">
+    <button class="ball-btn" type="button" data-spin aria-label="Spin the disco ball">
+      <svg class="ball-art" viewBox="0 0 200 248" aria-hidden="true" focusable="false">
+        <defs>
+          <clipPath id="bc"><circle cx="100" cy="150" r="90"/></clipPath>
+          <pattern id="bt" width="48" height="32" patternUnits="userSpaceOnUse">
+            <rect x="1" y="1" width="22" height="14" rx="2" fill="#F1F3FB"/>
+            <rect x="25" y="1" width="22" height="14" rx="2" fill="#FF2E93"/>
+            <rect x="1" y="17" width="22" height="14" rx="2" fill="#2DE2E6"/>
+            <rect x="25" y="17" width="22" height="14" rx="2" fill="#B9BED6"/>
+          </pattern>
+          <radialGradient id="bs" cx=".36" cy=".3" r=".85">
+            <stop offset="0" stop-color="#fff" stop-opacity=".6"/>
+            <stop offset=".22" stop-color="#fff" stop-opacity="0"/>
+            <stop offset=".6" stop-color="#1B0B3A" stop-opacity=".3"/>
+            <stop offset="1" stop-color="#1B0B3A" stop-opacity=".88"/>
+          </radialGradient>
+        </defs>
+        <line x1="100" y1="0" x2="100" y2="50" stroke="#D9DCE8" stroke-width="2"/>
+        <rect x="91" y="48" width="18" height="14" rx="3" fill="#C8CCDD"/>
+        <circle cx="100" cy="150" r="90" fill="#2A1160"/>
+        <g clip-path="url(#bc)"><g class="tiles"><rect x="0" y="50" width="300" height="200" fill="url(#bt)"/></g></g>
+        <circle cx="100" cy="150" r="90" fill="url(#bs)"/>
+        <g fill="none" stroke="#1B0B3A" stroke-opacity=".4" stroke-width="1.5">
+          <ellipse cx="100" cy="150" rx="90" ry="30"/>
+          <ellipse cx="100" cy="150" rx="90" ry="62"/>
+          <ellipse cx="100" cy="150" rx="32" ry="90"/>
+          <ellipse cx="100" cy="150" rx="64" ry="90"/>
+        </g>
+        <circle cx="100" cy="150" r="90" fill="none" stroke="#D9DCE8" stroke-opacity=".6" stroke-width="2"/>
+        <path d="M100 52 C84 34 74 54 100 58 C126 54 116 34 100 52Z" fill="#FF2E93" stroke="#1B0B3A" stroke-width="1.5"/>
+        <circle cx="100" cy="54" r="4.5" fill="#2DE2E6" stroke="#1B0B3A" stroke-width="1.2"/>
+        <path class="spk" d="M172 70 l3 9 l9 3 l-9 3 l-3 9 l-3 -9 l-9 -3 l9 -3z" fill="#fff"/>
+        <path class="spk" style="animation-delay:-1s" d="M22 120 l2.5 7 l7 2.5 l-7 2.5 l-2.5 7 l-2.5 -7 l-7 -2.5 l7 -2.5z" fill="#2DE2E6"/>
+        <path class="spk" style="animation-delay:-2s" d="M176 196 l2 6 l6 2 l-6 2 l-2 6 l-2 -6 l-6 -2 l6 -2z" fill="#FF2E93"/>
+      </svg>
+    </button>
+  </div>
+
+  <p class="kick stamp" style="--i:1">Thursday to Sunday</p>
+  <h1 class="wordmark stamp" style="--i:2"><span class="w1">Noche</span> <span class="w2">Buena</span></h1>
+  <p class="tag stamp" style="--i:3">A Latin Holiday Experience</p>
+
+  <section class="cdwrap stamp" style="--i:4" aria-label="Countdown to opening night">
+    <div data-cd-live>
+      <p class="cdlabel">Opening Night</p>
+      <div class="cd" role="timer">
+        <div class="cell"><b data-cd="d">00</b><small>Days</small></div>
+        <div class="cell"><b data-cd="h">00</b><small>Hours</small></div>
+        <div class="cell"><b data-cd="m">00</b><small>Mins</small></div>
+        <div class="cell"><b data-cd="s">00</b><small>Secs</small></div>
+      </div>
+      <p class="opendate" data-open-date></p>
+    </div>
+    <p class="nowopen" data-cd-msg hidden></p>
+  </section>
+
+  <a class="btn btn-pop enter stamp" style="--i:5" href="home/"><span>Entrar al Baile</span><small>Enter la casa</small></a>
+  <p class="note stamp" style="--i:6">Reservations recommended • Thursday to Sunday • Limited holiday run</p>
+</main>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../shared/config.js"></script>
+<script src="../../shared/snow.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

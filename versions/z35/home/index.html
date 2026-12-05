@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Noche Buena | A Latin Holiday Experience in NYC</title>
+<meta name="description" content="Noche Buena is NYC's Latin Christmas bar. Holiday cocktails, live music, salsa nights and a hidden speakeasy downstairs. Thursday to Sunday. Reserve a table.">
+<meta property="og:title" content="Noche Buena | Latin Christmas Bar, NYC">
+<meta property="og:description" content="Cocktails, music, culture and Christmas vibes. Two rooms, salsa nights, Thursday to Sunday. Feliz Navidad, la casa is open.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 8 8' shape-rendering='crispEdges'%3E%3Crect width='8' height='8' fill='%23000'/%3E%3Cpath fill='%23FFEC27' d='M3 0h2v8H3zM0 3h8v2H0z'/%3E%3Crect x='2' y='2' width='4' height='4' fill='%23FF004D'/%3E%3Crect x='3' y='3' width='2' height='2' fill='%2300E436'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+<script>document.documentElement.className='js';setTimeout(function(){if(!window.__nbOk)document.documentElement.className+=' fail'},2500);</script>
+<link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:0"></canvas>
+
+<header class="nav">
+  <div class="bar">
+    <a class="brand" href="#hero" aria-label="Noche Buena, top of page">
+      <svg viewBox="0 0 8 8" aria-hidden="true" focusable="false"><path fill="#FFEC27" d="M3 0h2v8H3zM0 3h8v2H0z"/><rect x="2" y="2" width="4" height="4" fill="#FF004D"/><rect x="3" y="3" width="2" height="2" fill="#00E436"/></svg>
+      Noche Buena
+    </a>
+    <nav class="links" aria-label="Main">
+      <a href="#about">About</a><a href="#hours">Hours</a><a href="#location">Location</a>
+    </nav>
+    <a class="btn btn-green" href="#reserve" data-reserve>Reserve</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><i></i><i></i><i></i></button>
+  </div>
+  <nav class="panel" id="menu" aria-label="Menu">
+    <a href="#about">About</a><a href="#reserve">Reserve</a><a href="#hours">Hours</a><a href="#location">Location</a>
+  </nav>
+</header>
+
+<main>
+<section id="hero" class="hero">
+  <div class="wrap">
+    <div class="cab stamp" style="--i:0">
+      <div class="marq">
+        <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <h1 class="wordmark">
+          <span class="vh">Noche Buena</span>
+          <span class="ln" aria-hidden="true"><span class="wl cr">N</span><span class="wl cy">o</span><span class="wl cb">c</span><span class="wl cg">h</span><span class="wl cr">e</span></span>
+          <span class="ln" aria-hidden="true"><span class="wl cy">B</span><span class="wl cg">u</span><span class="wl cr">e</span><span class="wl cb">n</span><span class="wl cy">a</span></span>
+        </h1>
+        <p class="tag">A Latin Holiday Experience</p>
+      </div>
+
+      <div class="screen" data-screen>
+        <div class="hud" aria-hidden="true"><span>SCORE <b data-score style="font-weight:400">000000</b></span><span>FLAGS <b data-found style="font-weight:400">0</b>/9</span></div>
+        <ul class="flags" aria-label="Flags of nine Latin nations. Tap a flag to score points.">
+          <li><button class="flagbtn" type="button" data-flag aria-label="Dominican Republic flag"><img src="../../../assets/flags/do.webp" alt="Dominican Republic flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Puerto Rico flag"><img src="../../../assets/flags/pr.svg" alt="Puerto Rico flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Cuba flag"><img src="../../../assets/flags/cu.svg" alt="Cuba flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Jamaica flag"><img src="../../../assets/flags/jm.svg" alt="Jamaica flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Colombia flag"><img src="../../../assets/flags/co.svg" alt="Colombia flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Mexico flag"><img src="../../../assets/flags/mx.webp" alt="Mexico flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Venezuela flag"><img src="../../../assets/flags/ve.svg" alt="Venezuela flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="Honduras flag"><img src="../../../assets/flags/hn.svg" alt="Honduras flag" width="90" height="60"></button></li>
+          <li><button class="flagbtn" type="button" data-flag aria-label="El Salvador flag"><img src="../../../assets/flags/sv.webp" alt="El Salvador flag" width="90" height="60"></button></li>
+        </ul>
+        <div class="winmsg" data-win hidden><b>Feliz Navidad</b><span>All nine flags. Bonus 1000</span></div>
+      </div>
+
+      <div class="deck">
+        <div class="deck-row">
+          <svg class="stick" viewBox="0 0 12 14" aria-hidden="true" focusable="false"><path fill="#FF004D" d="M3 0h6v1H3zM2 1h8v4H2zM3 5h6v1H3z"/><path fill="#FFF1E8" d="M3 2h2v1H3z"/><path fill="#C2C3C7" d="M5 6h2v5H5z"/><path fill="#FFEC27" d="M1 11h10v3H1z"/></svg>
+          <a class="btn btn-green" href="#reserve" data-reserve>Reserve a Table</a>
+          <svg class="dots" viewBox="0 0 10 16" aria-hidden="true" focusable="false"><path fill="#FFEC27" d="M3 0h4v1H3zM1 1h8v4H1zM3 5h4v1H3z"/><path fill="#29ADFF" d="M3 9h4v1H3zM1 10h8v4H1zM3 14h4v1H3z"/></svg>
+        </div>
+        <p><b>Insert coin</b> to begin</p>
+      </div>
+    </div>
+
+    <div class="aside">
+      <p class="subline stamp" style="--i:2">Cocktails • Music • Culture • Christmas Vibes</p>
+      <p class="status stamp" style="--i:3" data-status></p>
+      <svg class="tree big" viewBox="0 0 15 20" aria-hidden="true" focusable="false" style="aspect-ratio:15/20;width:auto;shape-rendering:crispEdges">
+        <path fill="#FFEC27" d="M7 0h1v1H7zM6 1h3v1H6zM3 2h9v1H3zM6 3h3v1H6zM7 4h1v1H7z"/>
+        <path fill="#00E436" d="M6 5h3v1H6zM5 6h5v1H5zM4 7h7v1H4zM5 8h5v1H5zM4 9h7v1H4zM3 10h9v1H3zM4 11h7v1H4zM3 12h9v1H3zM2 13h11v1H2zM1 14h13v1H1z"/>
+        <path fill="#00a626" d="M9 7h2v1H9zM9 9h2v1H9zM10 10h2v1h-2zM9 11h2v1H9zM10 12h2v1h-2zM10 13h3v1h-3zM11 14h3v1h-3z"/>
+        <path fill="#a1002f" d="M6 15h3v2H6z"/>
+        <path fill="#29ADFF" d="M1 17h5v3H1z"/><path fill="#FFEC27" d="M3 17h1v3H3z"/>
+        <path fill="#FF004D" d="M9 17h5v3H9z"/><path fill="#FFEC27" d="M11 17h1v3h-1z"/>
+        <g>
+          <rect class="orn" x="6" y="7" width="1" height="1" fill="#FF004D"/>
+          <rect class="orn" x="8" y="9" width="1" height="1" fill="#29ADFF"/>
+          <rect class="orn" x="5" y="9" width="1" height="1" fill="#FFEC27"/>
+          <rect class="orn" x="7" y="10" width="1" height="1" fill="#FF004D"/>
+          <rect class="orn" x="4" y="12" width="1" height="1" fill="#29ADFF"/>
+          <rect class="orn" x="9" y="12" width="1" height="1" fill="#FFEC27"/>
+          <rect class="orn" x="6" y="13" width="1" height="1" fill="#FF004D"/>
+          <rect class="orn" x="10" y="14" width="1" height="1" fill="#29ADFF"/>
+          <rect class="orn" x="3" y="14" width="1" height="1" fill="#FFEC27"/>
+        </g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<section id="about" class="sec tint">
+  <div class="wrap about-grid">
+    <div class="rv">
+      <svg class="mug" viewBox="0 0 14 14" aria-hidden="true" focusable="false">
+        <path fill="#C2C3C7" d="M4 0h1v2H4zM7 1h1v2H7zM10 0h1v2h-1z"/>
+        <path fill="#FFF1E8" d="M2 4h9v8H2zM11 5h2v1h-2zM12 6h1v3h-1zM11 9h2v1h-2z"/>
+        <path fill="#FFEC27" d="M2 4h9v2H2z"/>
+        <path fill="#FF004D" d="M2 8h9v1H2zM5 5h1v1H5zM8 5h1v1H8z"/>
+        <path fill="#00E436" d="M6 9h1v1H6zM4 10h1v1H4zM8 10h1v1H8z"/>
+        <path fill="#29ADFF" d="M3 12h7v1H3z"/>
+      </svg>
+      <p class="eyebrow">About</p>
+      <h2 class="sec-h">Come for the <span class="hl">cocktails.</span> Stay for the <span class="hl2">culture.</span></h2>
+      <div class="lede">
+        <p>Noche Buena is a Latin Christmas bar built around the night that matters most: the one with family, food, music, and nobody going home early.</p>
+        <p>Upstairs is the main room, loud, warm, and dressed for the holidays. Downstairs, a hidden holiday speakeasy keeps things low and candlelit. On salsa nights, the floor belongs to the dancers.</p>
+      </div>
+    </div>
+    <aside class="quest rv" style="--i:1">
+      <h3>What to Expect</h3>
+      <ol>
+        <li><span class="tn">01</span><span>Holiday cocktails and zero-proof options</span></li>
+        <li><span class="tn">02</span><span>Latin hits, live energy, and salsa nights</span></li>
+        <li><span class="tn">03</span><span>Two rooms, including a hidden speakeasy downstairs</span></li>
+        <li><span class="tn">04</span><span>Flags, farolitos, and Christmas decor from across Latin America</span></li>
+        <li><span class="tn">05</span><span>A pan-Latin crowd that came to celebrate</span></li>
+      </ol>
+    </aside>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<section id="reserve" class="sec">
+  <div class="wrap">
+    <div class="reserve-head rv">
+      <p class="eyebrow">Reserve</p>
+      <h2 class="sec-h">Choose your <span class="hl">player</span></h2>
+      <p>Three ways into la casa. Thursday to Sunday.</p>
+    </div>
+    <div class="cards">
+      <article class="card c1 rv" style="--i:0" data-box>
+        <div class="top"><span class="pl">1UP</span>
+          <svg class="ico" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path fill="#29ADFF" d="M1 1h10v1H1zM2 2h8v1H2zM3 3h6v1H3zM4 4h4v1H4zM5 5h2v1H5z"/><path fill="#FFF1E8" d="M5 6h2v4H5zM3 10h6v1H3z"/><path fill="#FF004D" d="M8 0h2v2H8z"/></svg>
+        </div>
+        <h3>Table Reservation</h3>
+        <p class="sub">Thursday to Sunday</p>
+        <ul>
+          <li>Pick your room, upstairs or downstairs</li>
+          <li>Holiday atmosphere all night</li>
+        </ul>
+        <p class="note2">For 1-6 guests</p>
+        <a class="btn btn-red" href="#reserve" data-reserve>Book Now</a>
+        <p class="msg" data-msg hidden>Reservations open soon.</p>
+      </article>
+      <article class="card c2 rv" style="--i:1" data-box>
+        <div class="top"><span class="pl">2UP</span>
+          <svg class="ico" viewBox="0 0 12 12" aria-hidden="true" focusable="false"><path fill="#FFEC27" d="M3 1h3v2H3zM6 1h3v2H6z"/><path fill="#00E436" d="M0 3h12v2H0zM1 5h10v7H1z"/><path fill="#FF004D" d="M5 3h2v9H5z"/></svg>
+        </div>
+        <h3>Holiday Package</h3>
+        <p class="sub">The full night out</p>
+        <ul data-package>
+          <li>A holiday cocktail</li>
+          <li>A keepsake from the night</li>
+          <li>More perks to be announced</li>
+        </ul>
+        <p class="note2">Details coming soon</p>
+        <a class="btn btn-red" href="#reserve" data-reserve>Reserve the Package</a>
+        <p class="msg" data-msg hidden>Reservations open soon.</p>
+      </article>
+      <article class="card c3 rv" style="--i:2" data-box>
+        <div class="top"><span class="pl">CO-OP</span>
+          <svg class="ico" viewBox="0 0 17 9" aria-hidden="true" focusable="false"><path fill="#FF004D" d="M1 0h3v3H1zM0 3h5v6H0z"/><path fill="#FFEC27" d="M7 0h3v3H7zM6 3h5v6H6z"/><path fill="#29ADFF" d="M13 0h3v3h-3zM12 3h5v6h-5z"/></svg>
+        </div>
+        <h3>Large Parties &amp; Private Events</h3>
+        <p class="sub">Groups of 10+</p>
+        <ul>
+          <li>Group seating for your whole crew</li>
+          <li>Dedicated server</li>
+        </ul>
+        <p class="note2">For parties of 10 or more</p>
+        <a class="btn btn-green" href="#reserve" data-inquire>Email to Inquire</a>
+        <p class="msg" data-msg hidden>Email coming soon. Check back shortly.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<section id="hours" class="sec tint">
+  <div class="wrap hours-grid">
+    <div class="rv">
+      <p class="eyebrow">High scores: Thursday to Sunday</p>
+      <h2 class="sec-h">Hours</h2>
+      <ul class="scores" data-hours>
+        <li><span class="hd">Thursday</span><span class="ht">5 PM – 12 AM</span></li>
+        <li><span class="hd">Friday</span><span class="ht">5 PM – 2 AM</span></li>
+        <li><span class="hd">Saturday</span><span class="ht">5 PM – 2 AM</span></li>
+        <li><span class="hd">Sunday</span><span class="ht">5 PM – 2 AM</span></li>
+      </ul>
+      <p class="closed" data-closed>Monday – Wednesday: closed</p>
+    </div>
+    <div class="hours-side">
+      <article class="bonus rv" style="--i:1">
+        <h3>Bonus Stage: Salsa Nights</h3>
+        <p>Live rhythm, open floor, and a crowd that actually dances. Beginners welcome, shoes you can move in recommended. Nights to be announced.</p>
+      </article>
+      <article class="pp rv" style="--i:2" data-box>
+        <h3>Private Parties</h3>
+        <p>Host your familia in our hidden room. Limited nights; book early.</p>
+        <a class="btn btn-line" href="#reserve" data-inquire>Inquire</a>
+        <p class="msg" data-msg hidden>Email coming soon. Check back shortly.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<div class="stripe" aria-hidden="true"></div>
+
+<section id="location" class="sec">
+  <div class="wrap loc">
+    <div class="rv">
+      <p class="eyebrow">Stage select</p>
+      <h2 class="sec-h">Location</h2>
+      <p class="big-area" data-area>New York City</p>
+    </div>
+    <div class="liner rv" style="--i:1">
+      <h3>Hosted at <span data-venue>Stadium</span></h3>
+      <p data-address>Address coming soon</p>
+      <div class="btns">
+        <a class="btn btn-blue" href="#location" data-apple target="_blank" rel="noopener" hidden>Apple Maps</a>
+        <a class="btn btn-blue" href="#location" data-google target="_blank" rel="noopener" hidden>Google Maps</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="stripe" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="credit">Thanks for playing. Feliz Navidad.</p>
+    <p>© 2026 Noche Buena • New York City</p>
+    <p data-ig-wrap hidden><a data-ig href="#hero" rel="noopener">Instagram</a></p>
+  </div>
+</footer>
+
+<canvas data-snow aria-hidden="true" style="position:fixed;inset:0;pointer-events:none;z-index:2"></canvas>
+<script src="../../../shared/config.js"></script>
+<script src="../../../shared/snow.js"></script>
+<script src="../main.js"></script>
+</body>
+</html>
