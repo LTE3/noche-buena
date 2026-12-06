@@ -1,20 +1,20 @@
-/* Booking + admin pages, in the look of the main (ice blue) site: Montserrat + Cinzel, frosted blue glass. */
-:root { --bg:#07121F; --panel:rgba(100,180,255,.10); --line:rgba(190,220,255,.24); --cream:#EAF5FF; --muted:#A9BFD6;
-        --red:#64B4FF; --red-d:#3D8FE0; --gold:#BAE6FF; --green:#5EE0A0; --ease:cubic-bezier(.23,1,.32,1); }
+/* Booking + admin pages, in the look of the main site (v09, green night rooftop): Abril Fatface + Karla, lit sign boards. */
+:root { --bg:#050d09; --panel:rgba(245,224,195,.07); --line:rgba(245,224,195,.26); --cream:#F5E0C3; --muted:#B9C7B6;
+        --red:#b3122b; --red-d:#8f0f21; --gold:#7dffb0; --green:#1e8f55; --ink:#2B0A0C; --ease:cubic-bezier(.23,1,.32,1); }
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
 html { overflow-x: clip; }
-body { margin: 0; background: linear-gradient(rgba(4,12,24,.62), rgba(4,12,24,.86)) fixed, url(../versions/n01/assets/img/home-bg.webp) center/cover fixed, var(--bg);
-       color: var(--cream); font: 500 16px/1.5 Montserrat, system-ui, sans-serif; min-height: 100dvh; }
+body { margin: 0; background: linear-gradient(180deg,#040a07 0%,#08190f 42%,#0d2b1b 74%,#2a0a10 100%) fixed, var(--bg);
+       color: var(--cream); font: 500 16px/1.5 Karla, system-ui, sans-serif; min-height: 100dvh; }
 .wrap { position: relative; z-index: 1; max-width: 720px; margin: 0 auto; padding: 20px 18px 72px; }
 .wrap.wide { max-width: 1040px; }
 .back { display: inline-block; color: var(--muted); text-decoration: none; padding: 10px 0; min-height: 44px; }
 .back:hover { color: var(--cream); }
 .eyebrow, .steps { margin: 10px 0 2px; font-size: .9rem; color: var(--gold); }
-h1 { margin: 0 0 14px; font: 700 clamp(2.2rem, 11vw, 3.8rem)/1.05 Cinzel, Georgia, serif; text-shadow: 0 0 36px rgba(100,180,255,.55); }
+h1 { margin: 0 0 14px; font: 400 clamp(2.4rem, 12vw, 4rem)/1.05 'Abril Fatface', Georgia, serif; text-shadow: 3px 3px 0 #c8102e, 0 0 34px rgba(255,74,61,.45); }
 h1 em { font-style: normal; }
-h2 { margin: 0 0 16px; font: 700 1.7rem/1.15 Cinzel, Georgia, serif; }
-h3 { margin: 0 0 6px; font: 700 1.3rem/1.2 Cinzel, Georgia, serif; }
+h2 { margin: 0 0 16px; font: 400 1.7rem/1.15 'Abril Fatface', Georgia, serif; }
+h3 { margin: 0 0 6px; font: 400 1.3rem/1.2 'Abril Fatface', Georgia, serif; }
 p { margin: 0 0 12px; }
 .fine { color: var(--muted); font-size: .88rem; }
 .demo { display: inline-block; padding: 8px 12px; border: 1px dashed var(--gold); border-radius: 8px; color: var(--gold); font-size: .88rem; }
@@ -23,32 +23,32 @@ p { margin: 0 0 12px; }
 
 .choices { display: grid; gap: 14px; }
 @media (min-width: 640px) { .choices { grid-template-columns: 1.25fr 1fr; align-items: start; } }
-.card { background: linear-gradient(135deg, rgba(100,180,255,.22), rgba(100,180,255,.07)); border: 2px solid rgba(143,194,255,.6); border-radius: 16px; padding: 20px 18px;
-        -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); box-shadow: 0 12px 40px rgba(100,180,255,.28), inset 0 0 60px rgba(100,180,255,.1); }
-.card.plain { border: 1px solid var(--line); box-shadow: 0 8px 32px rgba(0,0,0,.3); background: rgba(100,180,255,.08); }
-.price { font: 700 2.2rem/1 Cinzel, Georgia, serif; margin: 8px 0 12px; }
-.price small { font: 500 .9rem Montserrat, sans-serif; color: var(--muted); }
+.card { background: linear-gradient(160deg,#17653a,#0c3a21); border: 3px solid rgba(255,255,255,.85); border-radius: 6px; padding: 22px 18px;
+        outline: 3px dotted #9affc2; outline-offset: -9px; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
+.card.plain { background: linear-gradient(160deg,#a3112a,#6e0a1a); outline-color: #ffc7bd; }
+.card .fine { color: rgba(255,255,255,.82); }
+.price { font: 400 2.2rem/1 'Abril Fatface', Georgia, serif; margin: 8px 0 12px; }
+.price small { font: 500 .9rem Karla, sans-serif; color: var(--muted); }
 .ticks { list-style: none; margin: 0 0 14px; padding: 0; display: grid; gap: 7px; }
 .ticks li { padding-left: 26px; position: relative; }
 .ticks li::before { content: ""; position: absolute; left: 4px; top: .38em; width: 11px; height: 6px;
                     border-left: 2px solid var(--gold); border-bottom: 2px solid var(--gold); transform: rotate(-45deg); }
 
-.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 22px; border-radius: 10px;
-       border: 1px solid transparent; font: 700 1rem Montserrat, sans-serif; text-decoration: none; cursor: pointer;
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 50px; padding: 0 22px; border-radius: 999px;
+       border: 2px solid transparent; font: 700 1rem Karla, sans-serif; text-decoration: none; cursor: pointer;
        transition: transform .16s var(--ease), background-color .2s ease-out, border-color .2s ease-out, box-shadow .2s ease-out; }
 .btn:active { transform: scale(.97); }
 .btn:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
-.btn.primary { background: linear-gradient(180deg, hsl(200 100% 84%), hsl(205 100% 70%)); color: #0B2038; border-color: hsl(200 100% 88% / .9);
-               box-shadow: inset 0 1px 0 rgba(255,255,255,.55), 0 1px 2px rgba(0,0,0,.35), 0 6px 18px -6px rgba(100,180,255,.55); }
-.btn.ghost { background: rgba(143,194,255,.07); color: var(--cream); border-color: var(--line); }
+.btn.primary { background: var(--red); color: #fff; border-color: rgba(255,255,255,.55); box-shadow: 0 6px 20px rgba(255,74,61,.35); }
+.btn.ghost { background: rgba(5,13,9,.35); color: var(--cream); border-color: var(--line); }
 .btn[disabled] { opacity: .55; cursor: default; }
-@media (hover:hover) { .btn.primary:hover { transform: translateY(-1px); box-shadow: inset 0 1px 0 rgba(255,255,255,.7), 0 2px 4px rgba(0,0,0,.35), 0 10px 26px -6px rgba(100,180,255,.8); } .btn.ghost:hover { border-color: var(--cream); } }
+@media (hover:hover) { .btn.primary:hover { transform: translateY(-1px); box-shadow: 0 10px 26px rgba(255,74,61,.5); } .btn.ghost:hover { border-color: var(--cream); } }
 
 form { display: grid; gap: 14px; }
 label { display: grid; gap: 6px; font-weight: 700; font-size: .92rem; }
 .opt { font-weight: 500; color: var(--muted); }
 input, select { width: 100%; min-height: 50px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line);
-                background: rgba(6,18,34,.72); color: var(--cream); font: 500 16px Montserrat, sans-serif; }
+                background: rgba(3,10,6,.72); color: var(--cream); font: 500 16px Karla, sans-serif; }
 select { appearance: none; background-image: linear-gradient(45deg, transparent 50%, var(--muted) 50%), linear-gradient(135deg, var(--muted) 50%, transparent 50%);
          background-position: calc(100% - 20px) 22px, calc(100% - 14px) 22px; background-size: 6px 6px; background-repeat: no-repeat; padding-right: 36px; }
 .row { display: grid; grid-template-columns: 1fr 1.6fr; gap: 12px; }
@@ -61,19 +61,19 @@ select { appearance: none; background-image: linear-gradient(45deg, transparent 
 .summary div:last-child { border-bottom: 0; }
 .summary dt { color: var(--muted); }
 .summary dd { margin: 0; text-align: right; font-weight: 700; overflow-wrap: anywhere; }
-.summary .total dd { font: 700 1.4rem Cinzel, Georgia, serif; color: var(--gold); }
-.cardbox { border: 1px dashed var(--line); border-radius: 12px; padding: 16px; margin-bottom: 14px; color: var(--muted); background: rgba(6,18,34,.6); }
+.summary .total dd { font: 400 1.4rem 'Abril Fatface', Georgia, serif; color: var(--gold); }
+.cardbox { border: 1px dashed var(--line); border-radius: 12px; padding: 16px; margin-bottom: 14px; color: var(--muted); background: rgba(3,10,6,.6); }
 .seal { margin: 6px 0 12px; animation: pop .5s var(--ease) both; }
 @keyframes pop { from { opacity: 0; transform: scale(.8); } }
 
 /* admin */
 .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 0 0 16px; }
 .stat { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 12px 14px; }
-.stat b { display: block; font: 700 1.7rem/1.1 Cinzel, Georgia, serif; }
+.stat b { display: block; font: 400 1.7rem/1.1 'Abril Fatface', Georgia, serif; }
 .stat span { color: var(--muted); font-size: .8rem; }
 .tabs { display: flex; gap: 8px; margin-bottom: 12px; flex-wrap: wrap; }
 .tabs .btn { min-height: 44px; }
-.tabs .btn[aria-pressed="true"] { background: var(--cream); color: #0B2038; }
+.tabs .btn[aria-pressed="true"] { background: var(--cream); color: var(--ink); }
 .tools { display: flex; gap: 10px; flex-wrap: wrap; align-items: end; margin-bottom: 14px; }
 .tools label { flex: 1 1 180px; }
 .list { display: grid; gap: 10px; list-style: none; margin: 0; padding: 0; }

@@ -46,6 +46,8 @@ ul{padding:0;list-style:none}
 .btn--red{background:var(--red);color:#fff;border-color:rgba(255,255,255,.55);box-shadow:0 6px 20px rgba(255,74,61,.35)}
 .btn--ghost{background:rgba(5,13,9,.35);color:var(--cream);border-color:var(--cream)}
 .btn--cream{background:var(--cream);color:var(--ink)}
+.btn:disabled{opacity:.55;cursor:not-allowed;box-shadow:none}
+.btn:disabled:active{transform:none}
 .btn--dark{background:#0b1f16;color:#fff}
 .btn--sm{min-height:44px;padding:0 16px;font-size:.78rem}
 
