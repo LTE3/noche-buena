@@ -303,10 +303,10 @@ main{position:relative;z-index:1}
 .sled .lg.b{animation:gallop .5s ease-in-out infinite alternate-reverse}
 @media (min-width:900px){.sleigh-in{zoom:1.5}}
 @keyframes sleighFly{
-  0%{transform:translate3d(-700px,74px,0)}
-  45%{transform:translate3d(100vw,62px,0)}
-  45.01%{transform:translate3d(-700px,64vh,0)}
-  90%,100%{transform:translate3d(100vw,52vh,0)}
+  0%{transform:translate3d(calc(-100% + 90px),74px,0)}
+  50%{transform:translate3d(100vw,62px,0)}
+  50.01%{transform:translate3d(calc(-100% + 90px),64vh,0)}
+  100%{transform:translate3d(100vw,52vh,0)}
 }
 @keyframes sleighBob{0%,100%{transform:translateY(-5px) rotate(-5deg)}50%{transform:translateY(5px) rotate(-2deg)}}
 @keyframes towWave{0%,100%{transform:translateY(-3px) rotate(-5deg)}50%{transform:translateY(3px) rotate(5deg)}}
