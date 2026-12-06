@@ -241,6 +241,34 @@
     });
   }
 
+  /* ---------- Santa's sleigh towing the flags, like a beach banner plane ---------- */
+  (function () {
+    var flags = NB.flags || [];
+    if (!flags.length) return;
+    var base = (isHome ? '../../../' : '../../') + 'assets/flags/';
+    var el = document.createElement('div');
+    el.className = 'sleigh'; el.setAttribute('aria-hidden', 'true');
+    var h = '<div class="sleigh-in"><div class="tow">';
+    flags.forEach(function (f, i) {
+      h += '<img src="' + base + f.code + '.' + f.ext + '" alt="" width="30" height="20" style="--i:' + (flags.length - i) + '">';
+    });
+    h += '</div><span class="towrope"></span>' +
+      '<svg class="sled" viewBox="0 0 150 50" width="120" height="40" focusable="false">' +
+      '<path d="M44 19C70 15 96 17 122 21" stroke="#F5E0C3" stroke-width=".9" fill="none"/>' +
+      '<circle cx="17" cy="15" r="9" fill="#1e8f55"/><path d="M12 9q5-4 10 0" stroke="#7dffb0" stroke-width="1.2" fill="none"/>' +
+      '<path d="M25 26q0-13 9-13q9 0 9 13z" fill="#d3142f"/><circle cx="35" cy="10" r="4.6" fill="#f2c9a0"/>' +
+      '<path d="M30.5 9q4.5-9 9 0z" fill="#d3142f"/><circle cx="30" cy="4.5" r="1.9" fill="#fff"/><path d="M31 11q4 6 8 0z" fill="#fff"/>' +
+      '<path d="M7 16q-3 15 9 17h32q11 0 13-11v-6h-9q-2 8-10 8H24q-8 0-9-8z" fill="#b3122b" stroke="#ff8a7d" stroke-width="1"/>' +
+      '<path d="M5 42h48q9 0 11-8M18 33v9M42 33v9" stroke="#F5E0C3" stroke-width="1.8" fill="none" stroke-linecap="round"/>' +
+      '<g stroke="#c79a68" stroke-linecap="round" fill="none"><path class="lg a" d="M121 28l8 9M106 27l-9 7" stroke-width="2.4"/><path class="lg b" d="M118 28l2 11M108 28l-2 11" stroke-width="2.4"/>' +
+      '<path d="M121 22l10-8" stroke-width="5.5"/></g>' +
+      '<ellipse cx="113" cy="24" rx="12" ry="6" fill="#c79a68"/><ellipse cx="134" cy="13" rx="5.6" ry="3.6" fill="#c79a68"/>' +
+      '<path d="M131 10l-2-7M130 6l-4-1M133 10l3-7M135 5l4 0" stroke="#F5E0C3" stroke-width="1.3" stroke-linecap="round" fill="none"/>' +
+      '<circle class="nose" cx="139.5" cy="13.5" r="2.4" fill="#ff4a3d"/></svg></div>';
+    el.innerHTML = h;
+    document.body.appendChild(el);
+  })();
+
   if (!isHome) return;
 
   /* ---------- reveals ---------- */

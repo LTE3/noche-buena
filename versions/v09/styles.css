@@ -143,7 +143,7 @@ ul{padding:0;list-style:none}
 .string li:nth-child(2n) .flag{animation-delay:-1.3s}.string li:nth-child(3n) .flag{animation-delay:-2.4s}
 @keyframes sway{0%,100%{transform:rotate(-3deg)}50%{transform:rotate(3deg)}}
 main{position:relative;z-index:1}
-.hero-in{position:relative;z-index:2;max-width:760px;margin:0 auto;padding:18px 14px 170px;text-align:center}
+.hero-in{position:relative;z-index:2;max-width:760px;margin:0 auto;padding:clamp(40px,9vh,96px) 14px 170px;text-align:center}
 .hero .tag{margin:6px 0 4px}
 .sub{font:700 .76rem/1.5 var(--body);letter-spacing:.22em;text-transform:uppercase;color:var(--mint)}
 .lede{max-width:520px;margin:14px auto 0;font-size:1.02rem}
@@ -286,11 +286,38 @@ main{position:relative;z-index:1}
 }
 @media (min-width:1100px){.splash-in{max-width:640px}.tag{font-size:2rem}}
 
+/* ---------- Santa's sleigh towing the flags (two passes per loop, always left to right so no flag is mirrored) ---------- */
+.sleigh{position:fixed;left:0;top:0;z-index:4;pointer-events:none;will-change:transform;animation:sleighFly 44s linear infinite}
+.sleigh-in{display:flex;align-items:center;transform-origin:100% 50%;animation:sleighBob 3.2s ease-in-out infinite}
+.tow{display:flex;align-items:center;gap:3px;position:relative}
+.tow::before{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(245,224,195,.7)}
+.tow img{position:relative;display:block;width:30px;height:20px;object-fit:cover;border-radius:1px;border:1px solid rgba(255,255,255,.45);
+  box-shadow:0 2px 6px rgba(0,0,0,.5);animation:towWave 1.5s ease-in-out infinite;animation-delay:calc(var(--i) * -.17s)}
+.towrope{width:26px;height:1px;background:rgba(245,224,195,.7);transform:rotate(-7deg);transform-origin:0 50%}
+.sled{flex:none;overflow:visible;max-width:none;filter:drop-shadow(0 0 5px rgba(255,74,61,.95)) drop-shadow(0 0 16px rgba(255,74,61,.7))}
+.sleigh-in::after{content:"";position:absolute;right:-26px;top:50%;width:170px;height:96px;margin-top:-48px;z-index:-1;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(255,74,61,.5),rgba(255,74,61,0));animation:breathe 2.8s ease-in-out infinite}
+.sled .nose{animation:bulbs 1.6s ease-in-out infinite}
+.sled .lg{transform-box:fill-box;transform-origin:50% 0}
+.sled .lg.a{animation:gallop .5s ease-in-out infinite alternate}
+.sled .lg.b{animation:gallop .5s ease-in-out infinite alternate-reverse}
+@media (min-width:900px){.sleigh-in{zoom:1.5}}
+@keyframes sleighFly{
+  0%{transform:translate3d(-700px,74px,0)}
+  45%{transform:translate3d(100vw,62px,0)}
+  45.01%{transform:translate3d(-700px,64vh,0)}
+  90%,100%{transform:translate3d(100vw,52vh,0)}
+}
+@keyframes sleighBob{0%,100%{transform:translateY(-5px) rotate(-5deg)}50%{transform:translateY(5px) rotate(-2deg)}}
+@keyframes towWave{0%,100%{transform:translateY(-3px) rotate(-5deg)}50%{transform:translateY(3px) rotate(5deg)}}
+@keyframes gallop{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
+
 /* ---------- reduced motion: everything visible, nothing loops ---------- */
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation:none!important;transition:none!important}
   html{scroll-behavior:auto}
   .js .rv{opacity:1;transform:none}
   #fx{display:none}
+  .sleigh{left:auto;right:8px;top:74px;transform:scale(.7);transform-origin:100% 0}
   .l1,.l2,.bulb,.beacon{opacity:1}
 }
