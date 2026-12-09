@@ -245,7 +245,7 @@
   (function () {
     var flags = NB.flags || [];
     if (!flags.length) return;
-    var base = (isHome ? '../../../' : '../../') + 'assets/flags/';
+    var base = (isHome ? '../' : '') + 'assets/flags/';
     var el = document.createElement('div');
     el.className = 'sleigh'; el.setAttribute('aria-hidden', 'true');
     var h = '<div class="sleigh-in"><div class="tow">';

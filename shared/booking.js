@@ -27,7 +27,7 @@
   $("pkgName").textContent = NB.packageName || "Holiday Package";
   $("pkgPrice").textContent = money(NB.packagePrice || 0);
   var FOR_SALE = NB.packageForSale !== false;
-  if (!FOR_SALE) { $("pkgPrice").parentNode.hidden = true; $("goPackage").hidden = true; $("pkgNote").textContent = "Not on sale yet. Details coming soon."; }
+  if (!FOR_SALE) { $("pkgPrice").parentNode.hidden = true; $("goPackage").hidden = true; $("pkgNote").textContent = "Not on sale yet. Details coming soon."; $("demo").hidden = true; }
   (NB.packageIncludes || []).forEach(function (t) {
     var li = document.createElement("li"); li.textContent = t; $("pkgList").appendChild(li);
   });

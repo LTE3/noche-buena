@@ -286,6 +286,20 @@ main{position:relative;z-index:1}
 }
 @media (min-width:1100px){.splash-in{max-width:640px}.tag{font-size:2rem}}
 
+/* ---------- legal links + legal pages ---------- */
+.foot .legal{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 14px;margin-top:10px}
+.foot .age{font-size:.82rem;opacity:.75;max-width:40ch;margin-left:auto;margin-right:auto}
+.splash-legal{position:absolute;left:0;right:0;bottom:6px;z-index:3;display:flex;justify-content:center;gap:16px;width:max-content;margin:0 auto;padding:0 12px;border-radius:999px;background:rgba(3,8,6,.72);font-size:.78rem}
+.splash-legal a{display:inline-flex;align-items:center;min-height:44px;padding:0 6px;color:var(--cream);opacity:.85;text-shadow:0 1px 4px #000}
+.doc{position:relative;z-index:1;max-width:68ch;margin:0 auto;padding:28px 18px 64px}
+.doc h1{font:400 clamp(2rem,8vw,3rem)/1.1 var(--display);margin-bottom:6px}
+.doc h2{font:400 1.45rem/1.2 var(--display);margin:30px 0 8px;color:var(--mint)}
+.doc p,.doc li{margin-top:.7em}
+.doc ul{list-style:disc;padding-left:1.2em}
+.doc .upd{opacity:.75;font-size:.92rem}
+.doc a{color:var(--mint)}
+.doc .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+
 /* ---------- Santa's sleigh towing the flags (two passes per loop, always left to right so no flag is mirrored) ---------- */
 .sleigh{position:fixed;left:0;top:0;z-index:4;pointer-events:none;will-change:transform;animation:sleighFly 44s linear infinite}
 .sleigh-in{display:flex;align-items:center;transform-origin:100% 50%;animation:sleighBob 3.2s ease-in-out infinite}

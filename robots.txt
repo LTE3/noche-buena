@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /noche-buena/admin/
+Disallow: /noche-buena/concepts/
+Disallow: /noche-buena/versions/
+Sitemap: https://lte3.github.io/noche-buena/sitemap.xml
