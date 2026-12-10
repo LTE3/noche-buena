@@ -320,6 +320,11 @@
     });
   });
 
+  /* ---------- this-weekend-elsewhere banners ---------- */
+  var awayEnd = NB.awayUntil ? Date.parse(NB.awayUntil) : 0;
+  $$('[data-away]').forEach(function (el) { if (!awayEnd || Date.now() > awayEnd) el.hidden = true; });
+  if (NB.opentableUrl) $$('[data-away-book]').forEach(function (a) { a.href = NB.opentableUrl; a.hidden = false; });
+
   /* ---------- location + footer ---------- */
   $$('[data-venue]').forEach(function (el) { el.textContent = NB.venue || ''; });
   $$('[data-address]').forEach(function (el) { el.textContent = NB.address || ''; });
