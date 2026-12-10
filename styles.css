@@ -305,6 +305,11 @@ main{position:relative;z-index:1}
 .doc .upd{opacity:.75;font-size:.92rem}
 .doc a{color:var(--mint)}
 .doc .back{display:inline-flex;align-items:center;min-height:44px;font-weight:700}
+/* 404 */
+.nf{min-height:70svh;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.nf-kick{font:600 1.7rem/1 var(--hand);color:var(--mint)}
+.nf-go{margin-top:26px}
+.doc .nf-go .btn{color:#fff}
 
 /* ---------- Santa's sleigh towing the flags (two passes per loop, always left to right so no flag is mirrored) ---------- */
 .sleigh{position:fixed;left:0;top:0;z-index:4;pointer-events:none;will-change:transform;animation:sleighFly 44s linear infinite}
