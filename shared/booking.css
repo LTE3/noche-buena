@@ -38,7 +38,7 @@ p { margin: 0 0 12px; }
        border: 2px solid transparent; font: 700 1rem Karla, sans-serif; text-decoration: none; cursor: pointer;
        transition: transform .16s var(--ease), background-color .2s ease-out, border-color .2s ease-out, box-shadow .2s ease-out; }
 .btn:active { transform: scale(.97); }
-.btn:focus-visible, input:focus-visible, select:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+.btn:focus-visible, input:focus-visible, select:focus-visible, .back:focus-visible, a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 .btn.primary { background: var(--red); color: #fff; border-color: rgba(255,255,255,.55); box-shadow: 0 6px 20px rgba(255,74,61,.35); }
 .btn.ghost { background: rgba(5,13,9,.35); color: var(--cream); border-color: var(--line); }
 .btn[disabled] { opacity: .55; cursor: default; }

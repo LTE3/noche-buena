@@ -31,6 +31,9 @@ ul{padding:0;list-style:none}
   background:radial-gradient(1.4px 1.4px at 28% 20%,#fff,transparent),radial-gradient(1.4px 1.4px at 58% 38%,#fff,transparent),radial-gradient(1.4px 1.4px at 84% 18%,#fff,transparent),radial-gradient(1.4px 1.4px at 12% 40%,#fff,transparent);
   animation:twinkle 5s ease-in-out infinite}
 .moon{position:absolute;top:13%;right:9%;width:34px;height:34px;border-radius:50%;box-shadow:inset -10px -2px 0 0 #F5E0C3;opacity:.75;transform:rotate(-18deg)}
+/* splash on phones: the top line spans the full width, so the moon moves up into the free band above it (tall phones) or steps aside (short phones, where the text fills the top) */
+@media (max-width:600px){.page-splash .moon{top:16px}}
+@media (max-width:600px) and (max-height:720px){.page-splash .moon{display:none}}
 @keyframes twinkle{0%,100%{opacity:.15}50%{opacity:1}}
 
 /* fireworks canvas (above content, never blocks taps) */
@@ -40,7 +43,7 @@ ul{padding:0;list-style:none}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 26px;border-radius:999px;
   font:700 .88rem/1 var(--body);letter-spacing:.14em;text-transform:uppercase;text-decoration:none;border:2px solid transparent;cursor:pointer;
   transition:transform .18s var(--ease),background-color .18s var(--ease),box-shadow .18s var(--ease)}
-.btn:focus-visible,.burger:focus-visible,.links a:focus-visible,.menu a:focus-visible,.brand:focus-visible,.enter:focus-visible,.foot a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn:focus-visible,.burger:focus-visible,.links a:focus-visible,.menu a:focus-visible,.brand:focus-visible,.enter:focus-visible,.foot a:focus-visible,.splash-legal a:focus-visible,.doc a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 @media (hover:hover){.btn:hover{transform:translateY(-2px)}.enter:hover{transform:translateY(-3px)}}
 .btn:active,.enter:active{transform:scale(.97)}
 .btn--red{background:var(--red);color:#fff;border-color:rgba(255,255,255,.55);box-shadow:0 6px 20px rgba(255,74,61,.35)}
@@ -114,15 +117,17 @@ ul{padding:0;list-style:none}
 /* ---------- splash ---------- */
 .splash{position:relative;z-index:1;min-height:100svh;height:100svh;overflow:hidden;display:flex;align-items:center;justify-content:center}
 @media (max-height:600px){.splash{height:auto;min-height:600px}}
+/* legal pill anchors to the page, not the window, so on short screens it sits under the content instead of on top of it */
+.page-splash{position:relative}
 .splash-in{position:relative;z-index:2;width:100%;max-width:560px;padding:0 14px 150px;text-align:center}
 .eyebrow{font:700 .74rem/1 var(--body);letter-spacing:.28em;text-transform:uppercase;color:var(--cream);opacity:.85;margin-bottom:14px}
 .tag{margin:6px 0 20px;font:600 1.7rem/1.1 var(--hand);color:var(--cream)}
-.enter{position:relative;isolation:isolate;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;max-width:360px;min-height:84px;margin:22px auto 0;
+.enter{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;width:100%;max-width:360px;min-height:84px;margin:22px auto 0;
   border-radius:999px;border:2px solid rgba(255,255,255,.85);background:linear-gradient(#d4162f,#a50f26);color:#fff;text-decoration:none;
   transition:transform .2s var(--ease)}
 .enter::before{content:"";position:absolute;inset:-12px;z-index:-1;border-radius:999px;background:radial-gradient(closest-side,rgba(255,74,61,.7),rgba(255,74,61,0));animation:breathe 2.8s ease-in-out infinite}
 @keyframes breathe{0%,100%{opacity:.45;transform:scale(.96)}50%{opacity:1;transform:scale(1.07)}}
-.enter-top{font:700 .7rem/1 var(--body);letter-spacing:.3em;text-transform:uppercase;opacity:.9}
+.enter-top{font:700 .7rem/1 var(--body);letter-spacing:.3em;text-transform:uppercase}
 .enter-main{font:400 1.9rem/1 var(--display)}
 .hint{margin-top:16px;font:600 1.4rem/1.1 var(--hand);color:var(--mint)}
 .note{margin:10px auto 0;max-width:340px;font-size:.88rem;line-height:1.5;opacity:.85}
@@ -205,7 +210,7 @@ main{position:relative;z-index:1}
 .pane.dark::after{display:none}
 .pane.dark .d{font-size:1.2rem}
 .pane.dark small{display:block;margin-top:4px;font:600 1.4rem/1 var(--hand);color:var(--mint)}
-.twin{display:grid;gap:22px;margin-top:30px}
+.twin{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;margin-top:30px}
 .salsa{display:flex;align-items:center;gap:12px}
 .salsa svg{flex:none;width:104px;height:auto}
 .salsa h3{padding:0}
@@ -240,6 +245,7 @@ main{position:relative;z-index:1}
 /* location */
 .roof--loc{gap:10px}
 .tower{flex:none;width:92px;height:auto;margin-bottom:0;display:block}
+@media (max-width:359px){.tower{width:64px}.sign{padding-left:20px;padding-right:20px}}
 .loc-grid{display:grid;gap:22px}
 .loc-grid .pane h3{font-size:1.5rem}
 .venue{font:400 1.5rem/1.2 var(--display)}
