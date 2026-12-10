@@ -102,7 +102,7 @@ ul{padding:0;list-style:none}
 .cell i{display:block;font:700 .62rem/1.4 var(--body);font-style:normal;letter-spacing:.18em;text-transform:uppercase;color:#6b2a2d}
 .cell.pulse{animation:pulse .6s var(--ease)}
 @keyframes pulse{0%{transform:scale(1)}35%{transform:scale(1.1)}100%{transform:scale(1)}}
-.when{margin-top:10px;font:600 1.45rem/1.15 var(--hand);color:var(--cream)}
+.when{margin-top:10px;min-height:1.15em;font:600 1.45rem/1.15 var(--hand);color:var(--cream)}
 
 /* ---------- skyline ---------- */
 .skyline{position:absolute;left:0;right:0;bottom:0;height:210px;z-index:1;pointer-events:none;overflow:hidden}
