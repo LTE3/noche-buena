@@ -27,7 +27,7 @@ window.NB = {
   // This weekend only (owner, Dec 10): Fri Dec 11 to Sun Dec 13 at Don Rique, 2 Knickerbocker Ave, Brooklyn
   // (next to 428 Johnson Ave). The banners on splash and home hide themselves after awayUntil.
   awayUntil: "2026-12-14T03:00:00-05:00",
-  opentableUrl: "",                    // Don Rique's OpenTable page. Empty = no booking button in the banner.
+  opentableUrl: "https://www.opentable.com/r/don-rique-brooklyn", // Don Rique's OpenTable page (listed at 2 Knickerbocker Ave). Empty = no booking button in the banner.
 
   email: "admin@pulsetix.ai",          // Empty = email buttons scroll to the reserve section.
   instagram: "northpolepopup",         // handle, without the @
