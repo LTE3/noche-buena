@@ -322,6 +322,21 @@ main{position:relative;z-index:1}
   50.01%{transform:translate3d(calc(-100% + 90px),64vh,0)}
   100%{transform:translate3d(100vw,52vh,0)}
 }
+/* splash: first pass skims the rooftops in the empty band under the text (.splash-in keeps 150px free at the bottom), so it never crosses the top line or the wordmark */
+.page-splash .sleigh{animation-name:sleighFlySplash}
+@keyframes sleighFlySplash{
+  0%{transform:translate3d(calc(-100% + 90px),calc(100svh - 122px),0)}
+  50%{transform:translate3d(100vw,calc(100svh - 132px),0)}
+  50.01%{transform:translate3d(calc(-100% + 90px),64vh,0)}
+  100%{transform:translate3d(100vw,52vh,0)}
+}
+@media (min-width:900px){.page-splash .sleigh{animation-name:sleighFlySplashWide}}
+@keyframes sleighFlySplashWide{
+  0%{transform:translate3d(calc(-100% + 90px),calc(100svh - 146px),0)}
+  50%{transform:translate3d(100vw,calc(100svh - 150px),0)}
+  50.01%{transform:translate3d(calc(-100% + 90px),64vh,0)}
+  100%{transform:translate3d(100vw,52vh,0)}
+}
 @keyframes sleighBob{0%,100%{transform:translateY(-5px) rotate(-5deg)}50%{transform:translateY(5px) rotate(-2deg)}}
 @keyframes towWave{0%,100%{transform:translateY(-3px) rotate(-5deg)}50%{transform:translateY(3px) rotate(5deg)}}
 @keyframes gallop{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}
@@ -333,5 +348,6 @@ main{position:relative;z-index:1}
   .js .rv{opacity:1;transform:none}
   #fx{display:none}
   .sleigh{left:auto;right:8px;top:74px;transform:scale(.7);transform-origin:100% 0}
+  .page-splash .sleigh{top:auto;bottom:64px}
   .l1,.l2,.bulb,.beacon{opacity:1}
 }
