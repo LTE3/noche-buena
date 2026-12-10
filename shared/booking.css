@@ -23,6 +23,7 @@ p { margin: 0 0 12px; }
 
 .choices { display: grid; gap: 14px; }
 @media (min-width: 640px) { .choices { grid-template-columns: 1.25fr 1fr; align-items: start; } }
+.choices:has(> .card[hidden]) { grid-template-columns: minmax(0, 520px); }
 .card { background: linear-gradient(160deg,#17653a,#0c3a21); border: 3px solid rgba(255,255,255,.85); border-radius: 6px; padding: 22px 18px;
         outline: 3px dotted #9affc2; outline-offset: -9px; box-shadow: 0 14px 40px rgba(0,0,0,.45); }
 .card.plain { background: linear-gradient(160deg,#a3112a,#6e0a1a); outline-color: #ffc7bd; }

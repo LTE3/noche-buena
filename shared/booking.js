@@ -27,7 +27,9 @@
   $("pkgName").textContent = NB.packageName || "Holiday Package";
   $("pkgPrice").textContent = money(NB.packagePrice || 0);
   var FOR_SALE = NB.packageForSale !== false;
-  if (!FOR_SALE) { $("pkgPrice").parentNode.hidden = true; $("goPackage").hidden = true; $("pkgNote").textContent = "Not on sale yet. Details coming soon."; $("demo").hidden = true; }
+  if (!FOR_SALE) { $("pkgPrice").parentNode.hidden = true; $("goPackage").hidden = true; $("pkgNote").textContent = "Not on sale yet. Details coming soon."; $("demo").hidden = true;
+    // Owner, Dec 10: reservations only for now, so the package card is not shown at all.
+    $("pkgName").parentNode.hidden = true; $("s-choose").querySelector("h2").textContent = "Reserve a table"; }
   (NB.packageIncludes || []).forEach(function (t) {
     var li = document.createElement("li"); li.textContent = t; $("pkgList").appendChild(li);
   });

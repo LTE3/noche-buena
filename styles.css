@@ -293,7 +293,7 @@ main{position:relative;z-index:1}
   .about-grid{grid-template-columns:1.15fr 1fr;gap:40px;align-items:start}
   .hours-grid{grid-template-columns:repeat(4,1fr)}
   .twin{grid-template-columns:1.2fr 1fr;gap:34px}
-  .boards{grid-template-columns:repeat(3,1fr);gap:26px;padding-bottom:48px}
+  .boards{grid-template-columns:repeat(2,1fr);gap:26px;padding-bottom:48px;max-width:820px;margin:0 auto}
   .board{display:flex;flex-direction:column}
   .board .btn{margin-top:auto;align-self:flex-start}
   .tower{width:140px}
