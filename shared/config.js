@@ -24,8 +24,8 @@ window.NB = {
   ],
   closedLine: "Monday – Wednesday: closed",
 
-  email: "",                           // PLACEHOLDER. Empty = email buttons scroll to the reserve section.
-  instagram: "",                       // PLACEHOLDER handle, without the @
+  email: "admin@pulsetix.ai",          // Empty = email buttons scroll to the reserve section.
+  instagram: "northpolepopup",         // handle, without the @
   reserveUrl: "/noche-buena/reserve/", // the booking page. Change the path when the site moves to its own domain.
 
   // Booking. Owner: mystery package for now; contents to be decided. Price is still the North Pole PLACEHOLDER.
